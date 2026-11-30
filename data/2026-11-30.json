@@ -1,0 +1,272 @@
+{
+  "date_label": "30 Kasım 2026 Pazartesi",
+  "date": "2026-11-30",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Başbakan Üstel, Türkiye desteğiyle hazırlanan dijital tapu ve kadastro sisteminin (TAKBİS, MEGSİS, WebTapu) perşembe gününden itibaren hizmete gireceğini duyurdu; geçiş nedeniyle 1–2 Aralık'ta tapu işlemleri yapılamayacak.",
+          "source_label": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/dunya/kktc-dijital-tapu-ve-kadastro-sistemine-geciyor-/4142454"
+        },
+        {
+          "text": "Meteoroloji Dairesi bugün sağanak ve gök gürültülü sağanak bekliyor; rüzgâr yer yer fırtınamsı esecek. Bir hava uygulamasında 11.00'den itibaren turuncu kodlu fırtına uyarısı yayımlandı.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621360-meteorolojden-saganak-uyarisi-uygulamadan-turuncu-kodlu-firtina-uyarisi"
+        },
+        {
+          "text": "Kıb-Tek bugün Minareliköy genelinde 09.00–15.00, Gazimağusa ve çevresinde 09.00–13.00 arasında planlı elektrik kesintisi yapacak.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621327-minarelikoyde-09001500-saatleri-arasinda-6-saatlik-elektrik-kesintisi-yapilacak"
+        },
+        {
+          "text": "Mevlevi bölgesinde 30 Kasım–4 Aralık arası 07.30–21.00 saatlerinde havan atışları yapılacak; bölgeye girilmemesi istendi.",
+          "source_label": "Havadis",
+          "url": "https://www.havadiskibris.com/mevlevi-bolgesinde-havan-atislari-yapilacak-2/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Sibirya kökenli soğuk hava Türkiye'ye girdi: Trakya'nın yüksek kesimlerinde kar, Marmara'da fırtına etkili; 39 ilde sarı kodlu uyarı sürüyor.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/trakyada-kar-marmarada-firtina-sibirya-soguklari-giris-yapti-43395539"
+        },
+        {
+          "text": "Çatalca'da Karamandere taştı, araçlar ve prefabrik yapılar su altında kaldı; AFAD koordinasyonunda 66 kişi kurtarıldı, can kaybı bildirilmedi.",
+          "source_label": "DHA",
+          "url": "https://www.dha.com.tr/gundem/istanbul-valiligi-catalcada-selde-mahsur-kalan-66-kisinin-kurtarildigini-acikladi-2990947"
+        },
+        {
+          "text": "İstanbul Başsavcılığı, Sarıgül soruşturmasında Özgür Özel ve 4 milletvekiliyle ilgili dosyayı fezleke hazırlanması için Ankara Cumhuriyet Başsavcılığı'na gönderdi.",
+          "source_label": "DW Türkçe",
+          "url": "https://www.dw.com/tr/%C3%B6zg%C3%BCr-%C3%B6zel-i%C3%A7in-fezleke-haz%C4%B1rl%C4%B1%C4%9F%C4%B1-dosya-ankaraya-iletildi/a-80084881"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "İspanya'da PP seçimi 132 sandalyeyle kazandı; Vox (52) ve UPN (2) ile sağ blok 186 sandalyeyle mutlak çoğunluğu aştı, Sánchez dönemi sona eriyor. Katılım ~%80 ile rekor.",
+          "source_label": "EFE",
+          "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/"
+        },
+        {
+          "text": "İsrail güvenlik kabinesi, ABD destekli Uluslararası İstikrar Gücü'nün Gazze'ye pilot konuşlanmasını onayladı; gücün görevi Hamas'ın silahsızlandırılması.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+        },
+        {
+          "text": "KD Kongo'daki Ebola salgınında ölü sayısı 6.000'i aştı (12.254 doğrulanmış vakada 6.025 ölüm); ülkenin en kötü salgını.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "BIST 100 ve ABD spot endeksleri: 27 Kasım cuma kapanışı, önceki işlem gününe göre. Kurlar, ons altın, Brent ve ABD vadelileri: Yahoo Finance, 30 Kasım ~08:25 (Asia/Famagusta), cuma kapanışına göre. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (27 Kas kapanış)",
+            "10.977,01",
+            "+%2,18"
+          ],
+          [
+            "USD/TRY",
+            "50,797",
+            "+%0,05"
+          ],
+          [
+            "EUR/TRY",
+            "55,498",
+            "-%0,41"
+          ],
+          [
+            "GBP/TRY",
+            "66,451",
+            "-%0,20"
+          ],
+          [
+            "EUR/USD",
+            "1,0919",
+            "-%0,48"
+          ],
+          [
+            "GBP/USD",
+            "1,3081",
+            "-%0,20"
+          ],
+          [
+            "EUR/GBP",
+            "0,8345",
+            "-%0,29"
+          ],
+          [
+            "Ons altın ($, vadeli)",
+            "$3.694,1",
+            "+%1,50"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈₺6.033",
+            "—"
+          ],
+          [
+            "Brent ($/varil)",
+            "$92,11",
+            "-%3,49"
+          ],
+          [
+            "S&P 500 (27 Kas)",
+            "7.297,49",
+            "+%1,60"
+          ],
+          [
+            "Nasdaq (27 Kas)",
+            "24.129,50",
+            "+%2,31"
+          ],
+          [
+            "Dow Jones (27 Kas)",
+            "50.774,94",
+            "+%1,18"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.362,75",
+            "+%0,75"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.083",
+            "+%1,19"
+          ],
+          [
+            "Dow vadeli",
+            "50.980",
+            "+%0,31"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "OPEC+ üretim hedeflerini 2027'nin ilk çeyreği boyunca değiştirmedi, kapasite bazlı kota kararını Haziran 2027'ye erteledi; Hürmüz'deki aksama gerekçe gösterildi.",
+          "source_label": "AFP",
+          "url": "https://www.afp.com/en/opec-puts-contentious-production-capacity-decision"
+        },
+        {
+          "text": "Piyasalar Fed'in 9 Aralık'ta faizi 25 baz puan artırmasını neredeyse kesin görüyor (CME FedWatch, 27 Kas: %99,2); aralık 4,00–4,25'e çıkabilir.",
+          "source_label": "Investing.com",
+          "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+        },
+        {
+          "text": "BIST 100 cuma günü %2,18 yükselişle 10.977 puandan kapandı; sanayi ve teknoloji hisseleri öne çıkarken bankacılık geriledi.",
+          "source_label": "Yerel TV",
+          "url": "https://www.yereltv.com.tr/haber/bist-100-endeksi-10-bin-977-puandan-kapandi/92212"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP ve USDT/TRY: CoinGecko, 30 Kasım ~08:27 (Asia/Famagusta), 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$60.028",
+            "+%0,97"
+          ],
+          [
+            "ETH",
+            "$1.668,51",
+            "+%1,10"
+          ],
+          [
+            "SOL",
+            "$71,69",
+            "+%1,27"
+          ],
+          [
+            "XRP",
+            "$0,9418",
+            "+%0,87"
+          ],
+          [
+            "USDT/TRY",
+            "₺50,77",
+            "+%0,12"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin, Asya borsalarındaki yapay zekâ kaynaklı toparlanmayla yeniden 60.000 $'ın üzerine çıktı; Fed faiz artışı beklentisi ve tahvil getirileri baskı unsuru.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+        },
+        {
+          "text": "ABD spot Bitcoin ETF'leri kasımda 5 milyar $'ı aşan çıkışla piyasaya çıkışlarından bu yana en kötü aylarını yaşıyor.",
+          "source_label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-see-worst-month-022754575.html"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "ABD'nin Çinli firmaların yurt dışı veri merkezlerindeki Nvidia çiplerine erişimini kesen yeni kuralı, Çin ile ABD arasındaki yapay zekâ model farkını açabilir; Z.AI ve Moonshot'ta gecikme bekleniyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        },
+        {
+          "text": "ABD ITC, Maxell kamera patenti davasında bazı Galaxy S25 modelleri için ithalat yasağı kararı verdi; yasak 60 günlük başkanlık incelemesi sonrası yürürlüğe girebilir.",
+          "source_label": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Mitel MiCollab'daki 5 kimlik doğrulamasız açık, yama öncesi sıfırıncı gün olarak veri hırsızlığında kullanıldı; CISA KEV'e ekledi. MiCollab kullanıyorsanız 16 Kasım yamasını hemen uygulayın.",
+          "source_label": "SecurityWeek",
+          "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
+        },
+        {
+          "text": "ABD Hava Kuvvetleri'nin Cloud One bulut platformunun bilinmeyen bir yazılım açığıyla ihlal edildiği bildirildi; FBI, CIA ve Hazine'yi de etkileyen saldırı dalgasının parçası.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+        },
+        {
+          "text": "New Balance Japonya, üçüncü taraf KARTE analitik servisindeki ihlalde 3,74 milyon müşteri kaydının açığa çıktığını açıkladı; kart ve parola bilgisi yok.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+        },
+        {
+          "text": "Cacti ağ izleme yazılımındaki yamasız sıfırıncı gün için herkese açık PoC hâlâ ortada; Cacti panellerini internete kapalı tutun.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+        }
+      ]
+    }
+  ]
+}
