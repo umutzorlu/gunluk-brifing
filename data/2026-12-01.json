@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-01",
+  "date_label": "1 Aralık 2026 Salı",
+  "updated_at": "Asia/Famagusta ~08:35",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "BM Genel Sekreteri Guterres, 10 Aralık'ta New York'ta Cumhurbaşkanı Erhürman ve Rum lider Hristodulidis ile üçlü görüşme yapacak; amaç Kıbrıs sorununda ilerlemeyi teşvik etmek.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/3lu-gorusme-10-aralikta-new-yorkta-202256h.htm"
+        },
+        {
+          "text": "Tapu ve kadastro hizmetleri 3 Aralık Perşembe dijital sisteme geçiyor; geçiş nedeniyle bugün ve yarın (1–2 Aralık) tapu işlemi yapılamıyor.",
+          "source_label": "Kıbrıs Gerçek",
+          "url": "https://www.kibrisgercek.com/ustel-persembe-gunu-tapuda-dijital-donem-basliyor"
+        },
+        {
+          "text": "Meteoroloji Dairesi bugün alçak basınç ve cephe sistemi nedeniyle sağanak ve gök gürültülü sağanak bekliyor; sıcaklık 13–21 °C civarında.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621527-gok-gurultulu-yagmur-bekleniyor"
+        },
+        {
+          "text": "Milli Eğitim Bakanlığı, okulların tatil edildiği yönündeki iddiaları yalanladı; eğitim normal sürüyor.",
+          "source_label": "Kıbrıs Gerçek",
+          "url": "https://www.kibrisgercek.com/milli-egitim-bakanligindan-tatil-aciklamasi"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Süper Lig ve 1. Lig yayın ihalesini 2027-28'den itibaren 5 sezon için yıllık 342 milyon dolarla beIN Media kazandı (toplam 1,71 milyar $); Turkcell 339 milyon dolarda kaldı.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/canli-super-lig-ve-tff-1-lig-yayin-haklari-ihalesi-sonuclandi-bein-media-kazanan-taraf-oldu-43395976"
+        },
+        {
+          "text": "Kar nedeniyle Kırklareli'nin Demirköy, Kofçaz ve Vize ilçelerinde eğitime bugün ara verildi; Kars'ta taşımalı eğitime ara verildi.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/kirklareli-ve-karsta-egitime-kar-engeli-1753353"
+        },
+        {
+          "text": "Türkiye'nin de kurucu üye olduğu 100 milyar euroluk Savunma, Güvenlik ve Dayanıklılık Bankası'nın kuruluş anlaşması imzalandı; bankanın 2027'de faaliyete geçmesi hedefleniyor.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/100-milyar-euroluk-savunma-bankasi-kuruluyor-turkiye-de-kurucu-uye-1753329"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Kuzey Kore lideri Kim Jong Un, Xi Jinping'in davetiyle zırhlı trenle Pekin'e ulaştı; ilk resmi devlet ziyaretinde ekonomik iş birliği ve bölgesel konular masada.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        },
+        {
+          "text": "Trump, Axios'a İsrail'in yeni hükümet kurulmadan İran'a yeni saldırı yapmaması gerektiğini söyledi; Netanyahu'nun ABD desteği alamayınca saldırıdan geri adım attığı bildirildi.",
+          "source_label": "Axios",
+          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        },
+        {
+          "text": "Eski Filipinler Devlet Başkanı Duterte'nin UCM'deki davası Lahey'de başladı; 'uyuşturucuyla savaş' cinayetleri nedeniyle insanlığa karşı suçlamalarını reddetti.",
+          "source_label": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "text": "Los Angeles bugün şiddetli fırtına ve sel riski nedeniyle alarmda; Belediye Başkanı Bass halka evden çalışmayı ve yollardan uzak durmayı önerdi.",
+          "source_label": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-11-30/socal-storm-forecast-keeps-getting-worse-why-officials-are-so-worried"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "BIST 100 ve ABD spot endeksleri: 30 Kasım pazartesi kapanışı, önceki işlem gününe göre. Kurlar, ons altın, Brent ve ABD vadelileri: Yahoo Finance, 1 Aralık ~08:31 (Asia/Famagusta), 30 Kasım kapanışına göre. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (30 Kas kapanış)",
+            "10.944,88",
+            "-%0,29"
+          ],
+          [
+            "USD/TRY",
+            "50,823",
+            "+%0,06"
+          ],
+          [
+            "EUR/TRY",
+            "55,398",
+            "-%0,32"
+          ],
+          [
+            "GBP/TRY",
+            "66,336",
+            "-%0,35"
+          ],
+          [
+            "EUR/USD",
+            "1,0893",
+            "-%0,37"
+          ],
+          [
+            "GBP/USD",
+            "1,3051",
+            "-%0,34"
+          ],
+          [
+            "EUR/GBP",
+            "0,8345",
+            "-%0,04"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.660,0",
+            "-%0,16"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "₺5.980",
+            "—"
+          ],
+          [
+            "Brent (vadeli)",
+            "$89,76",
+            "-%6,17"
+          ],
+          [
+            "S&P 500 (30 Kas)",
+            "7.344,73",
+            "+%0,65"
+          ],
+          [
+            "Nasdaq (30 Kas)",
+            "24.479,21",
+            "+%1,45"
+          ],
+          [
+            "Dow Jones (30 Kas)",
+            "50.823,73",
+            "+%0,10"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.356,25",
+            "+%0,07"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.082,25",
+            "-%0,07"
+          ],
+          [
+            "Dow vadeli",
+            "50.863",
+            "+%0,02"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Brent petrol, Orta Doğu ihracatının toparlanması ve OPEC+'nın kapasite kararını ertelemesiyle arz fazlası beklentisiyle sert düştü; varil 90 doların altına indi.",
+          "source_label": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/markets/oil-prices-today-december-1-2026-brent-falls-below-91-as-opec-stalls-is-the-oil-market-bracing-for-a-bigger-surplus-wti-crude-commodity-prices-today-12399206"
+        },
+        {
+          "text": "Vadeli piyasalar Fed'in 9 Aralık'ta 25 baz puan faiz artırımını neredeyse tamamen fiyatlıyor; ABD 10 yıllık tahvil faizi ~%4,95 seviyesinde.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+        },
+        {
+          "text": "TÜİK 2026 3. çeyrek GSYH verisini bugün 10.00'da açıklıyor; ekonomistlerin yıllık büyüme beklentisi %2,7.",
+          "source_label": "CNBC-e",
+          "url": "https://www.cnbce.com/haberler/cnbc-e-buyume-anketi-ekonomistlerin-3-ceyrek-tahmini-ne-oldu-h42537"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP ve USDT/TRY: CoinGecko, 1 Aralık ~08:32 (Asia/Famagusta), 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$60.292",
+            "+%0,34"
+          ],
+          [
+            "ETH",
+            "$1.694,19",
+            "+%1,32"
+          ],
+          [
+            "SOL",
+            "$72,99",
+            "+%1,49"
+          ],
+          [
+            "XRP",
+            "$0,9495",
+            "+%0,46"
+          ],
+          [
+            "USDT/TRY",
+            "₺50,80",
+            "+%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "ABD spot Bitcoin ETF'leri kasımda 6,2 milyar dolarlık çıkışla kayıtlardaki en kötü ayını yaşadı.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+        },
+        {
+          "text": "BTC, Anthropic'in kriptografi araştırmasının yarattığı satışın ardından yeniden 60.000 doların üzerine çıktı.",
+          "source_label": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485"
+        },
+        {
+          "text": "Cosmos (ATOM) %15,7 yükselişle günün coin'i oldu.",
+          "source_label": "CoinCodex",
+          "url": "https://coincodex.com/article/96234/daily-market-update-for-december-01-2026/"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Anthropic, bir sonraki modelinin ön eğitimini güvenlik ve hizalama önlemleri için kasımdan en az ocağa (~6 hafta) erteledi.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
+        {
+          "text": "Nvidia, ABD dışındaki neocloud sağlayıcılarından GPU kimliği ve konumunu doğrulayan Fleet Intelligence'ı kullanmalarını zorunlu tutuyor; amaç kaçakçılığı önlemek.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "text": "Google, arama geçmişini silmeden gelecekteki Search etkinliğinin üretken yapay zekâ eğitiminde kullanılmasını kapatma seçeneği getiriyor; özellik aylar içinde dünya geneline yayılacak.",
+          "source_label": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "text": "Anthropic, bazı lattice tabanlı (post-kuantum) şifrelere teorik bir kuantum saldırısı buldu; uzmanlara göre ML-KEM/ML-DSA için pratik bir kırılma değil, RSA'yı da etkilemiyor.",
+          "source_label": "WIRED",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "WordPress WP Rocket eklentisindeki kritik kimlik doğrulamasız RCE açığı (CVE-2026-125812) aktif olarak sömürülüyor. Pratik: 3.24.2'ye hemen güncelleyin, wp-content'te beklenmedik wp-media-*.php dosyalarını kontrol edin.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+        },
+        {
+          "text": "Google Authenticator 5.2.2, iOS 27'de açılışta çöküp 2FA kodlarına erişimi engelledi; düzeltme 5.2.3'te. Pratik: App Store'dan güncelleyin, uygulamayı silmeyin.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+        },
+        {
+          "text": "CISA, aktif sömürülen Rejetto HFS (CVE-2026-61500) ve TYPO3 CMS (CVE-2026-125160) açıklarını KEV kataloğuna ekledi. Pratik: HFS 3.2.1+ ve güncel TYPO3 sürümlerine geçin.",
+          "source_label": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "text": "Türkiye'de X hesaplarına yönelik siber saldırı soruşturmasında gözaltına alınan 4 şüpheliden 3'ü tutuklandı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/x-hesaplarina-siber-saldiri-sorusturmasi-gozaltina-alinan-3-zanli-tutuklandi-1753328"
+        }
+      ]
+    }
+  ]
+}
