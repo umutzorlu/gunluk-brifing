@@ -1,0 +1,282 @@
+{
+  "date_label": "2 Aralık 2026 Çarşamba",
+  "date": "2026-12-02",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "KKTC 6 Aralık Pazar günü erken genel seçime gidiyor: 227.642 seçmen Meclis'teki 50 sandalye için oy kullanacak. YSK, sandıkta kabul edilecek kimlik belgelerini (KKTC/TC kimlik kartı, pasaport, ehliyet vb.) duyurdu.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621323-6-aralikta-227-bin-642-secmen-meclisteki-50-sandalye-icin-oy-kullanacak-nerede-ve-nasil-oy-kullanacagim"
+        },
+        {
+          "text": "Seçim öncesi koalisyon hesapları: YDP lideri Latif Akça, CTP ile hükümet ortaklığına kapalı olmadıklarını açıkladı.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621630-latif-akcadan-ustele-elestiri-ctpye-koalisyon-mesaji-hukumet-ortakligina-kapali-degiliz"
+        },
+        {
+          "text": "Rum tarafındaki 'Maraş Belediye Başkanı' Simos Yoannu, Başbakan Üstel'in kapalı Maraş'taki depreme dayanıksız binaların yıkılacağı açıklamalarını BM gündemine taşıyacağını söyledi.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/maras-belediye-baskani-ustelin-aciklamalarini-bmye-tasiyacak-202270h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "TÜİK: Türkiye ekonomisi 2026'nın 3. çeyreğinde yıllık %3,0 büyüdü (beklenti ~%2,7); çeyreklik büyüme %0,6. Tarım güçlü artarken inşaat ve yatırımlar geriledi.",
+          "source_label": "T24",
+          "url": "https://t24.com.tr/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-yatirimlar-ve-insaat-geriledi,1361810"
+        },
+        {
+          "text": "Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini belirterek Türkiye'ye F-35 vereceklerini söyledi; Bakan Güler Pentagon temaslarında F-35 programına dönüşü öncelik olarak vurguladı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/dunya/trump-turkiyeye-f-35-verecegiz-1753497"
+        },
+        {
+          "text": "Meteoroloji İstanbul dahil 19 il için kar, sağanak ve fırtına nedeniyle sarı kodlu uyarı verdi; bazı il ve ilçelerde eğitime kar engeli var.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/live-dondurucu-soguk-etkisini-artiriyor-istanbul-dahil-19-ilde-alarm-meteoroloji-saat-verdi-kar-saganak-yagis-ve-firtina-bazi-il-ve-43398035"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Efsanevi yatırımcı ve Berkshire Hathaway'in onursal başkanı Warren Buffett 1 Aralık'ta 96 yaşında hayatını kaybetti.",
+          "source_label": "AP News",
+          "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+        },
+        {
+          "text": "Trump, ABD'nin İran'la 'hiçbir şekilde' anlaşma aramadığını söyledi; İran Körfez petrol ihracatını tehdit ederken Hürmüz'de tankerlerin mayına çarptığını iddia etti, ABD yalanladı.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+        },
+        {
+          "text": "Rusya'nın Kiev'e gündüz düzenlediği füze ve İHA saldırısında en az 5 kişi öldü, 62 kişi yaralandı; İngiltere büyükelçisinin konutu da hasar gördü.",
+          "source_label": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/"
+        },
+        {
+          "text": "Senegal'den İspanya'ya giden 395 kişilik göçmen teknesi Moritanya açıklarında alabora oldu; en az 224 kişi öldü.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "BIST 100 ve ABD spot endeksleri: 1 Aralık salı kapanışı, önceki işlem gününe göre. Kurlar, ons altın, Brent ve ABD vadelileri: Yahoo Finance, 2 Aralık ~08:27 (Asia/Famagusta), 1 Aralık kapanışına göre. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (1 Ara kapanış)",
+            "11.140,60",
+            "+%1,79"
+          ],
+          [
+            "USD/TRY",
+            "50,777",
+            "-%0,10"
+          ],
+          [
+            "EUR/TRY",
+            "55,278",
+            "-%0,16"
+          ],
+          [
+            "GBP/TRY",
+            "66,204",
+            "-%0,21"
+          ],
+          [
+            "EUR/USD",
+            "1,0865",
+            "-%0,17"
+          ],
+          [
+            "GBP/USD",
+            "1,3017",
+            "-%0,18"
+          ],
+          [
+            "EUR/GBP",
+            "0,8344",
+            "-%0,01"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.623,1",
+            "-%0,13"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "₺5.915",
+            "—"
+          ],
+          [
+            "Brent (vadeli)",
+            "$93,06",
+            "-%1,83"
+          ],
+          [
+            "S&P 500 (1 Ara)",
+            "7.404,20",
+            "+%0,81"
+          ],
+          [
+            "Nasdaq (1 Ara)",
+            "24.800,05",
+            "+%1,31"
+          ],
+          [
+            "Dow Jones (1 Ara)",
+            "50.935,33",
+            "+%0,22"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.389,75",
+            "-%0,34"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.298,75",
+            "-%0,96"
+          ],
+          [
+            "Dow vadeli",
+            "50.990",
+            "+%0,02"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Wall Street yapay zekâ ve çip hisselerinin öncülüğünde üçüncü gün de yükseldi: S&P 500 %0,81, Nasdaq %1,31 arttı. BIST 100 de %1,79 yükselişle 11.140 puandan kapandı.",
+          "source_label": "AP News",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+        },
+        {
+          "text": "ABD 10 yıllık tahvil faizi yeniden %5'in üzerine çıktı; piyasalar Fed'in 9 Aralık'ta 25 baz puan faiz artırımını neredeyse tamamen fiyatlıyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+        },
+        {
+          "text": "Berkshire Hathaway, Buffett'ın vefatını resmi açıklamayla duyurdu; şirket yönetimi Greg Abel'da.",
+          "source_label": "Berkshire Hathaway",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP ve USDT/TRY: CoinGecko, 2 Aralık ~08:28 (Asia/Famagusta), 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$59.861",
+            "-%0,75"
+          ],
+          [
+            "ETH",
+            "$1.668,11",
+            "-%1,54"
+          ],
+          [
+            "SOL",
+            "$72,33",
+            "-%1,04"
+          ],
+          [
+            "XRP",
+            "$0,9443",
+            "-%0,59"
+          ],
+          [
+            "USDT/TRY",
+            "₺50,81",
+            "+%0,05"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "BTC, Nvidia'ya yönelik incelemenin yapay zekâ rallisini durdurmasıyla 60.000 $ civarında dalgalanıyor (~59.500–61.400 $ aralığı).",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+        },
+        {
+          "text": "ABD spot Bitcoin ETF'leri kasımda 6,2 milyar $ net çıkışla tarihin en kötü ayını yaşadı.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+        },
+        {
+          "text": "Fidelity, Delaware'de 'Fidelity Hyperliquid Fund' tröstü kurduğunu doğruladı; henüz SEC başvurusu veya spot HYPE ETF taahhüdü yok.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Nvidia, SpaceX ile birlikte yörüngede çalışacak, radyasyona dayanıklı 'Kyber Galaxy' (72 Rubin GPU'lu Vera Rubin NVL72) uzay bilişim sistemini tanıttı; ilk fırlatma 2027'de.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+        },
+        {
+          "text": "AWS re:Invent'te Nvidia Vera Rubin tabanlı EC2 P7 sunucuları genel kullanıma açıldı; çıkarım odaklı Trainium3SR sınırlı önizlemede.",
+          "source_label": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+        },
+        {
+          "text": "OpenAI, siber güvenlik görevlerine odaklı GPT-6.2 Cyber modelini duyurdu; uygun müşteriler API, Codex ve Amazon Bedrock üzerinden erken erişim alabiliyor.",
+          "source_label": "Digit",
+          "url": "https://www.digit.in/news/general/openai-announces-gpt-62-cyber-ai-model-claims-it-offers-unprecedented-cybersecurity-capabilities.html"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Rejetto HFS açığı (CVE-2026-61500) Check Point sunucularını hedefleyen saldırılarda kullanılıyor; CISA federal kurumlara 3 Aralık'a kadar yama talimatı verdi. Pratik: HFS kullanıyorsanız 3.2.1+ sürümüne hemen güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+        },
+        {
+          "text": "WordPress WP Rocket eklentisindeki kritik kimlik doğrulamasız RCE (CVE-2026-125812, CVSS 9.8) aktif sömürülüyor. Pratik: HestiaCP'deki PHP/WordPress sitelerinde WP Rocket'ı 3.24.2'ye güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        },
+        {
+          "text": "Japonya'nın en büyük elektrik üreticisi JERA, 28 Kasım'daki yetkisiz erişimde veri sızdırıldığını doğruladı; santral operasyonları etkilenmedi.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+        },
+        {
+          "text": "Microsoft Store'da sahte 2FA ve yapay zekâ uygulamalarının arka kapı barındırdığı tespit edildi. Pratik: 2FA uygulamalarını yalnızca resmi yayıncıdan indirin.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+        }
+      ]
+    }
+  ]
+}
