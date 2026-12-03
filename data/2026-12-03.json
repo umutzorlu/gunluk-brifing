@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-03",
+  "date_label": "3 Aralık 2026 Perşembe",
+  "updated_at": "Asia/Famagusta ~08:35",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "BM Genel Sekreteri Guterres, 10 Aralık'ta New York'ta Cumhurbaşkanı Tufan Erhürman ve Rum lider Hristodulidis ile üçlü görüşme yapacak. Amaç, müzakerelerin yeniden başlaması için koşulları belirlemek.",
+          "source_label": "Bugün Kıbrıs",
+          "url": "https://bugunkibris.com/kibris-sorununda-uclu-gorusmenin-tarihi-kesinlesti-erhurman-ve-hristodulidis-10-aralikta-new-yorkta/"
+        },
+        {
+          "text": "Başbakan Üstel: Koşulsuz bedelli askerlik yedi asgari ücret karşılığında 28 gün olacak; yasa yeni hükümet kurulduktan sonra ilk 30 günde Meclis'e gelecek, ödeme güçlüğü çekenlere düşük faizli kredi sağlanacak.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621765-ustel-kosulsuz-bedelli-askerlik-yedi-asgari-ucret-28-gun-olacak"
+        },
+        {
+          "text": "6 Aralık Pazar erken genel seçimine 3 gün kaldı: 227.642 seçmen 50 milletvekilini seçecek; seçim propagandası 5 Aralık'ta sona eriyor.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621323-6-aralikta-227-bin-642-secmen-meclisteki-50-sandalye-icin-oy-kullanacak-nerede-ve-nasil-oy-kullanacagim"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Halk TV soruşturmasının üçüncü dalgasında gözaltındaki 9 kişiden 6'sı tutuklandı; Ece Üner'e ev hapsi ve yurt dışı çıkış yasağı verildi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/halk-tvde-6-tutuklama-ece-unere-ev-hapsi-43397938"
+        },
+        {
+          "text": "Motorine üç günde ikinci büyük zam geldi (litrede yaklaşık 3,1–3,2 TL); LPG'de ise yaklaşık 4,2 TL indirim var.",
+          "source_label": "Ulusal Kanal",
+          "url": "https://www.ulusal.com.tr/ekonomi/3-aralik-2026-persembe-guncel-akaryakit-fiyatlari-aciklandi-motorine-uc-gunde-ikinci-buyuk-zam-geldi-15105874"
+        },
+        {
+          "text": "TÜİK kasım enflasyonunu bugün açıklıyor; ekimde yıllık TÜFE %29,77, aylık %2,58 olmuştu.",
+          "source_label": "Ekonomi Manşeti",
+          "url": "https://ekonomimanseti.com/faiz-enflasyon/kasim-ayi-enflasyon-oranlari-aciklandi-mi-tuik-ile-2026-kasim-ayi-enflasyon-oranlari-ne-9105"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Rusya'nın Ukrayna'ya saldırılarında 25 kişi öldü; Kiev'de Almanya Büyükelçiliği binası da hasar gördü, personel yaralanmadı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+        },
+        {
+          "text": "Devrim Muhafızları Hürmüz'de iki tankerin mayına çarptığını öne sürdü (bağımsız teyit yok); İran, enerji tesisleri vurulursa bölgedeki petrol terminallerini hedef alacağını söyledi. Rubio, Trump'ın acil saldırı ihtiyacı görmediğini belirtti.",
+          "source_label": "World Watch",
+          "url": "https://worldwatch.media/en/digest/2026-12-03"
+        },
+        {
+          "text": "BM Yemen Temsilcisi Grundberg, ülkenin cephelerin kaydığı tehlikeli bir sarmala girdiğini Güvenlik Konseyi'ne bildirdi.",
+          "source_label": "Xinhua",
+          "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html"
+        },
+        {
+          "text": "Gazze'de fırtına 20 binden fazla yerinden edilmiş çadırını su altında bıraktı ya da hasar verdi.",
+          "source_label": "Xinhua",
+          "url": "https://english.news.cn/20261203/e3c889415bba4a58a15ecdf8bc5b005e/c.html"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "BIST 100 ve ABD spot endeksleri: 2 Aralık çarşamba kapanışı, önceki işlem gününe göre. Kurlar, ons altın, Brent ve ABD vadelileri: Yahoo Finance, 3 Aralık ~08:31 (Asia/Famagusta), önceki kapanışa göre. Brent'te vadeli kontrat geçişi nedeniyle günlük değişim doğrulanamadı. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (2 Ara kapanış)",
+            "11.107,58",
+            "-%0,30"
+          ],
+          [
+            "USD/TRY",
+            "50,881",
+            "+%0,05"
+          ],
+          [
+            "EUR/TRY",
+            "55,178",
+            "-%0,16"
+          ],
+          [
+            "GBP/TRY",
+            "65,966",
+            "-%0,42"
+          ],
+          [
+            "EUR/USD",
+            "1,0823",
+            "-%0,32"
+          ],
+          [
+            "GBP/USD",
+            "1,2964",
+            "-%0,39"
+          ],
+          [
+            "EUR/GBP",
+            "0,8346",
+            "+%0,05"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.686,6",
+            "+%0,19"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "₺6.031",
+            "—"
+          ],
+          [
+            "Brent (vadeli)",
+            "$92,16",
+            "—"
+          ],
+          [
+            "S&P 500 (2 Ara)",
+            "7.401,26",
+            "-%0,04"
+          ],
+          [
+            "Nasdaq (2 Ara)",
+            "24.689,01",
+            "-%0,45"
+          ],
+          [
+            "Dow Jones (2 Ara)",
+            "51.257,32",
+            "+%0,63"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.408,50",
+            "-%0,08"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.498,75",
+            "+%0,31"
+          ],
+          [
+            "Dow vadeli",
+            "51.096",
+            "-%0,46"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Piyasalar 9 Aralık'taki Fed toplantısında 25 baz puan faiz artışını neredeyse tamamen fiyatlıyor; ABD 10 yıllık tahvil faizi %5'in üzerinde.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+        },
+        {
+          "text": "BIST 100 dün %0,30 düşüşle 11.107,58'den kapandı; Kapalıçarşı'da gram altın %1,23 artışla 5.972 TL oldu.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343"
+        },
+        {
+          "text": "Dolar/TL son dönemin en yüksek seviyesini gördü.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/ntvpara/dolar-son-donemin-en-yuksek-seviyesini-gordu-1753685"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP ve USDT/TRY: CoinGecko, 3 Aralık ~08:31 (Asia/Famagusta), 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$57.305",
+            "-%4,23"
+          ],
+          [
+            "ETH",
+            "$1.601,23",
+            "-%3,94"
+          ],
+          [
+            "SOL",
+            "$68,36",
+            "-%5,44"
+          ],
+          [
+            "XRP",
+            "$0,9069",
+            "-%3,93"
+          ],
+          [
+            "USDT/TRY",
+            "₺50,83",
+            "+%0,00"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin, Fed'in 50 baz puan artırabileceği konuşmalarının geri dönmesiyle 57 bin doların altına indi.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+        },
+        {
+          "text": "Bitcoin ETF'leri 10 günlük çıkış serisini 190 milyon dolarlık girişle bitirdi, ancak balina satışları ve likidasyonlar baskın geldi.",
+          "source_label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/bitcoin-etf-inflows-snap-outflow-streak/"
+        },
+        {
+          "text": "CryptoQuant, talep zayıf kalırsa 50 bin dolar seviyesinin gündeme gelebileceği uyarısında bulundu; OCC, World Liberty'nin USD1 stablecoin'ini incelemeyi planlıyor.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "OpenAI, SpaceX bünyesindeki Grok Build'in (eski Cursor) modellerine erişimini kesme planından yeni anlaşmayla vazgeçti.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        },
+        {
+          "text": "Google, öncekinden 3 kattan fazla hızlı gerçek zamanlı ses modeli Gemini 4 Live'ı ve Gemini 4 Live Translate'i (Translate ve Meet) kullanıma sundu.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "text": "AWS, AI Factories ile Anthropic Claude modellerini ilk kez müşterilerin kendi veri merkezlerinde çalıştırılabilir hale getiriyor.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Yunanistan Dışişleri ve Adalet bakanlıklarına siber saldırı: Çin bağlantılı VAPOR PANDA grubunun gizli olmayan e-posta sistemine ve VPN bilgileriyle iç ağa eriştiği bildirildi; gizli sistemin ihlal edilmediği açıklandı. Bölgemiz için önemli: VPN ve e-posta yönetici hesaplarında MFA ve anahtar rotasyonu.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/yunanistan-disisleri-ve-adalet-bakanligina-siber-saldiri-964968.html"
+        },
+        {
+          "text": "Foxconn ve Accenture, fidye yazılımı gruplarının (WhiteArmor, INC Ransom) iddialarının ardından veri ihlallerini doğruladı; iki şirket de etkinin sınırlı olduğunu söyledi.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+        },
+        {
+          "text": "CISA, aktif istismar edilen Rejetto HFS (CVE-2026-61500) ve TYPO3 CMS açıklarını KEV kataloğuna ekledi; federal kurumlara bugüne kadar yama süresi verildi. HFS veya TYPO3 kullanıyorsanız hemen güncelleyin.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+        },
+        {
+          "text": "Terapi platformu LifeStance, üçüncü taraf tedarikçi kaynaklı ihlalin 2,1 milyon kişiyi etkilediğini doğruladı; saldırganlar hastalara toplu e-posta attı.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+        }
+      ]
+    }
+  ]
+}
