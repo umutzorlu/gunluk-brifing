@@ -1,0 +1,282 @@
+{
+  "date_label": "5 Aralık 2026 Cumartesi",
+  "date": "2026-12-05",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Yarın (6 Aralık) milletvekilliği erken genel seçimi ve yerel seçimler yapılıyor; oy verme 08.00–18.00 arası. Seçim propagandası bugün saat 18.00'de sona eriyor.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/secim-propagandasi-yarin-saat-18-00de-sona-erecek-202409h.htm"
+        },
+        {
+          "text": "YSK Başkanı Özerdağ seçime tamamen hazır olduklarını söyledi; milletvekilliği ilk sonuçlarının saat 23.00'e kadar tamamlanması hedefleniyor.",
+          "source_label": "Son Dakika Kıbrıs",
+          "url": "https://sondakikakibris.com/haber/ozerdag-secime-tamamen-haziriz-ilk-sonuclari-saat-23-00e-kadar-tamamlamayi-hedefliyoruz"
+        },
+        {
+          "text": "BM, Kıbrıs sorununda tarafların görüş birliklerinin yazılmasını tamamladı; metnin 10 Aralık New York üçlü görüşmesinde liderlere sunulup sunulmayacağı belirsiz.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/kibris-sorununda-taraflarin-gorus-birliklerinin-yazilmasi-tamamlandi-202388h.htm"
+        },
+        {
+          "text": "Sağlık Bakanlığı, Filo Jet faciasına ilişkin DNA incelemelerinin halen sürdüğünü açıkladı.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n621751-saglik-bakanligindan-filo-jet-faciasina-iliskin-aciklama-dna-incelemeleri-halen-devam-ediyor"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "TBMM'de kurulan \"Terörsüz Türkiye\" İzleme Komisyonu ilk kez toplandı; çalışma usul ve esasları oy birliğiyle kabul edildi.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/izleme-komisyonu-ilk-kez-toplandi-tbmm-baskani-kurtulmus-komisyon-raporu-tarihi-bir-kapi-araladi-1753855"
+        },
+        {
+          "text": "Eyüpsultan Belediyesi başkan vekilliği mahkeme kararıyla AKP'ye geçti; CHP karara itiraz edecek.",
+          "source_label": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/eyupsultan-belediyesi-mahkeme-yoluyla-akp-ye-gecti-chp-karara-itiraz-edecek-2562065"
+        },
+        {
+          "text": "OECD Aralık raporunda Türkiye için ortalama enflasyon beklentisi 2026'da %31,2, 2027'de %24,8, 2028'de %16,8.",
+          "source_label": "CNBC-e",
+          "url": "https://www.cnbce.com/haberler/oecdden-turkiye-ekonomisi-icin-yeni-tahmin-buyume-ve-enflasyon-h43305"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Bir ABD F-16'sı Hürmüz Boğazı yakınında düştü; pilot bir insansız deniz aracıyla kurtarıldı, durumu iyi. CENTCOM ayrıca mayın döşediğinden şüphelenilen bir İran deniz drone'unu imha etti.",
+          "source_label": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+        },
+        {
+          "text": "Putin, aralık ortasında Miami'de yapılacak G20 zirvesine katılmayacak; Rus heyetine Lavrov başkanlık edecek.",
+          "source_label": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/93596"
+        },
+        {
+          "text": "Eski ABD Ulusal Güvenlik Danışmanı John Bolton, gizli bilgileri usulsüz saklamaktan 6 ay hapis cezasına çarptırıldı.",
+          "source_label": "AP",
+          "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "BIST 100 ve ABD spot endeksleri: 4 Aralık cuma kapanışı, önceki işlem gününe göre. Kurlar, ons altın, Brent ve ABD vadelileri: Yahoo Finance, cuma kapanışı (piyasalar hafta sonu kapalı), önceki kapanışa göre. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (4 Ara kapanış)",
+            "10.922,46",
+            "+%0,31"
+          ],
+          [
+            "USD/TRY",
+            "50,962",
+            "+%0,15"
+          ],
+          [
+            "EUR/TRY",
+            "55,164",
+            "-%0,29"
+          ],
+          [
+            "GBP/TRY",
+            "66,169",
+            "-%0,36"
+          ],
+          [
+            "EUR/USD",
+            "1,0830",
+            "-%0,13"
+          ],
+          [
+            "GBP/USD",
+            "1,2988",
+            "-%0,22"
+          ],
+          [
+            "EUR/GBP",
+            "0,8336",
+            "+%0,07"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.783,3",
+            "+%0,33"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "₺6.199",
+            "—"
+          ],
+          [
+            "Brent (vadeli)",
+            "$91,63",
+            "-%1,41"
+          ],
+          [
+            "S&P 500 (4 Ara)",
+            "7.297,07",
+            "-%1,47"
+          ],
+          [
+            "Nasdaq (4 Ara)",
+            "24.186,78",
+            "-%2,37"
+          ],
+          [
+            "Dow Jones (4 Ara)",
+            "50.760,79",
+            "-%0,77"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.305,00",
+            "-%1,49"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.937,75",
+            "-%2,60"
+          ],
+          [
+            "Dow vadeli",
+            "50.809",
+            "-%0,84"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Wall Street cuma günü yapay zekâ satışıyla sert düştü: Nasdaq %2,37, S&P 500 %1,47 geriledi; Nvidia 10-Q dosyalamasını erteleyeceği haberiyle yaklaşık %8 düştü.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        },
+        {
+          "text": "WSJ'e göre OpenAI kasımı yaklaşık 50 milyar dolar yıllıklandırılmış gelirle, hedefin ~%20 altında kapattı; çip ve bulut hisselerine baskı yaptı.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "text": "BIST 100 haftanın son gününü %0,31 artıyla 10.922 puandan kapattı; dolar/TL 50,96 civarında.",
+          "source_label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/XU100.IS/"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: Yahoo Finance, 5 Aralık ~08:25 (Asia/Famagusta), 24 saatlik değişim. USDT/TRY: BtcTurk, 5 Aralık ~08:25, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$44.878",
+            "-%13,76"
+          ],
+          [
+            "ETH",
+            "$1.408,33",
+            "-%9,79"
+          ],
+          [
+            "SOL",
+            "$57,87",
+            "-%14,11"
+          ],
+          [
+            "XRP",
+            "$0,7473",
+            "-%11,31"
+          ],
+          [
+            "USDT/TRY",
+            "₺51,45",
+            "+%1,17"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin 42.000 doların altını gördü; kaldıraçlı pozisyonlar ve BTC teminatlı borçlular risk altında. Sabah itibarıyla ~44.900 $ civarında.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+        },
+        {
+          "text": "Düşüşü, OpenAI'ın şifrelemeyi kırabilecek bir buluş yaptığı söylentisi tetikledi; OpenAI araştırmacıları iddiayı yalanladı ama panik ve likidasyonlar sürdü.",
+          "source_label": "MLQ.ai",
+          "url": "https://mlq.ai/news/no-openai-has-not-proved-p-bqp-one-of-its-researchers-says/"
+        },
+        {
+          "text": "ApeChain'deki bir yield muhasebe açığıyla 1 APE 268 milyon APE'ye şişirildi; saldırgan ~9,9 milyon $ değerinde APE çekti.",
+          "source_label": "The Defiant",
+          "url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Cloudflare \"Project Quantum Leap\" ile 2027'de tamamen kuantum sonrası şifrelemeye geçeceğini duyurdu; yapay zekâ kaynaklı kırılma endişeleri takvimi öne çekti.",
+          "source_label": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        },
+        {
+          "text": "Trump, Kongre'de çip kaçakçılığı sorgusuyla karşılaşan Nvidia CEO'su Jensen Huang'ın ifadesinde suç unsuru olmadığını söyledi.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+        },
+        {
+          "text": "Google Chrome 158 güncellemesi 21'i kritik toplam 229 açığı kapattı; istismar bildirilmedi. Tarayıcıyı güncelleyin.",
+          "source_label": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "CISA, aktif istismar edilen 3 açığı KEV'e ekledi: Ping Identity PingIDM (CVE-2026-80325/80326) ve Microsoft Azure API Management (CVE-2026-139934). PingIDM kullananlar 8.1.2/8.0.3/7.5.4'e güncellemeli.",
+          "source_label": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "text": "Woolworths, 14 milyon Avustralyalıya ait kayıtların bulunduğu müşteri veritabanına erişildiğini açıkladı (ad, doğum tarihi, adres, e-posta, telefon).",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+        },
+        {
+          "text": "Foxconn, WhiteArmor grubunun 15 milyon $ fidye talebinin ardından sunucularının ele geçirildiğini doğruladı; operasyonların normal sürdüğünü söyledi.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        },
+        {
+          "text": "USOM 3–4 Aralık'ta Linux Kernel (69 CVE), WatchGuard, Zimbra, Docker Desktop gibi ürünler için 25 güvenlik bildirimi yayımladı; sunucularınızı güncelleyin.",
+          "source_label": "SiberMagazin",
+          "url": "https://www.sibermagazin.com/haber/2026-12-04-linux-kernel-guvenlik-guncellemesi-usom-tr-26-1651/"
+        }
+      ]
+    }
+  ]
+}
