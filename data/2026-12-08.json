@@ -1,0 +1,282 @@
+{
+  "date_label": "8 Aralık 2026 Salı",
+  "date": "2026-12-08",
+  "updated_at": "Asia/Famagusta ~08:35",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "CTP Genel Başkanı Sıla Usar İncirli, 25 sandalyeyle çoğunluğa bir sandalye uzak kalan partisinin koalisyon görüşmelerini hızla yürüteceğini söyledi; en olası ortak TDP olarak görülüyor.",
+          "source_label": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/dunya/kktc-nin-mustakbel-basbakani-incirli-cumhuriyet-e-konustu-ada-da-federal-cozume-isaret-2562919"
+        },
+        {
+          "text": "EL-SEN: Teknecik (215 MW) ve AKSA (145 MW) toplam 360 MW üretirken talep 450 MW'a çıkınca 90 MW açık oluşuyor; elektrik kesintileri yeniden başladı. Sendika yeni hükümetten acil kalıcı çözüm istiyor.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/el-sen-uretim-acigi-90-mwa-ulasti-yine-karanliktayiz-202503h.htm"
+        },
+        {
+          "text": "Erken genel seçimin kesinleşen sonuçlarıyla yeni Meclis'in 50 milletvekili belli oldu; tüm belediyelerde meclis üyeleri de belirlendi.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/iste-yeni-50-milletvekili-202477h.htm"
+        },
+        {
+          "text": "Cumhurbaşkanı Erdoğan, seçimi kazanan CTP lideri İncirli'yi telefonla arayarak tebrik etti.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/erdogandan-incirliye-tebrik-telefonu-202496h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ 61 yaşında hayatını kaybetti; yarın son yolculuğuna uğurlanacak.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cwzd97dee843o"
+        },
+        {
+          "text": "İBB'ye kara para aklama operasyonu: 32 şüpheli hakkında gözaltı kararı verildi, aralarında İBB Genel Sekreteri Volkan Demir'in de bulunduğu 20 kişi gözaltına alındı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/ibbye-kara-para-operasyonu-32-supheliye-gozalti-karari-1754444"
+        },
+        {
+          "text": "TBMM Genel Kurulu'nda 2027 bütçesinin görüşmeleri başladı; ilk güne eylülden beri gündemdeki fon soruşturmaları damga vurdu.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Pentagon, ABD hükümeti 11 Aralık'taki bütçe son tarihinde kapanırsa Avrupa'dan asker çekmeye ve Ukrayna yardımını durdurmaya hazırlanıyor; amaç Kongre'yi anlaşmaya zorlamak.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+        },
+        {
+          "text": "Esad rejiminin düşüşünün ikinci yılında Suriye daha istikrarlı ve güvenli olsa da birçok Suriyeli yaşamın Esad dönemine göre zorlaştığını söylüyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo"
+        },
+        {
+          "text": "12 yıl önce kaybolan MH370 uçağı için arama yeniden başladı; aileler umudunu koruyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Kurlar, ons altın (COMEX vadeli), Brent ve ABD vadelileri: Yahoo Finance, 8 Aralık ~08:34 (Asia/Famagusta), önceki günlük kapanışa göre. BIST 100 ve ABD spot endeksleri: 7 Aralık kapanışı. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (7 Ara kapanış)",
+            "10.692,37",
+            "-%2,11"
+          ],
+          [
+            "USD/TRY",
+            "50,9670",
+            "-%0,02"
+          ],
+          [
+            "EUR/TRY",
+            "55,5151",
+            "+%0,54"
+          ],
+          [
+            "GBP/TRY",
+            "66,2870",
+            "+%0,05"
+          ],
+          [
+            "EUR/USD",
+            "1,0873",
+            "+%0,47"
+          ],
+          [
+            "GBP/USD",
+            "1,2990",
+            "+%0,04"
+          ],
+          [
+            "EUR/GBP",
+            "0,8367",
+            "+%0,40"
+          ],
+          [
+            "Altın ons (COMEX vadeli, $)",
+            "3.808,5",
+            "+%0,63"
+          ],
+          [
+            "Gram altın (hesaplanan, TL)",
+            "6.241",
+            "+%0,60"
+          ],
+          [
+            "Brent ($/varil)",
+            "89,62",
+            "-%0,30"
+          ],
+          [
+            "S&P 500 (7 Ara kapanış)",
+            "7.222,54",
+            "-%1,02"
+          ],
+          [
+            "Nasdaq (7 Ara kapanış)",
+            "23.826,04",
+            "-%1,49"
+          ],
+          [
+            "Dow Jones (7 Ara kapanış)",
+            "50.421",
+            "-%0,67"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.256,75",
+            "+%0,35"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.703,25",
+            "+%0,80"
+          ],
+          [
+            "Dow vadeli",
+            "50.557",
+            "+%0,15"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Nvidia hisseleri düşüşünü sürdürdü: şirket, CEO Jensen Huang'ın ilişkisiyle bağlantılı olarak finansal raporlama iç kontrollerinde \"önemli zayıflıklar\" bulduğunu ve finansal raporunu ertelediğini açıkladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+        },
+        {
+          "text": "Tesla ile SpaceX arasındaki dev birleşme görüşmeleri sona erdi; birleşme tarihin en büyüklerinden biri olacaktı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+        },
+        {
+          "text": "Yatırımcılar bu hafta Fed'in yılın son faiz kararına odaklanıyor; piyasada faiz artırımı bekleniyor.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: Yahoo Finance, 8 Aralık ~08:34 (Asia/Famagusta), günlük değişim (UTC gün başına göre). USDT/TRY: BtcTurk, 8 Aralık ~08:34, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$47.648",
+            "+%2,67"
+          ],
+          [
+            "ETH",
+            "$1.454,83",
+            "+%1,65"
+          ],
+          [
+            "SOL",
+            "$60,02",
+            "-%2,01"
+          ],
+          [
+            "XRP",
+            "$0,7977",
+            "+%3,58"
+          ],
+          [
+            "USDT/TRY (BtcTurk)",
+            "51,018",
+            "-%0,06"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin yaklaşık üç yılın dibinden toparlandı; ancak piyasadaki korku endeksi rekor seviyede ve beklenen Fed faiz artırımı yükselişi tehdit ediyor.",
+          "source_label": "Decrypt",
+          "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high"
+        },
+        {
+          "text": "Binance, yapay zeka ve kuantum güvenlik endişeleri ortasında 340 bini aşkın BTC'yi (yaklaşık 15 milyar $) yeni adreslere taşıdı ve sektörün hazırlığı için en az 10 milyon $ ayırdı.",
+          "source_label": "Decrypt",
+          "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+        },
+        {
+          "text": "BlackRock ve Fidelity'nin de aralarında olduğu dokuz Bitcoin Security Consortium üyesi, ağa kuantum sonrası imzaların getirilmesi için kaynak taahhüt etti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "İngiltere'de 16 yaş altına sosyal medya yasağı Mayıs'ta başlıyor; YouTube, Facebook, Instagram, Snapchat ve TikTok dahil yaklaşık 200 hizmet kapsama girebilir.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+        },
+        {
+          "text": "OpenAI CEO'su, OpenAI ve Anthropic modellerinin güvenlik sistemlerinde açık bulmasının ardından ABD hükümetinin yapay zeka şirketleriyle daha yakın çalışmak istediğini söyledi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
+        },
+        {
+          "text": "NASA, Ağustos'ta fırlatılan Nancy Grace Roman Uzay Teleskobu'nun ilk yedi görüntüsünü yayımladı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Şirket içi Exchange Server'ın Outlook Web Access arayüzünde aktif istismar edilen sıfırıncı gün açığı (CVE-2026-145693, CVSS 9.3): özel hazırlanmış e-posta kurbanın oturumunda kod çalıştırıyor; yama yok, Exchange Online etkilenmiyor. Acil Durum Azaltma (EM) korumasının açık olduğunu hemen kontrol edin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        },
+        {
+          "text": "TeamViewer, uzaktan kod çalıştırmaya izin veren CVSS 10.0 kritik açığı (CVE-2026-125690) Remote, Tensor ve ONE için yamaladı; istismar kanıtı yok ama hemen güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+        },
+        {
+          "text": "Yunanistan'ın vergi portalı myAADE, siber saldırı soruşturması sırasında cumartesi yaklaşık üç saat kapalı kaldı; şu ana kadar kişisel verilerin etkilendiğine dair kanıt bulunmadı.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/greece-tax-portal-myaade-disruption"
+        },
+        {
+          "text": "Avustralyalı perakende devi Woolworths'ün web siteleri, 14 milyon müşterinin verilerinin sızdırılmasından günler sonra yeni bir şüpheli siber saldırıyla çöktü.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+        }
+      ]
+    }
+  ]
+}
