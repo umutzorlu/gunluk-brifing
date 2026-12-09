@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-09",
+  "date_label": "9 Aralık 2026 Çarşamba",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "CTP lideri Sıla Usar İncirli, 6 Aralık seçim zaferi kutlamasında 'en kısa sürede herkesin hükümetini kuracağız' dedi; yolsuzlukların hesabının sorulacağını vurgulayarak giden Üstel hükümetine ve imza atan bürokratlara sert çıktı.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/incirli-en-kisa-surede-herkesin-hukumetini-kuracagiz-202560h.htm"
+        },
+        {
+          "text": "CTP, belediye meclis üyeliklerinde de birinci oldu: 18 belediyede seçilen 226 üyenin 107'sini (%47,3) kazandı; UBP 95 üye (%42) ile ikinci.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/226-sandalyenin-107sini-kazandi-202558h.htm"
+        },
+        {
+          "text": "Yüzde 5 barajını aşmasına rağmen milletvekili çıkaramayan Halkın Partisi'nde Genel Başkan Kudret Özersay ve MYK görevlerini iade etti; partiye Genel Sekreter Turgut Alas vekâlet edecek.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/ozersay-ve-myk-gorevlerini-iade-etti-202561h.htm"
+        },
+        {
+          "text": "İncirli, sahte diploma alanlara göz yumulmayacağını, yolsuzlukla mücadele için bağımsız bir otorite kurulacağını ve 12-15 ay içinde nüfus sayımı yapılacağını açıkladı.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/sahte-diploma-alan-kimsenin-gozunun-yasina-bakmayacagiz-202554h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "2027 asgari ücretini belirleyecek Asgari Ücret Tespit Komisyonu ilk toplantısını bugün 10.30'da Çalışma Bakanlığı'nda TÜRK-İŞ ve TİSK ile yapıyor.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o"
+        },
+        {
+          "text": "Başkan Kadir Özkaya'nın görev süresi dolduğu için Anayasa Mahkemesi bugün yeni başkanını seçiyor.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/anayasa-mahkemesi-bugun-baskanini-belirleyecek-1754602"
+        },
+        {
+          "text": "Marmara'da lodos fırtınası nedeniyle Şehir Hatları, İDO ve BUDO bazı seferlerini iptal etti; öğleden sonra kar ve fırtınanın etkisini artırması bekleniyor.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/marmarada-firtina-uyarisi-budonun-8-seferi-iptal-edildi-1754580"
+        },
+        {
+          "text": "Dışişleri Bakanı Hakan Fidan, Erbil-Bağdat gerilimi sürerken Irak'ta Bağdat yönetimi ve ardından Barzaniler ile görüştü.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Almanya'da İkinci Dünya Savaşı'ndan bu yana ilk kez aşırı sağ bir eyalette iktidara geldi: AfD'li Ulrich Siegmund Saksonya-Anhalt'ın başına geçti; Şansölye 'derin bir dönüm noktası' uyarısı yaptı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "text": "Pentagon, ABD hükümeti 11 Aralık bütçe son tarihinde kapanırsa Avrupa'dan asker çekmeye ve Ukrayna yardımını durdurmaya hazırlanıyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+        },
+        {
+          "text": "Estonya Savunma Bakanı, NATO'nun 2030'dan önce olası bir Rus saldırısını püskürtmeye hazır olup olmayacağını sorguladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po"
+        },
+        {
+          "text": "Alexandria Ocasio-Cortez, emekliye ayrılacak Chuck Schumer'in yerine 2028'de Senato'ya aday olacağını açıkladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Kurlar, ons altın (COMEX vadeli), Brent ve ABD vadelileri: Yahoo Finance, 9 Aralık ~08:28 (Asia/Famagusta), önceki günlük kapanışa göre. BIST 100 ve ABD spot endeksleri: 8 Aralık kapanışı. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (8 Ara kapanış)",
+            "10.665,30",
+            "-%0,25"
+          ],
+          [
+            "USD/TRY",
+            "51,0573",
+            "+%0,08"
+          ],
+          [
+            "EUR/TRY",
+            "55,5018",
+            "+%0,04"
+          ],
+          [
+            "GBP/TRY",
+            "66,4318",
+            "+%0,15"
+          ],
+          [
+            "EUR/USD",
+            "1,0865",
+            "-%0,06"
+          ],
+          [
+            "GBP/USD",
+            "1,3010",
+            "+%0,09"
+          ],
+          [
+            "EUR/GBP",
+            "0,8348",
+            "-%0,18"
+          ],
+          [
+            "Altın (ons, COMEX vadeli)",
+            "$3.779,60",
+            "-%0,46"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.204 TL",
+            "-%0,39"
+          ],
+          [
+            "Brent",
+            "$88,21",
+            "-%2,80"
+          ],
+          [
+            "S&P 500 (8 Ara kapanış)",
+            "7.257,08",
+            "+%0,48"
+          ],
+          [
+            "Nasdaq (8 Ara kapanış)",
+            "24.026,11",
+            "+%0,84"
+          ],
+          [
+            "Dow Jones (8 Ara kapanış)",
+            "50.738,80",
+            "+%0,63"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.221,00",
+            "-%0,56"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.423,75",
+            "-%1,08"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Megaspeed ile bağlantılı bir yönetici, milyarlarca dolarlık Nvidia çipini Çin'e yönlendirmekle suçlandı; Nvidia skandalı derinleşiyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+        },
+        {
+          "text": "Nvidia'nın Çin ile 'kamuya açıklanmamış' bir anlaşma yaptığı Kongre'de dile getirildi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+        },
+        {
+          "text": "Piyasalar bu haftaki Fed faiz kararına ve yönlendirmesine odaklanmış durumda; ince likidite oynaklığı artırabilir.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: Yahoo Finance, 9 Aralık ~08:28 (Asia/Famagusta), son 24 saatlik değişim. USDT/TRY: BtcTurk, 9 Aralık ~08:28, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$47.613",
+            "+%0,08"
+          ],
+          [
+            "ETH",
+            "$1.418,92",
+            "-%2,28"
+          ],
+          [
+            "SOL",
+            "$59,61",
+            "-%0,38"
+          ],
+          [
+            "XRP",
+            "$0,7856",
+            "-%1,17"
+          ],
+          [
+            "USDT/TRY (BtcTurk)",
+            "51,040",
+            "+%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "GameStop, ilk alımından 18 aydan kısa süre sonra tüm Bitcoin varlıklarını elden çıkardı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+        },
+        {
+          "text": "Tether, DeFi erişimini genişletmek için Ethena Labs'a ortak olmayı planlıyor; Ethena 2027 başında USDT borç verme hizmeti başlatacak.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin"
+        },
+        {
+          "text": "Immunefi: Kasım'da 37 kritik açık doğrulandı (bir yıl önce 6); 19'u kullanıcı fonlarını doğrudan riske atıyordu. Yapay zekâ açık avını hızlandırıyor.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Microsoft Başkanı Brad Smith, 'insanlık yarattığı yapay zekâ üzerindeki kontrolü kaybetti' diyerek Kongre'den hızlı yasal düzenleme istedi.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        },
+        {
+          "text": "Anthropic, siber saldırı kaygılarıyla yeni modellerinin yaygın şifrelemeyi kırmaya yönelik araştırmalarda kullanılmasını yasakladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+        },
+        {
+          "text": "Bloomberg'e göre Apple, HomeView ekranının hareketli robot kollu versiyonunu 2027'de çıkarmayı planlıyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "CISA, aktif olarak istismar edilen kritik Microsoft Exchange Server açığını (CVE-2026-145693, CVSS 9.3) KEV kataloğuna ekledi. Exchange kullananlar yamayı hemen uygulamalı.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        },
+        {
+          "text": "HashiCorp, kendi otomasyon hesaplarıyla kimlik bilgisi çalan kod çalıştırılan CI saldırısının ardından Terraform ve Vault otomatik güncellemelerinin geçici olarak durdurulmasını istedi. Otomatik yükseltmeleri duraklatın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        },
+        {
+          "text": "Solana validatörlerinin büyük altyapı sağlayıcısı Latitude.sh güvenlik ihlali sonrası VM'leri kapattı; Megaport 5 sunucunun ihlal edildiğini doğruladı, kripto hırsızlığı iddiaları var. Müşteriler root şifrelerini, SSH anahtarlarını ve sırları yenilemeli.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        },
+        {
+          "text": "Fortra, yapay zekâ destekli olduğu bildirilen bir siber saldırının ardından tüm geçerli Cobalt Strike lisans anahtarlarını iptal etti.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        }
+      ]
+    }
+  ]
+}
