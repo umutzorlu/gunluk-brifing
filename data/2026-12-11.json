@@ -1,0 +1,272 @@
+{
+  "date_label": "11 Aralık 2026 Cuma",
+  "date": "2026-12-11",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "New York'taki Kıbrıs Zirvesi'nde Haspolat ve Kiracıköy–Gaziler–Eğlence geçiş noktalarının açılması konusunda uzlaşıldı. İki lider üç ay içinde ilerleme raporu sunacak.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/new-york-zirvesinden-yeni-gecis-noktalari-ve-3-aylik-takvim-cikti-202636h.htm"
+        },
+        {
+          "text": "Erhürman \"game changer\" önerisini ilk kez açıkladı. Öneriye göre Rum tarafı AB'deki Doğrudan Ticaret Tüzüğü vetosunu kaldıracak, karşılığında Türkiye bir limanını açacak. Rum tarafı öneriyi reddetti.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/erhurman-game-changer-onerisini-ilk-kez-acikladi-dogrudan-ticaret-tuzugune-karsilik--202637h.htm"
+        },
+        {
+          "text": "Milletvekilleri bugün mazbatalarını alıyor. İddiaya göre TDP, CTP ile koalisyon için üç bakanlık istiyor.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c1-KIBRIS_POSTASI_GAZETESI/j160/a43911-tdp-uc-bakanlik-istiyor"
+        },
+        {
+          "text": "CTP Genel Sekreteri Mehmet Kale Kişi'ye göre yeni yıla yeni hükümetle girmek mümkün. Maaş ödemelerinde sorun öngörmüyorlar.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/yeni-yildan-once-yeni-hukumet-hedefi/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "TCMB politika faizini %36'da sabit tuttu. Kurul, küresel piyasalardaki belirsizliğe ve jeopolitik risklere dikkat çekti.",
+          "source_label": "TCMB",
+          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb%2Btr/main%2Bmenu/duyurular/basin/2026/duy2026-53"
+        },
+        {
+          "text": "Trump, Irak'ın Türkiye'nin S-400 sistemlerini almayı değerlendirdiğini söyledi. Konuyu 14 Aralık'ta Miami'deki G20 zirvesinde Erdoğan ile görüşecek.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo"
+        },
+        {
+          "text": "Mardin Belediye Başkanı Ahmet Türk göreve iade edildi. DEM Parti kararı memnuniyetle karşıladı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/goreve-iade-edildi-ahmet-turk-yeniden-baskanlik-koltugunda-1754954"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Gadi Eisenkot'un azınlık hükümeti 58 oyla güvenoyu aldı. Eisenkot İsrail'in yeni başbakanı oldu ve Netanyahu dönemi sona erdi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+        },
+        {
+          "text": "Ukrayna'nın Taganrog'a düzenlediği dron saldırısında 14 kişi öldü, 9 kişi kayıp ve 69 kişi hastaneye kaldırıldı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+        },
+        {
+          "text": "Putin, Doğu Ukrayna'nın fethinin \"kaçınılmaz\" olduğunu söyledi.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Kaynak: Yahoo Finance, 11 Aralık ~08:27 (Asia/Famagusta), önceki günlük kapanışa göre. Gram altın ons × USD/TRY ÷ 31,1035 ile hesaplandı.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (10 Ara kapanış)",
+            "10.839,46",
+            "+%0,25"
+          ],
+          [
+            "USD/TRY",
+            "51,1541",
+            "+%0,30"
+          ],
+          [
+            "EUR/TRY",
+            "55,2215",
+            "-%0,84"
+          ],
+          [
+            "GBP/TRY",
+            "66,0453",
+            "-%1,02"
+          ],
+          [
+            "EUR/USD",
+            "1,0779",
+            "-%1,04"
+          ],
+          [
+            "GBP/USD",
+            "1,2908",
+            "-%1,09"
+          ],
+          [
+            "EUR/GBP",
+            "0,8348",
+            "+%0,04"
+          ],
+          [
+            "Ons altın (COMEX vadeli)",
+            "$3.672,7",
+            "-%1,95"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.040 TL",
+            "-%1,7"
+          ],
+          [
+            "Brent",
+            "$87,34",
+            "-%3,15"
+          ],
+          [
+            "S&P 500 (10 Ara kapanış)",
+            "7.046,57",
+            "-%2,91"
+          ],
+          [
+            "Nasdaq (10 Ara kapanış)",
+            "23.334,34",
+            "-%3,03"
+          ],
+          [
+            "Dow Jones (10 Ara kapanış)",
+            "49.148,59",
+            "-%3,13"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.023",
+            "-%0,43"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "25.785,5",
+            "-%0,88"
+          ],
+          [
+            "Dow vadeli",
+            "49.032",
+            "-%0,31"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Wall Street sert düştü: Dow %3,13, S&P 500 %2,91 ve Nasdaq %3,03 geriledi. YZ yatırımlarıyla ilgili endişeler ve inatçı enflasyon baskı yaptı. Nvidia %5'ten fazla düştü.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "text": "Huang, çip kaçakçılığına karşı yeni bir satış modeli açıkladı. Bölgesel bulut sağlayıcılara verilen sistemlerin mülkiyeti Nvidia'da kalacak.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "Kaynak: Yahoo Finance (son 24 saat) ve BtcTurk (USDT/TRY, günlük), 11 Aralık ~08:27 (Asia/Famagusta).",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Fiyat",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$46.580",
+            "-%3,90"
+          ],
+          [
+            "ETH",
+            "$1.441",
+            "-%2,71"
+          ],
+          [
+            "SOL",
+            "$57,51",
+            "-%5,13"
+          ],
+          [
+            "XRP",
+            "$0,7803",
+            "-%4,03"
+          ],
+          [
+            "USDT/TRY",
+            "51,091",
+            "+%0,10"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin ikinci gün de düştü ve Asya seansında 46.700 $'ın altına indi. YZ endişeleri ve olası yeni Fed artışları baskı yapıyor. Duyarlılık endeksi 5/100'e geriledi.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+        },
+        {
+          "text": "Spot Bitcoin ETF'lerinden 41,05 milyon $ çıkış oldu ve üç günlük giriş serisi sona erdi. Vadeli tasfiyeler 404 milyon $'a ulaştı.",
+          "source_label": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Time, Anthropic CEO'su Dario Amodei'yi Yılın Kişisi seçti.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
+        },
+        {
+          "text": "Google, Gemini uygulamasına iki yeni transkripsiyon modeli ekledi. Transcribe Live 1 canlı görüşmeler için, Transcribe 1 ise 8 saate kadar ses kaydı için.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        },
+        {
+          "text": "Apple HomeView'in ilk büyük güncellemesi geldi. Artık ChatGPT ve Claude gibi YZ asistanlarıyla sohbet edilebiliyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Microsoft, IIS'te aktif olarak istismar edilen uzaktan kod yürütme açığı CVE-2026-105519 için acil yama yayımladı. **Pratik not: IIS/ASP.NET Forms kullanıyorsanız hemen güncelleyin.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+        },
+        {
+          "text": "FortiManager ve FortiAnalyzer'da kimlik doğrulaması gerektirmeyen kritik bir kod yürütme açığı aktif olarak istismar ediliyor. **Pratik not: 8.0.3 / 7.6.9 veya üstüne yükseltin.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        },
+        {
+          "text": "Palo Alto, SAML profili etkin PAN-OS güvenlik duvarlarını aksatabilen bir açığın istismar edildiğini duyurdu. **Pratik not: Yamaları uygulayın.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+        },
+        {
+          "text": "Bir araştırmacı, altı ülkenin göçmenlik sistemlerindeki açıklar üzerinden milyonlarca pasaport ve vize başvurusuna eriştiğini açıkladı. İngiltere hükümeti acil inceleme başlattı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+        }
+      ]
+    }
+  ]
+}
