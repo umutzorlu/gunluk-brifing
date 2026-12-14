@@ -1,0 +1,287 @@
+{
+  "date_label": "10 Aralık 2026 Perşembe",
+  "date": "2026-12-10",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Yeni dönem milletvekilleri 19 Aralık Cumartesi günü ant içerek görevlerine başlayacak.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/yeni-donem-milletvekilleri-19-aralik-cumartesi-gunu-ant-icerek-gorevlerine-baslayaca-202590h.htm"
+        },
+        {
+          "text": "Seçim sonrası UBP, DP ve YDP'de kurultay tartışması alevlendi: UBP oyu %39,61'den %31,59'a geriledi, DP'nin vekil sayısı 3'ten 1'e indi; YDP 3 vekil çıkarsa da Erhan Arıklı Meclis dışında kaldı.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/sandiga-ragmen-kurultay-sancisi-202597h.htm"
+        },
+        {
+          "text": "TDP Genel Başkanı Zeki Çeler, olası koalisyon senaryolarıyla ilgili 'hükümeti konuşmak için henüz erken' dedi.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/celer-hukumeti-konusmak-icin-henuz-erken/"
+        },
+        {
+          "text": "Tapuda TAKBİS ile dijital döneme geçildi, ancak geçişteki aksaklıklar vatandaşların tepkisine yol açtı.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/tapuda-dijital-doneme-hazirliksiz-yakalandik/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "TCMB, Başkan Fatih Karahan yönetiminde yılın son faiz kararını bugün açıklıyor.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/tcmb-yilin-son-faiz-kararini-bugun-aciklayacak/"
+        },
+        {
+          "text": "İmamoğlu İnşaat'ın Beylikdüzü'ndeki dört projesine yönelik soruşturmada Ekrem İmamoğlu'nun akrabası Mevlüt İmamoğlu hakkında gözaltı kararı verildi.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/imamoglu-insaata-sorusturma-mevlut-imamoglu-hakkinda-gozalti-karari-1754788"
+        },
+        {
+          "text": "Yargıtay'ın temyiz başvurusunu usulden reddetmesiyle CHP 38. Olağan Kurultayı hakkındaki mutlak butlan kararı kesinleşti.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cq62peed3x7ro"
+        },
+        {
+          "text": "CHP'li Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi.",
+          "source_label": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/c8e2wygpe64o"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Fed, Trump'ın indirim baskısına rağmen faizi oy birliğiyle %4–4,25 aralığına yükseltti ve 2027'de yeni artışların olası olduğunu işaret etti.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+        },
+        {
+          "text": "İsrail'de muhalefet lideri Eisenkot, ultra-Ortodoks bir partiyle anlaşarak koalisyonunu genişletti; Netanyahu'nun yerine geçmek için perşembe günkü güven oylamasında basit çoğunluk gerekiyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+        },
+        {
+          "text": "Husilerin fırlattığı bir mermi Riyad'daki Kingdom Tower'a isabet etti; Suudi yetkililere göre en az 13 kişi yaralandı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+        },
+        {
+          "text": "ABD Dışişleri Bakanı Rubio, Trump yönetiminin desteğini sorgulayan Zelenskiy'i 'nankör' olarak nitelendirdi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Kurlar, ons altın (COMEX vadeli), Brent ve ABD vadelileri: Yahoo Finance, 10 Aralık ~08:33 (Asia/Famagusta), önceki günlük kapanışa göre. BIST 100 ve ABD spot endeksleri: 9 Aralık kapanışı. Gram altın: ons × USD/TRY ÷ 31,1035 ile hesaplanmıştır.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (9 Ara kapanış)",
+            "10.812,17",
+            "+%1,38"
+          ],
+          [
+            "USD/TRY",
+            "51,0783",
+            "+%0,03"
+          ],
+          [
+            "EUR/TRY",
+            "55,6993",
+            "+%0,31"
+          ],
+          [
+            "GBP/TRY",
+            "66,5899",
+            "+%0,11"
+          ],
+          [
+            "EUR/USD",
+            "1,0883",
+            "+%0,16"
+          ],
+          [
+            "GBP/USD",
+            "1,3036",
+            "+%0,15"
+          ],
+          [
+            "EUR/GBP",
+            "0,8346",
+            "-%0,02"
+          ],
+          [
+            "Altın (ons, COMEX vadeli)",
+            "$3.797,20",
+            "-%0,12"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.236 TL",
+            "-%0,09"
+          ],
+          [
+            "Brent",
+            "$87,93",
+            "-%1,97"
+          ],
+          [
+            "S&P 500 (9 Ara kapanış)",
+            "7.258,07",
+            "+%0,01"
+          ],
+          [
+            "Nasdaq (9 Ara kapanış)",
+            "24.063,38",
+            "+%0,16"
+          ],
+          [
+            "Dow Jones (9 Ara kapanış)",
+            "50.735,17",
+            "-%0,01"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.221,25",
+            "-%0,59"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.585,00",
+            "-%1,11"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Nvidia, iddia edilen Çin casusluk skandalının ardından Jensen Huang'ın maaşını 1 dolara indirdi ve olası para cezalarına karşı uyardı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+        },
+        {
+          "text": "Petrol fiyatları arz fazlası beklentisiyle dengelendi; Brent sabah saatlerinde 88 doların altında.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/petrol-arz-fazlasi-beklentisiyle-dengelendi/"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: Yahoo Finance, 10 Aralık ~08:33 (Asia/Famagusta), UTC gün başı (02:00) kapanışına göre değişim. USDT/TRY: BtcTurk, 10 Aralık ~08:33, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.643",
+            "+%2,85"
+          ],
+          [
+            "ETH",
+            "$1.483,92",
+            "+%3,86"
+          ],
+          [
+            "SOL",
+            "$60,79",
+            "+%1,91"
+          ],
+          [
+            "XRP",
+            "$0,8132",
+            "+%3,08"
+          ],
+          [
+            "USDT/TRY (BtcTurk)",
+            "51,039",
+            "%0,00"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Fed Başkanı Warsh şahin duruşunu korurken düşen emtia fiyatlarını ve güçlü doları olumlu enflasyon sinyali olarak gösterdi; Bitcoin kayıplarının bir kısmını geri aldı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027"
+        },
+        {
+          "text": "Hong Kong, fonları ve aile ofislerini çekmek için kripto vergi muafiyeti yasasını kabul etti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices"
+        },
+        {
+          "text": "Kriptograf Nadim Kobeissi'ye göre Anthropic'in eliptik eğri saldırısının maliyeti 'yüz milyonlarca ile milyarlarca dolar' arasında; bu, sıradan saldırganların değil devlet aktörlerinin erişebileceği bir düzey.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "OpenAI, ChatGPT'de başkalarına yönelik 'şiddet riski' taşıyan konuşmalar için yeni müdahaleler devreye aldığını açıkladı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        },
+        {
+          "text": "Japonya'da seyahat yazılımı firması Amadeus'taki kesinti uçuş iptallerine yol açtı; havalimanlarında yaklaşık 14.000 yolcu etkilendi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o"
+        },
+        {
+          "text": "İngiltere testlerine göre herkesin indirebildiği bir Çin açık ağırlıklı yapay zekâ modeli, siber saldırı yeteneklerinde Anthropic'in Mythos modeliyle aynı düzeyde performans gösterdi.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/china-anthropic-mythos-kimi"
+        },
+        {
+          "text": "YouTube artık aynı video için farklı kişilere farklı küçük resimler gösteriyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Kritik ASP.NET/IIS açığı 'NemesIIS' (CVE-2026-142748), açıklandıktan saatler sonra istismar girişimleriyle karşılaştı; Türkiye Siber Güvenlik Başkanlığı ülke genelinde tarama başlattı ve kurumlardan kayıtlarını geriye dönük incelemelerini istedi. **Pratik not: İnternete açık IIS sunucularını hemen yamalayın.**",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743"
+        },
+        {
+          "text": "Microsoft yılın son Patch Tuesday'inde rekor 1.329 açığı kapattı; ikisi aktif olarak istismar ediliyor. **Pratik not: Windows ve sunucu güncellemelerini geciktirmeyin.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+        },
+        {
+          "text": "Cisco Secure Email Gateway'deki, tam root erişimi sağlayabilen kritik açık aktif olarak istismar ediliyor; Cisco güncelleme yayımladı. **Pratik not: Kullananlar hemen yamalamalı.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        },
+        {
+          "text": "İngiliz yatırım platformu Hargreaves Lansdown'a yönelik siber saldırıda Ulusal Sigorta (NI) numaraları, hesap bilgileri, isimler ve doğum tarihleri çalındı. **Pratik not: Müşteriler oltalama girişimlerine karşı dikkatli olmalı.**",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo"
+        }
+      ]
+    }
+  ]
+}
