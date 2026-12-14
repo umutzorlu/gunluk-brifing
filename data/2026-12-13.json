@@ -1,0 +1,287 @@
+{
+  "date_label": "13 Aralık 2026 Pazar",
+  "date": "2026-12-13",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Cumhurbaşkanı Tufan Erhürman, Hristodulidis ve BM Genel Sekreteri ile New York'taki üçlü zirvenin ardından adaya döndü.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/cumhurbaskani-erhurman-adaya-dondu-2/"
+        },
+        {
+          "text": "Kıbrıs Türk Ticaret Odası'nın (KTTO) 63. Dönem Meclis Üyeleri seçimi tamamlandı; yönetim kurulu başkanı ve üyeleri ayrıca belirlenecek.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/kttonun-63-donem-meclis-uyeleri-belirlendi/"
+        },
+        {
+          "text": "Schengen Bölgesi'ne katılımın Kıbrıs'ın yeniden birleşme perspektiflerini zedelememesi gerektiği vurgulandı.",
+          "source_label": "Yeni Düzen",
+          "url": "https://www.yeniduzen.com/schengen-bolgesine-katilim-kibrisin-yeniden-birlesme-perspektiflerini-zedelememelidi-202682h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Hazine ve Maliye ile Dışişleri bakanlıklarının 2027 bütçeleri TBMM Genel Kurulu'nda kabul edildi.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/hazine-ve-maliye-ile-disisleri-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966382.html"
+        },
+        {
+          "text": "Bakan Çiftçi, sürecin ilerlemesine bağlı olarak yeni göreve iadeler olabileceğini söyledi.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-surecin-ilerlemesine-bagli-olarak-yeni-goreve-iadeler-olabilir-966373.html"
+        },
+        {
+          "text": "Ankara'da binlerce kişi \"Halk için bütçe\" talebiyle yürüdü.",
+          "source_label": "DW Türkçe",
+          "url": "https://www.dw.com/tr/ankara-da-binlerce-ki%C5%9Fi-halk-i%C3%A7in-b%C3%BCt%C3%A7e-talebiyle-y%C3%BCr%C3%BCd%C3%BC/a-80208116"
+        },
+        {
+          "text": "Meteoroloji 24 ilde kuvvetli yağış ve kar için sarı alarm verdi; yola çıkacakların dikkatli olması öneriliyor.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/meteorolojiden-kuvvetli-yagis-ve-kar-uyarisi-24-ilde-sari-alarm-43412367"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Sırbistan'da mühimmat fabrikasındaki patlamalarda en az 11 kişi öldü, 1.600'den fazla kişi yaralandı; üç günlük yas ilan edildi.",
+          "source_label": "DW Türkçe",
+          "url": "https://www.dw.com/tr/s%C4%B1rbistan-da-patlama-en-az-11-%C3%B6l%C3%BC-bin-600-den-fazla-yaral%C4%B1/a-80207296"
+        },
+        {
+          "text": "Belçika Başbakanı, bütçe müzakerelerinin çökmesinin ardından istifa etti.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+        },
+        {
+          "text": "Putin, Ukrayna'da yılbaşı ateşkesine yeşil ışık yaktı; Trump'ın Zelenski ile telefonda sesini yükselttiği bildirildi.",
+          "source_label": "DW Türkçe",
+          "url": "https://www.dw.com/tr/putin-den-ukrayna-da-y%C4%B1lba%C5%9F%C4%B1-ate%C5%9Fkesine-ye%C5%9Fil-%C4%B1%C5%9F%C4%B1k/a-80207272"
+        },
+        {
+          "text": "Husiler, Suudi Arabistan'da Riyad'daki finans merkezine ve Cidde Limanı'na saldırdıklarını iddia etti.",
+          "source_label": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-baskent-riyaddaki-finans-merkezi-ve-cidde-limanina-saldirdiklarini-iddia-etti/4157120"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 13 Aralık ~08:30 (Asia/Famagusta). Piyasalar hafta sonu kapalı: değerler 11 Aralık cuma kapanışı, değişim 10 Aralık kapanışına göre (GBP/USD son fiyatı 12 Aralık). Gram altın: ons × USD/TRY ÷ 31,1035.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "10.775,95",
+            "-%0,59"
+          ],
+          [
+            "USD/TRY",
+            "51,152",
+            "+%0,29"
+          ],
+          [
+            "EUR/TRY",
+            "55,162",
+            "-%0,95"
+          ],
+          [
+            "GBP/TRY",
+            "66,104",
+            "-%0,94"
+          ],
+          [
+            "EUR/USD",
+            "1,0791",
+            "-%0,93"
+          ],
+          [
+            "GBP/USD",
+            "1,2918",
+            "-%1,01"
+          ],
+          [
+            "EUR/GBP",
+            "0,8345",
+            "%0,00"
+          ],
+          [
+            "Ons altın (COMEX vadeli)",
+            "$3.743,70",
+            "-%0,06"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.157 TL",
+            "—"
+          ],
+          [
+            "Brent",
+            "$83,04",
+            "-%7,92"
+          ],
+          [
+            "S&P 500",
+            "7.066,17",
+            "+%0,28"
+          ],
+          [
+            "Nasdaq Bileşik",
+            "23.587,96",
+            "+%1,09"
+          ],
+          [
+            "Dow Jones",
+            "48.993,88",
+            "-%0,31"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.068,75",
+            "+%0,22"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.322,50",
+            "+%1,18"
+          ],
+          [
+            "Dow vadeli",
+            "49.032",
+            "-%0,31"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Trump, hükümeti Mart ortasına kadar finanse eden geçici bütçeyi imzaladı; ABD'de hükümetin kapanması önlendi.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+        },
+        {
+          "text": "Trump'ın pazartesi Florida'daki G20 zirvesinde Vietnam ile ticaret anlaşması imzalaması ve Çin lideri Xi ile görüşmesi bekleniyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        },
+        {
+          "text": "Brent petrol, ABD-İran barış umutlarıyla Ağustos'tan bu yana en düşük seviyeye indi; cuma kapanışı 83 dolar civarında.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: Yahoo Finance, 13 Aralık ~08:30 (Asia/Famagusta), son 24 saate göre. USDT/TRY: BtcTurk, 13 Aralık ~08:30, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.566",
+            "+%2,32"
+          ],
+          [
+            "ETH",
+            "$1.491",
+            "+%2,25"
+          ],
+          [
+            "SOL",
+            "$58,08",
+            "+%0,47"
+          ],
+          [
+            "XRP",
+            "$0,7916",
+            "+%1,72"
+          ],
+          [
+            "USDT/TRY (BtcTurk)",
+            "51,176 TL",
+            "+%0,11"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Ledger, imzalama açığının yeterince işlem imzalamış anahtarların türetilmesine yol açabileceğini açıkladı; etkilenen 8 uygulamanın kullanıcılarına fonlarını taşımalarını öneriyor.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+        },
+        {
+          "text": "Goldman Sachs, NEOS satın almasından sekiz gün sonra Bitcoin gelir ETF'i başvurusunu geri çekti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions"
+        },
+        {
+          "text": "Anthony Scaramucci, Bitcoin fiyatının 30 bin doların alt bandına kadar düşebileceğini söyledi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "TÜBİTAK'ın yerli yapay zeka modeli Bilge'nin daha büyük sürümü için geliştirici ağı genişletilecek.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek-966381.html"
+        },
+        {
+          "text": "Discord, masaüstü uygulamasında Electron'u bırakıp Rust tabanlı yeni bir istemciye geçiyor.",
+          "source_label": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        },
+        {
+          "text": "Google'ın SynthID Detector aracı artık yapay zeka görsel ve videolarında C2PA meta verisini de kontrol ediyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Yeni yamalanan Microsoft HTTP.sys açığı IIS2Bleed için taramalar başladı; NemesIIS saldırıları 3.200'den fazla sunucuyu etkiledi. **Pratik not: IIS sunucularını hemen güncelleyin.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+        },
+        {
+          "text": "Citrix, NetScaler ADC, Gateway ve Console'da uzaktan kod çalıştırma ve kimlik doğrulama atlatmaya yol açabilen altı kritik açığı yamaladı. **Pratik not: NetScaler kullananlar güncellemeyi öne almalı.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+        },
+        {
+          "text": "HashiCorp, HCP Terraform ihlalinin bazı müşterileri etkilediğini doğruladı; servis hâlâ kapalı. **Pratik not: Terraform token ve sırlarını yenileyin.**",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        },
+        {
+          "text": "Yatırım devi Principal'a yönelik siber saldırı, 3 Aralık'tan beri milyonlarca kişinin emeklilik hesaplarına erişimini engelliyor.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+        }
+      ]
+    }
+  ]
+}
