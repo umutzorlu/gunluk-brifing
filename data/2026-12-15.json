@@ -1,0 +1,262 @@
+{
+  "date_label": "15 Aralık 2026 Salı",
+  "date": "2026-12-15",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Cumhurbaşkanı Tufan Erhürman New York görüşmelerini değerlendirdi: dört yeni geçiş noktasında uzlaşı sağlandığını, Doğrudan Ticaret Tüzüğü önerisinin ise Hristodulidis tarafından reddedildiğini açıkladı.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622709-erhurmandan-new-york-ozeti-4-gecis-noktasinda-uzlasildi-dogrudan-ticaret-tuzugu-reddedildi"
+        },
+        {
+          "text": "CTP Genel Başkanı Sıla Usar İncirli, son üç yılda devletin gelir-gider dengesinin bozulduğunu ve borç yükünün arttığını söyledi; yeni hükümet döneminin mali açıdan zor geçeceği vurgulanıyor.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622712-sila-usar-incirli-son-3-yilda-gelir-gider-dengesi-bozuldu"
+        },
+        {
+          "text": "Meteoroloji Dairesi sağanak yağış ve fırtına uyarısı yaptı; yolda dikkatli olun.",
+          "source_label": "Kıbrıs Postası",
+          "url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622760-meteorolojiden-saganak-ve-firtina-uyarisi"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Erdoğan, Miami'deki G20 Zirvesi'nde Trump ile görüştü. Trump, S-400 konusunda anlaşmaya varıldığını, F-35 için de \"bir anlaşmaya vardık diyebiliriz\" dedi; Türkiye F-16 da almak istiyor.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-966543.html"
+        },
+        {
+          "text": "Bakan Kurum, deprem bölgesinde indirimli ödeme imkânı için sürenin uzatılacağını açıkladı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-kurum-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-966530.html"
+        },
+        {
+          "text": "İstanbul merkezli 7 ilde silahlı suç örgütlerine yönelik operasyonda 17 zanlı yakalandı.",
+          "source_label": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-7-ilde-silahli-suc-orgutlerine-yonelik-operasyonda-17-zanli-yakalandi/4159289"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "G20 Zirvesi'nde Putin'in konuşmasının ardından Trump, Ukrayna'daki savaşın bitmesi için \"iki tarafın da istemesi gerektiğini\" söyledi. Rusya, Noel ve Yılbaşı ateşkeslerini doğruladı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+        },
+        {
+          "text": "ABD, G20 marjında Vietnam ve Hindistan ile ticaret anlaşmaları imzaladı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+        },
+        {
+          "text": "Çin'deki depremde ölü sayısı 61'e çıktı; dondurucu soğukta kurtarma çalışmaları sürüyor.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 15 Aralık ~08:28 (Asia/Famagusta). BIST 100: 14 Aralık pazartesi kapanışı (cumaya göre). Döviz: anlık, önceki kapanışa göre. Altın, Brent ve ABD vadelileri: anlık vadeli fiyatlar, önceki seansa göre. Gram altın: ons × USD/TRY ÷ 31,1035.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "10.888,30",
+            "+%1,04"
+          ],
+          [
+            "USD/TRY",
+            "51,253",
+            "+%0,12"
+          ],
+          [
+            "EUR/TRY",
+            "55,031",
+            "+%0,01"
+          ],
+          [
+            "GBP/TRY",
+            "65,783",
+            "-%0,05"
+          ],
+          [
+            "EUR/USD",
+            "1,0734",
+            "-%0,12"
+          ],
+          [
+            "GBP/USD",
+            "1,2839",
+            "-%0,09"
+          ],
+          [
+            "EUR/GBP",
+            "0,8358",
+            "%0,00"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.716,9",
+            "+%0,74"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.125 TL",
+            "—"
+          ],
+          [
+            "Brent",
+            "$85,05",
+            "+%0,32"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.107,5",
+            "+%0,75"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.469,5",
+            "+%0,79"
+          ],
+          [
+            "Dow vadeli",
+            "49.248",
+            "+%0,60"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Asgari Ücret Tespit Komisyonu 2027 için ikinci toplantısını bugün yapıyor; kararın 31 Aralık'a kadar açıklanması bekleniyor.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-966559.html"
+        },
+        {
+          "text": "Küresel piyasalarda enflasyon ve durgunluk endişeleri ön planda; güçlü dolar risk iştahını baskılıyor.",
+          "source_label": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-enflasyon-ve-durgunluk-endiseleri-on-planda/4159285"
+        },
+        {
+          "text": "ECB, euro banknotlarının ilk büyük yeniden tasarımını açıkladı; yeni seride kuş ve nehir temaları yer alacak.",
+          "source_label": "ECB",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: CoinGecko, 15 Aralık ~08:28 (Asia/Famagusta), son 24 saate göre. USDT/TRY: BtcTurk, 15 Aralık ~08:28, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$44.159",
+            "-%6,98"
+          ],
+          [
+            "ETH",
+            "$1.369",
+            "-%7,71"
+          ],
+          [
+            "SOL",
+            "$54,98",
+            "-%5,44"
+          ],
+          [
+            "XRP",
+            "$0,7354",
+            "-%6,65"
+          ],
+          [
+            "USDT/TRY",
+            "51,218",
+            "+%0,10"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin, Dolar Endeksi'nin 106'ya yaklaşması ve zayıf Çin verileriyle 45.000 doların altına indi; XRP de geriledi.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+        },
+        {
+          "text": "ABD'de OCC, GENIUS Yasası kapsamında stablecoin ihraççıları için başvuru penceresini açtı ve hızlı başvuru çağrısı yaptı.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+        },
+        {
+          "text": "24 ABD eyaleti, tahmin piyasalarındaki spor bahislerini düzenleyen federal kuralı engellemek için CFTC'ye dava açtı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "OpenAI, ChatGPT'nin bilgisayarı kullanıcıdan daha hızlı kullanabildiğini iddia ettiği \"Skydive\" özelliğini tanıttı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "text": "Apple'ın iOS 27.3 güncellemesi Siri'nin yapay zekâ özelliklerini genişletiyor; ancak Siri Recap ve Live Rewind ertelendi.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        },
+        {
+          "text": "Google Gemini, ajan tabanlı yeni bir yapıya kavuşuyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Microsoft ASP.NET/IIS'teki kritik NemesIIS (CVE-2026-142748) ve IIS2Bleed (CVE-2026-145705) açıkları yaygın şekilde istismar ediliyor; Etherscan bazı sunucularının bu yolla ihlal edildiğini açıkladı. IIS sunucularını hemen yamalayın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+        },
+        {
+          "text": "Uluslararası operasyonla Akira fidye yazılımı çetesinin 300'den fazla sunucusu ve alan adı ele geçirildi, yaklaşık 3 milyon euroya el konuldu.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        },
+        {
+          "text": "Windows için resmi Mailbird e-posta istemcisi kurulum dosyası ve uygulama içi güncellemeleri zararlı yazılım dağıtmak için ele geçirildi. Yakın zamanda kurduysanız sistemi tarayın.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+        },
+        {
+          "text": "Microsoft 365'teki bir açık, saldırganların 100'den fazla markayı (bankalar dahil) taklit eden ve e-posta doğrulamasını aşan oltalama e-postaları göndermesine izin verdi; marka adına gelen e-postalara karşı dikkatli olun.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+        }
+      ]
+    }
+  ]
+}
