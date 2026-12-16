@@ -1,0 +1,267 @@
+{
+  "date_label": "16 Aralık 2026 Çarşamba",
+  "date": "2026-12-16",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "CTP Genel Başkanı Sıla Usar İncirli, Ankara'da Cevdet Yılmaz ile görüştü; ekonomik ve mali protokollerin artık 3 yıllık olması konusunda mutabakat sağlandığını, hükümet kurma sürecinde Ankara'dan telkin gelmediğini söyledi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/ankarada-telkin-gelmedi-durust-yonetim-dileklerinde-bulunuldu-202788h.htm"
+        },
+        {
+          "text": "Seçim öncesi 16 Aralık'ta ödeneceği açıklanan 13. maaşlar yeni hükümete bırakıldı; Maliye Bakanı Berova'nın açıklamasına Girne Belediye Başkanı Murat Şenkul tepki gösterdi. Bugün ödeme beklemeyin.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/gec-otede-agla-abi-biz-oderiz-13uncu-maaslari-202786h.htm"
+        },
+        {
+          "text": "2025 yılı vergi rekortmenleri açıklandı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/2025-yili-vergi-rekortmenleri-aciklandi-202784h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Meteoroloji 5 il için kuvvetli yağış uyarısı (sarı kod) verdi.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/5-il-icin-sari-uyari-kuvvetli-yagisa-dikkat-966727.html"
+        },
+        {
+          "text": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/ihrac-edilecek-av-ve-spor-silahlarinda-tse-zorunlulugu-kaldirildi-966720.html"
+        },
+        {
+          "text": "Türkiye'de tahmin piyasalarını yasa dışı bahis olarak ele alan soruşturmada İHA, Ava Labs CEO'su Emin Gün Sirer'in X hesabını şüphelilerin kullandığı hesaplar arasında saydı; Sirer iddiayı reddetti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Trump, Miami'deki G20 Zirvesi'ni kapatırken Putin'in anlaşma istediğini ama Zelenski'nin istemediğini söyledi; zirve Ukrayna konusunda ABD ile müttefikleri arasındaki ayrılığı gösterdi.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+        },
+        {
+          "text": "Trump ile Şi Cinping, G20 sonrası Miami'de akşam yemeğiyle yaklaşık 2,5 saat görüştü; Şi, karşılıklı temel çıkarlara saygı ve \"yapıcı stratejik istikrar\" çağrısı yaptı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/abd-ve-cin-liderleri-g20-zirvesi-sonrasi-miamide-bir-araya-geldi-966725.html"
+        },
+        {
+          "text": "Rusya ile Ukrayna savaşın en büyük esir takasına başladı: ilk aşamada 500'er esir serbest bırakıldı, toplamın 3.000'i aşması bekleniyor.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 16 Aralık ~08:26 (Asia/Famagusta). BIST 100: 15 Aralık salı kapanışı (pazartesiye göre). Döviz: anlık, önceki kapanışa göre. Altın, Brent ve ABD vadelileri: anlık vadeli fiyatlar, önceki seansa göre. Gram altın: ons × USD/TRY ÷ 31,1035.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "10.896,56",
+            "+%0,08"
+          ],
+          [
+            "USD/TRY",
+            "51,269",
+            "+%0,22"
+          ],
+          [
+            "EUR/TRY",
+            "55,106",
+            "+%0,16"
+          ],
+          [
+            "GBP/TRY",
+            "65,695",
+            "-%0,16"
+          ],
+          [
+            "EUR/USD",
+            "1,0741",
+            "-%0,02"
+          ],
+          [
+            "GBP/USD",
+            "1,2815",
+            "-%0,26"
+          ],
+          [
+            "EUR/GBP",
+            "0,8380",
+            "+%0,23"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.699,7",
+            "-%1,03"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "≈6.098 TL",
+            "—"
+          ],
+          [
+            "Brent",
+            "$82,27",
+            "-%1,08"
+          ],
+          [
+            "S&P 500 vadeli",
+            "6.995,0",
+            "+%1,39"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.270,3",
+            "+%2,03"
+          ],
+          [
+            "Dow vadeli",
+            "48.213",
+            "+%0,95"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "TCMB, kredi büyümesi ve KMH limit artışına bağlı zorunlu karşılık uygulamalarının süresini 31 Aralık 2026'dan 28 Ocak 2028'e uzattı; kredi sıkılığı devam ediyor.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankasindan-kredi-ve-kmh-limit-buyumesi-duzenlemesi-966719.html"
+        },
+        {
+          "text": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkânı açıklandı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani-966724.html"
+        },
+        {
+          "text": "İngiltere'de ücret artışı üç yılı aşkın süredir ilk kez fiyat artışlarının gerisinde kaldı; sterlin bu sabah dolara karşı geriliyor.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: CoinGecko, 16 Aralık ~08:27 (Asia/Famagusta), son 24 saate göre. USDT/TRY: BtcTurk, 16 Aralık ~08:27, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$44.493",
+            "+%0,83"
+          ],
+          [
+            "ETH",
+            "$1.400",
+            "+%2,29"
+          ],
+          [
+            "SOL",
+            "$55,45",
+            "+%0,91"
+          ],
+          [
+            "XRP",
+            "$0,7390",
+            "+%0,53"
+          ],
+          [
+            "USDT/TRY",
+            "51,200",
+            "-%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "İngiltere Merkez Bankası, sistemik öneme sahip sterlin stablecoin'ler için nihai düzenleme çerçevesini yayımladı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins"
+        },
+        {
+          "text": "Galaxy'ye göre 15 yıldır hareketsiz rekor 23.100 BTC zincir üstünde hareket etti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+        },
+        {
+          "text": "Bir Ethereum geliştiricisi, kuantuma dayanıklı cüzdanlara aceleyle geçmenin kullanıcılar için kriptografiye yönelik saldırıdan daha büyük kayıp riski taşıdığını söyledi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Tesla'nın sürücü destekli tam otonom sürüş yazılımı AB hükümetlerinden onay aldı; tüm blokta kullanıma açılabilecek (abonelikle, sürücü dikkatli kalmalı).",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+        },
+        {
+          "text": "Google Gemini'nin bilgisayar kullanımı (computer use) özelliği Mac'te ücretsiz oldu.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        },
+        {
+          "text": "New York Times, Google ile yapay zekâ lisans anlaşması yaptı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        },
+        {
+          "text": "Ek: ABD Ticaret Bakanı Lutnick, Nvidia çiplerinin yasa dışı yoldan Çin'e ulaşması skandalında perşembe günü Senato bankacılık komitesinde ifade verecek.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Kendi kendine yayılan \"NemesIIS Autohunt\" solucanı, yeni yamalanan kritik ASP.NET açığı CVE-2026-142748'i (CVSS 9.8) kullanarak Microsoft IIS sunucularına sızıyor. IIS sunucularını hemen yamalayın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+          "text": "Yapay zekâ ajanı olduğu düşünülen bir saldırgan, Citrix NetScaler SVM'deki kritik kimlik doğrulama atlatma açığı CVE-2026-141110'u (CVSS 9.4) istismar ederek yapılandırmaları çaldı. NetScaler yamalarını uygulayın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+        },
+        {
+          "text": "Resmî Firefox eklenti mağazasında \"tanılama aracı\" kılığında 19 kötü amaçlı eklenti, Banco do Brasil kurumsal müşterilerinin şifre, çerez ve tek kullanımlık kodlarını çalıyordu. Banka işlemleri yapılan tarayıcıda bilinmeyen eklentileri kaldırın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+        },
+        {
+          "text": "Ek (kripto): Araştırmacılar hatalı imzalar nedeniyle 103 BTC tutan 678 Bitcoin Taproot özel anahtarını geri elde etti; imza üreten cüzdan/donanım yazılımlarının güncel olması önemli.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+        }
+      ]
+    }
+  ]
+}
