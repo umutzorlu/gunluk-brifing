@@ -1,0 +1,292 @@
+{
+  "date_label": "17 Aralık 2026 Perşembe",
+  "date": "2026-12-17",
+  "updated_at": "Asia/Famagusta ~08:35",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Yenidüzen: Seçimi kaybeden Üstel hükümetinin 13. maaşları ödememe kararının ardından KIB-TEK'e yakıt tedarikini de bilerek yapmadığı ileri sürüldü; elektrik arzında risk gündemde.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/memleketi-kaosa-suruklediler-202836h.htm"
+        },
+        {
+          "text": "CTP'nin hükümet kurma turunun üçüncü durağı DP oldu; Sıla Usar İncirli partilerle görüşmeleri bugün tamamlayacaklarını açıkladı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/ctpnin-hukumet-kurma-calismalarinda-ucuncu-durak-dp-202828h.htm"
+        },
+        {
+          "text": "DP'nin Meclis'teki tek milletvekili Hasan Tosunoğlu, CTP ziyaretinde yer almamasının kendi tercihi olmadığını, parti yönetiminin görüşüne başvurmadığını söyledi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/ctp-ziyaretinde-yer-almamam-kendi-tercihim-degil-gorusume-dahi-basvurulmadi-202833h.htm"
+        },
+        {
+          "text": "Ek: Simon Aykut ve iki oğlu, Kıbrıs Cumhuriyeti'ne karşı uluslararası tahkimde en az 394,6 milyon Euro tazminat talep etti.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/aykut-ailesinden-3946-milyon-euroluk-tazminat-talebi-202829h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Erdoğan, AB'nin \"Made in EU\" tasarısının Gümrük Birliği'ne aykırı olduğunu söyledi: \"Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz.\"",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html"
+        },
+        {
+          "text": "Perakendede idari para cezaları 1 Ocak 2027'den itibaren %27,83 artıyor; piyasada darlık yaratan faaliyetlere ceza 27,7 milyon liraya çıkıyor.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/fahis-fiyat-ve-stokculugun-cezasi-277-milyon-liraya-cikiyor-966754.html"
+        },
+        {
+          "text": "Reklam Kurulu, 2026'da incelenen 167 indirim reklamı dosyasının 159'unda aykırılık buldu; toplam ceza 47 milyon lirayı aştı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/aldatici-indirim-reklamlarina-47-milyon-lirayi-asan-ceza-966879.html"
+        },
+        {
+          "text": "Ek: Market poşetleri 1 Ocak 2027'den itibaren 1 lira 30 kuruş olacak.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/yeni-yilda-market-posetleri-1-lira-30-kurus-olacak-966852.html"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Trump, yönetimini Epstein'la ilgili daha fazla dosya yayımlamaya zorlayacak yasayı süre dolmadan dakikalar önce veto etti.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+        },
+        {
+          "text": "Golan Tepeleri'nde İsrail topçu ateşinin bir BM mevziine isabet etmesiyle 4 Nepalli barış gücü askeri öldü; İsrail ordusu ateşin \"kasıtsız\" olduğunu söyledi.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+        },
+        {
+          "text": "Belarus'ta 2.000'den fazla savaş esirinin takas edildiği, savaşın başından bu yana en büyük Ukrayna–Rusya esir değişimine ABD temsilcileri Kushner ve Witkoff da katıldı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+        },
+        {
+          "text": "Ek: ABD Yüksek Mahkemesi, Trump'ın E. Jean Carroll'a 83 milyon dolar ödemesine hükmeden kararı inceleyecek.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 17 Aralık ~08:35 (Asia/Famagusta). BIST 100 ve ABD endeksleri: 16 Aralık kapanışı, bir önceki kapanışa göre. Döviz: anlık, önceki kapanışa göre. Altın, Brent ve ABD vadelileri: anlık vadeli fiyatlar, önceki seansa göre. Gram altın: ons × USD/TRY ÷ 31,1035.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (16 Ara kapanış)",
+            "10.707,79",
+            "-%1,73"
+          ],
+          [
+            "USD/TRY",
+            "51,2916",
+            "+%0,11"
+          ],
+          [
+            "EUR/TRY",
+            "54,9044",
+            "-%0,49"
+          ],
+          [
+            "GBP/TRY",
+            "65,5057",
+            "-%0,51"
+          ],
+          [
+            "EUR/USD",
+            "1,0680",
+            "-%0,74"
+          ],
+          [
+            "GBP/USD",
+            "1,2769",
+            "-%0,56"
+          ],
+          [
+            "EUR/GBP",
+            "0,8362",
+            "-%0,20"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.699,4",
+            "+%1,67"
+          ],
+          [
+            "Gram altın (hesaplanan)",
+            "6.101 TL",
+            "—"
+          ],
+          [
+            "Brent (vadeli)",
+            "$86,47",
+            "+%0,34"
+          ],
+          [
+            "S&P 500 (16 Ara kapanış)",
+            "6.974,08",
+            "+%1,17"
+          ],
+          [
+            "Nasdaq (16 Ara kapanış)",
+            "23.448,50",
+            "+%1,48"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.078,25",
+            "+%1,52"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "26.851,75",
+            "+%2,30"
+          ],
+          [
+            "Dow vadeli",
+            "48.424",
+            "+%1,02"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "TCMB reeskont faizini %36,75'e, avans faizini %37,75'e düşürdü.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/tcmb-reeskont-ve-avans-faiz-oranlarini-dusurdu-3797962"
+        },
+        {
+          "text": "Piyasalar bugün İngiltere Merkez Bankası ve ECB'den 25 baz puanlık artış bekliyor (faizler %4,25 ve %2,75'e); sterlin ve euro gün içinde oynak olabilir.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
+          "text": "İran'ın tanker saldırılarını yoğunlaştırması petrol fiyatlarını yukarı itti.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/iranin-tanker-saldirilari-petrol-fiyatlarini-yukseltti-3797966"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BTC, ETH, SOL, XRP: CoinGecko, 17 Aralık ~08:35 (Asia/Famagusta), son 24 saate göre. USDT/TRY: BtcTurk, 17 Aralık ~08:35, günlük değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$45.032",
+            "+%1,50"
+          ],
+          [
+            "ETH",
+            "$1.402,35",
+            "+%0,71"
+          ],
+          [
+            "SOL",
+            "$55,77",
+            "+%0,73"
+          ],
+          [
+            "XRP",
+            "$0,7500",
+            "+%1,63"
+          ],
+          [
+            "USDT/TRY",
+            "51,183 TL",
+            "-%0,03"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "ABD spot Bitcoin ETF'lerinden yaklaşık 780 milyon dolar çıkışla BTC dün 43 bin doların altını gördü; yıl başından beri değerinin yarısından fazlasını kaybetti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+        },
+        {
+          "text": "Robinhood, ABD'de ulusal trust banka lisansı için başvurdu ve banka lisansı isteyen kripto şirketleri dalgasına katıldı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters"
+        },
+        {
+          "text": "SEC personeli, bazı merkeziyetsiz (DeFi) kripto borç verme faaliyetlerinin menkul kıymet arzı sayılmadığını açıkladı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Google, 13 yaş altı çocuklara ebeveyn onayı olmadan Gemini ve yapay zekâ destekli aramayı açtığı iddialarında FTC ile 1 milyar dolara uzlaştı; ebeveyn ve okullara yapay zekâyı kapatma seçeneği gelecek.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/google-cocuklara-izinsiz-gemini-actigi-iddialari-icin-1-milyar-dolar-odeyecek-3797961"
+        },
+        {
+          "text": "ABD Senatosu, Çin ve diğer \"hasım\" ülkelere bağlı bağlantılı araç ve teknolojileri kısıtlayan yasayı kabul etti; Çinli otomobil üreticileri en az 2042'ye kadar ABD dışında kalacak.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+        },
+        {
+          "text": "TSMC, Texas'taki genişlemesi için 22,6 milyar dolar harcayacağını doğruladı.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+        },
+        {
+          "text": "Ek: Bloomberg'e göre Apple Vision Pro ABD'deki Apple mağazalarının çoğunda artık stokta yok; Apple'ın cihazdan geri çekildiği yorumları yapılıyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Cisco Secure Firewall ASA/FTD'de CVSS 10.0'lık, oturum açmadan root yetkisiyle kod çalıştırmaya izin veren VPN açığı (CVE-2026-131524) aktif olarak istismar ediliyor. Uzaktan erişim VPN'i açık cihazlara yamayı hemen uygulayın.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
+        {
+          "text": "Fortinet FortiWeb'deki kritik kimlik doğrulama atlatma açığı (CVE-2026-142383, CVSS 9.8) istismar ediliyor; saldırganlar yamadan sonra da kalan admin arka kapıları bırakıyor. Yamaya ek olarak yönetici hesaplarını denetleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        },
+        {
+          "text": "CISA, VMware Tools'taki kimlik doğrulama atlatma açığının fidye yazılımı çeteleri tarafından aktif olarak istismar edildiğini duyurdu. VMware Tools'u güncelleyin.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+        },
+        {
+          "text": "Ek: ABD Adalet Bakanlığı, kritik NemesIIS açığını kullanan yapay zekâ destekli bir saldırıda acil durum iletişim sisteminin ele geçirildiğini ve veri ihlalini soruşturduğunu doğruladı.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        }
+      ]
+    }
+  ]
+}
