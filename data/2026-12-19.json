@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-19",
+  "date_label": "19 Aralık 2026 Cumartesi",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Cumhurbaşkanı Tufan Erhürman, 6 Aralık seçimlerinin ardından siyasi partilerle görüşmelerini sürdürürken pazartesi günü DP ile görüşmesinin ardından hükümeti kurma görevini CTP Genel Başkanı Sıla Usar İncirli'ye vereceğini açıkladı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/hukumeti-kurma-gorevini-pazartesi-gunu-sila-usar-incirliye-verecegim-202898h.htm"
+        },
+        {
+          "text": "KIB-TEK Yönetim Kurulu Başkanı Gürsel Uzun, devre dışı kalan 7 makinenin bir kısmının yeniden devreye alındığını belirterek dönüşümlü kesintilerin ardından elektrik arzında bugünden itibaren normale dönüş beklediklerini söyledi.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/gursel-uzun-elektrik-arzinda-yarindan-itibaren-normale-donus-bekliyoruz/"
+        },
+        {
+          "text": "Karma evliliklerden doğan kişilere ve ailelerine Kıbrıs Cumhuriyeti vatandaşlığı aldıracağı vaadiyle dolandırıcılık yapıldığı iddiasıyla yürütülen soruşturmada mağdur sayısı 184'e ulaştı; tutuklu zanlı yeniden mahkemeye çıkarıldı.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/vatandaslik-vaadiyle-buyuk-vurgun-magdur-sayisi-184e-ulasti/"
+        },
+        {
+          "text": "Ek: Meteoroloji Dairesi bu sabah saatlerinde yer yer hafif don hadisesi beklendiğini bildirirken, Kamu Yeterlik Sınavları bugün ve yarın gerçekleştiriliyor.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/don-hadisesi-bekleniyor-202896h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Milli Savunma Bakanı Yaşar Güler, S-400 hava savunma sistemine ilişkin yaptığı açıklamada sistemin ihtiyaç duyulduğu dönemde alındığını belirterek “Şimdi başka ihtiyaçlarla değiştirmek ve elimizden çıkarmak istiyoruz” dedi.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+        },
+        {
+          "text": "İstanbul'da M12 Ümraniye–Ataşehir–Göztepe metro hattı bugün hizmete açılıyor; yeni hat Anadolu Yakası'ndaki raylı sistem aktarmalarını birbirine bağlayacak.",
+          "source_label": "TV5",
+          "url": "https://www.tv5.com.tr/m12-umraniye-atasehir-goztepe-metro-hatti-19-aralikta-aciliyor"
+        },
+        {
+          "text": "Dışişleri Bakanı Hakan Fidan, Berlin'deki toplantılarda Ukrayna-Rusya savaşı, İran-ABD gerilimi ve Gazze'deki durumun birbirini tetiklediğine dikkat çekerek bölgesel ve küresel krizlere karşı ortak diplomasi çağrısı yaptı.",
+          "source_label": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "BM Güvenlik Konseyi yeni genel sekreter üzerinde uzlaşamayınca geçici olarak üst düzey bir BM yetkilisinin görevi devralması konusunda anlaştı.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+        },
+        {
+          "text": "Peru'nun And Dağları bölgesinde El Niño'nun tetiklediği şiddetli yağışların yol açtığı toprak kaymasında can kaybı 21'e yükseldi; Ekvador ve Paraguay'da da seller binlerce haneyi etkiledi.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+        },
+        {
+          "text": "ABD Adalet Bakanlığı'nın, Nvidia çiplerinin Çin'e kaçırıldığı şüphesiyle yürütülen soruşturmada üst düzey bir Ticaret Bakanlığı yetkilisinin rolünü sorgulamak istediği bildirildi.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 19 Aralık ~08:28 (Asia/Famagusta). Hafta sonu nedeniyle BIST 100, ABD endeksleri, Ons Altın ve Brent 18 Aralık Cuma kapanış verileridir (bir önceki kapanışa göre). Döviz kurları son işlem verisi; Gram altın: ons × USD/TRY ÷ 31,1035.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "11.009,96",
+            "+%1,09"
+          ],
+          [
+            "USD/TRY",
+            "51,365",
+            "-%0,08"
+          ],
+          [
+            "EUR/TRY",
+            "54,791",
+            "+%0,07"
+          ],
+          [
+            "GBP/TRY",
+            "65,604",
+            "-%0,29"
+          ],
+          [
+            "EUR/USD",
+            "1,0669",
+            "-%0,57"
+          ],
+          [
+            "GBP/USD",
+            "1,2772",
+            "-%0,16"
+          ],
+          [
+            "EUR/GBP",
+            "0,8352",
+            "-%0,43"
+          ],
+          [
+            "Ons Altın",
+            "$3.677,90",
+            "-%1,52"
+          ],
+          [
+            "Gram Altın (hesap)",
+            "6.074 TL",
+            "—"
+          ],
+          [
+            "Brent Petrol",
+            "$87,80",
+            "-%2,07"
+          ],
+          [
+            "S&P 500",
+            "7.301,33",
+            "+%1,46"
+          ],
+          [
+            "Nasdaq",
+            "24.888,18",
+            "+%1,92"
+          ],
+          [
+            "Dow Jones",
+            "49.574,63",
+            "+%1,23"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Japonya Merkez Bankası (BoJ), politika faizini %1,50'ye yükselterek 2026'daki üçüncü artırımını yaptı ve faizi 1995'ten bu yana en yüksek seviyesine taşıdı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+        },
+        {
+          "text": "Borsa İstanbul'da BIST 100 endeksi haftanın son işlem gününü %1,09 değer kazanarak 11.009,96 puandan tamamladı.",
+          "source_label": "Haberler",
+          "url": "https://www.haberler.com/ekonomi/bist-100-endeksi-yuzde-1-09-deger-kazanarak-11-009-20539863-haberi/"
+        },
+        {
+          "text": "ABD borsaları büyük teknoloji ve finans hisselerinin öncülüğünde üst üste üçüncü günü de yükselişle kapattı; Nasdaq %1,92, S&P 500 %1,46 prim yaptı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "BtcTurk, 19 Aralık ~08:28 (Asia/Famagusta), son 24 saatlik değişime göre.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC/USDT",
+            "$46.911",
+            "+%4,23"
+          ],
+          [
+            "ETH/USDT",
+            "$1.562,90",
+            "+%9,08"
+          ],
+          [
+            "SOL/USDT",
+            "$60,10",
+            "+%7,69"
+          ],
+          [
+            "XRP/USDT",
+            "$0,791",
+            "+%3,74"
+          ],
+          [
+            "USDT/TRY",
+            "50,959 TL",
+            "-%0,24"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Kripto piyasası güçlü toparlandı: Ethereum son 24 saatte %9'un üzerinde yükselişle $1.560 bandını aşarken, Bitcoin %4,2 artışla $46.900 seviyelerine çıktı.",
+          "source_label": "The Crypto Basic",
+          "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
+        },
+        {
+          "text": "Bitcoin geliştiricileri topluluk tepkilerinin ardından “Waystone” kuantum güvenlik önerisini revize etti; öte yandan on yılı aşkın süredir hareketsiz duran eski BTC cüzdanlarından 92 milyon dolarlık transfer yapıldı.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "ABD Ticaret Bakanlığı, yapay zekâ çipi ihracat kısıtlamalarını sıkılaştırarak aralarında Megaspeed'in Endonezya iştirakinin de bulunduğu 47 kuruluşu ihracat kara listesine ekledi.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+        },
+        {
+          "text": "Anthropic, Claude tarafından üretilen yüzlerce biyoloji hipotezinin laboratuvar ortamında test edilmesi için 100 milyon dolara kadar hibe programı duyurdu.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
+        },
+        {
+          "text": "ABD'de dört eyaletin başsavcıları (Rhode Island, Kentucky, New Mexico, New Hampshire), yüksek riskli yeni yapay zekâ modellerinin bağımsız güvenlik doğrulaması olmadan eğitilip yayımlanmasının durdurulması için federal mahkemeye başvurdu.",
+          "source_label": "AI.info",
+          "url": "https://ai.info/daily/2026-12-18"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Barracuda, aktif sıfır gün (zero-day) komut enjeksiyonu saldırılarında istismar edilen yeni bir Email Security Gateway (ESG) güvenlik açığı için yama yayımladı. Pratik not: Barracuda ESG kullanan kurumlar yamayı derhal uygulamalı ve cihaz loglarını kontrol etmeli.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "text": "ServiceNow, AI Platform'da kimlik doğrulama gerektirmeden uzaktan kod çalıştırmaya (RCE) yol açan ve aktif saldırılarda kullanılan kritik bir açığı kapatan güncelleme yayımladı. Pratik not: ServiceNow örnekleri acilen güncel sürüme yükseltilmeli.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        },
+        {
+          "text": "CISA, aralarında Mitel MiCollab ve Acronis Backup açıklarının da bulunduğu aktif istismar edilen 10 yeni zafiyeti KEV kataloğuna ekledi; ayrıca Deloitte, Eylül ayındaki saldırıda yaklaşık 390 bin çalışanın bordro verilerinin çalındığını açıkladı. Pratik not: Mitel MiCollab ve Acronis Backup (cPanel/WHM 1.9.3.1039+) yöneticileri hemen güncellemeli.",
+          "source_label": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "text": "Ek: Polonya'nın iki büyük enerji şirketi Orlen ve Tauron, akaryakıt istasyonu satışlarını aksatan ve veri sızıntısı riski taşıyan siber saldırılara hedef oldu.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+        }
+      ]
+    }
+  ]
+}
