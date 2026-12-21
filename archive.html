@@ -4,72 +4,631 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arşiv — Günlük Haber Brifingi</title>
+<meta name="description" content="Günlük haber brifingi arşivi — tarih seçerek geçmiş brifingleri görüntüleyin">
 <style>
-:root { --bg:#f6f7f9; --card:#fff; --text:#1a1d23; --muted:#5c6570; --border:#e2e6eb; --accent:#0b5fff; }
-@media (prefers-color-scheme: dark) {
-  :root { --bg:#0f1218; --card:#171b22; --text:#e8ecf1; --muted:#9aa3af; --border:#2a3140; --accent:#6ea8ff; }
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1a1d23;
+  --muted: #5c6570;
+  --border: #e2e6eb;
+  --accent: #0b5fff;
+  --pos: #0a7a3e;
+  --neg: #c62828;
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 4px 16px rgba(16,24,40,.06);
 }
-body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); }
-.wrap { max-width:720px; margin:0 auto; padding:24px 16px 64px; }
-.card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
-a { color:var(--accent); text-decoration:none; }
-a:hover { text-decoration:underline; }
-.meta { color:var(--muted); font-size:.9rem; }
-.archive-list { list-style:none; padding:0; margin:12px 0 0; }
-.archive-list li { border-top:1px solid var(--border); padding:12px 0; }
-.archive-list li:first-child { border-top:none; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1218;
+    --card: #171b22;
+    --text: #e8ecf1;
+    --muted: #9aa3af;
+    --border: #2a3140;
+    --accent: #6ea8ff;
+    --pos: #3dd68c;
+    --neg: #ff7b72;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.35);
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, select { font: inherit; color: inherit; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+.back { margin: 0 0 14px; }
+.back a { font-weight: 600; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+/* Arşiv / tarih seçici */
+.picker { padding: 18px 20px 16px; margin-bottom: 20px; }
+.picker-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.picker h1 { margin: 0 0 4px; font-size: 1.55rem; letter-spacing: -0.02em; }
+.meta { color: var(--muted); font-size: .95rem; }
+.toggle {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.toggle:hover { border-color: var(--accent); }
+.picker-body { margin-top: 14px; }
+.cal-row { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+.cal {
+  flex: 0 0 auto;
+  width: 308px;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 10px 12px;
+  background: var(--bg);
+}
+.cal-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.cal-title { font-weight: 700; font-size: 1rem; }
+.icon-btn {
+  width: 34px; height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.icon-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.icon-btn:disabled { opacity: .35; cursor: default; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.cal-grid .wd { text-align: center; font-size: .72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; padding: 4px 0; }
+.day {
+  aspect-ratio: 1 / 1;
+  min-height: 34px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .92rem;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.day:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.day:disabled { background: transparent; color: var(--muted); opacity: .38; cursor: default; font-weight: 400; }
+.day.selected, .day.selected:hover { background: var(--accent); color: #fff; opacity: 1; }
+.day.today:not(.selected) { box-shadow: inset 0 0 0 1.5px var(--accent); }
+.day:focus-visible, .icon-btn:focus-visible, .btn:focus-visible, .toggle:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal-legend { margin: 8px 2px 0; font-size: .78rem; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; }
+.cal-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+.cal-legend .lg-on { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+.cal-legend .lg-off { background: var(--muted); opacity: .35; }
+.picker-side { flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.picker-side label { font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; display: block; margin-bottom: 4px; }
+select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+.day-nav { display: flex; gap: 8px; }
+.btn {
+  flex: 1;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.btn:disabled { opacity: .4; cursor: default; }
+.sel-info { font-size: .92rem; color: var(--muted); }
+.sel-info strong { color: var(--text); }
+.sel-info .jsonlink { font-size: .82rem; opacity: .8; }
+.all-dates { margin-top: 12px; font-size: .9rem; }
+.all-dates summary { cursor: pointer; color: var(--muted); }
+.archive-list { list-style: none; padding: 0; margin: 8px 0 0; columns: 2; column-gap: 24px; }
+.archive-list li { border-top: 1px solid var(--border); padding: 8px 0; break-inside: avoid; }
+.archive-list a.cur { font-weight: 700; }
+/* Günlük brifing görünümü (index.html ile aynı) */
+header {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 20px 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+header h1 { margin: 0 0 6px; font-size: 1.55rem; letter-spacing: -0.02em; }
+header .meta { color: var(--muted); font-size: .95rem; }
+header .top { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; flex-wrap:wrap; }
+.navlink { font-size: .9rem; }
+.briefing-nav {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+.briefing-nav h2 { margin: 0 0 8px; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+.briefing-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.briefing-nav a { font-weight: 600; }
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 18px 8px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+section h2 { margin: 0 0 10px; font-size: 1.2rem; }
+.note { color: var(--muted); font-size: .88rem; margin: 0 0 14px; }
+.item { border-top: 1px solid var(--border); padding: 14px 0 12px; }
+.item:first-of-type { border-top: none; }
+.item p { margin: 0 0 8px; }
+.source {
+  display: inline-block;
+  font-size: .85rem;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.table-wrap { overflow-x: auto; margin: 0 0 8px; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { padding: 8px 6px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+td.pos { color: var(--pos); font-weight: 600; }
+td.neg { color: var(--neg); font-weight: 600; }
+.state { padding: 28px 20px; text-align: center; color: var(--muted); margin-bottom: 16px; }
+.state.error { color: var(--neg); }
+.state .btn { flex: none; display: inline-block; margin-top: 10px; color: var(--text); }
+.spinner {
+  display: inline-block; width: 18px; height: 18px; margin-right: 8px; vertical-align: -3px;
+  border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%;
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+footer { margin-top: 24px; color: var(--muted); font-size: .9rem; text-align: center; }
+@media (max-width: 560px) {
+  .cal { width: 100%; }
+  .picker-side { flex-basis: 100%; }
+  .archive-list { columns: 1; }
+  .picker { padding: 16px 14px 14px; }
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <p><a href="index.html">← Bugünkü brifing</a></p>
-  <div class="card">
-    <h1>Arşiv</h1>
-    <p class="meta">Son güncelleme: 21 Aralık 2026 Pazartesi</p>
-    <ul class="archive-list">
-      <li><a href="archive/2026-12-21.html">21 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-12-21.json">JSON</a></span></li>
-<li><a href="archive/2026-12-20.html">20 Aralık 2026 Pazar</a> <span class="meta">· <a href="data/2026-12-20.json">JSON</a></span></li>
-<li><a href="archive/2026-12-19.html">19 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-12-19.json">JSON</a></span></li>
-<li><a href="archive/2026-12-18.html">18 Aralık 2026 Cuma</a> <span class="meta">· <a href="data/2026-12-18.json">JSON</a></span></li>
-<li><a href="archive/2026-12-17.html">17 Aralık 2026 Perşembe</a> <span class="meta">· <a href="data/2026-12-17.json">JSON</a></span></li>
-<li><a href="archive/2026-12-16.html">16 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="data/2026-12-16.json">JSON</a></span></li>
-<li><a href="archive/2026-12-15.html">15 Aralık 2026 Salı</a> <span class="meta">· <a href="data/2026-12-15.json">JSON</a></span></li>
-<li><a href="archive/2026-12-14.html">14 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-12-14.json">JSON</a></span></li>
-<li><a href="archive/2026-12-13.html">13 Aralık 2026 Pazar</a> <span class="meta">· <a href="data/2026-12-13.json">JSON</a></span></li>
-<li><a href="archive/2026-12-12.html">12 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-12-12.json">JSON</a></span></li>
-<li><a href="archive/2026-12-11.html">11 Aralık 2026 Cuma</a> <span class="meta">· <a href="data/2026-12-11.json">JSON</a></span></li>
-<li><a href="archive/2026-12-10.html">10 Aralık 2026 Perşembe</a> <span class="meta">· <a href="data/2026-12-10.json">JSON</a></span></li>
-<li><a href="archive/2026-12-09.html">9 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="data/2026-12-09.json">JSON</a></span></li>
-<li><a href="archive/2026-12-08.html">8 Aralık 2026 Salı</a> <span class="meta">· <a href="data/2026-12-08.json">JSON</a></span></li>
-<li><a href="archive/2026-12-07.html">7 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-12-07.json">JSON</a></span></li>
-<li><a href="archive/2026-12-06.html">6 Aralık 2026 Pazar</a> <span class="meta">· <a href="data/2026-12-06.json">JSON</a></span></li>
-<li><a href="archive/2026-12-05.html">5 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-12-05.json">JSON</a></span></li>
-<li><a href="archive/2026-12-03.html">3 Aralık 2026 Perşembe</a> <span class="meta">· <a href="data/2026-12-03.json">JSON</a></span></li>
-<li><a href="archive/2026-12-02.html">2 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="data/2026-12-02.json">JSON</a></span></li>
-<li><a href="archive/2026-12-01.html">1 Aralık 2026 Salı</a> <span class="meta">· <a href="data/2026-12-01.json">JSON</a></span></li>
-<li><a href="archive/2026-11-30.html">30 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-11-30.json">JSON</a></span></li>
-<li><a href="archive/2026-11-29.html">29 Kasım 2026 Pazar</a> <span class="meta">· <a href="data/2026-11-29.json">JSON</a></span></li>
-<li><a href="archive/2026-11-28.html">28 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-11-28.json">JSON</a></span></li>
-<li><a href="archive/2026-11-27.html">27 Kasım 2026 Cuma</a> <span class="meta">· <a href="data/2026-11-27.json">JSON</a></span></li>
-<li><a href="archive/2026-11-26.html">26 Kasım 2026 Perşembe</a> <span class="meta">· <a href="data/2026-11-26.json">JSON</a></span></li>
-<li><a href="archive/2026-11-25.html">25 Kasım 2026 Çarşamba</a> <span class="meta">· <a href="data/2026-11-25.json">JSON</a></span></li>
-<li><a href="archive/2026-11-24.html">24 Kasım 2026 Salı</a> <span class="meta">· <a href="data/2026-11-24.json">JSON</a></span></li>
-<li><a href="archive/2026-11-23.html">23 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-11-23.json">JSON</a></span></li>
-<li><a href="archive/2026-11-22.html">22 Kasım 2026 Pazar</a> <span class="meta">· <a href="data/2026-11-22.json">JSON</a></span></li>
-<li><a href="archive/2026-11-21.html">21 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-11-21.json">JSON</a></span></li>
-<li><a href="archive/2026-11-20.html">20 Kasım 2026 Cuma</a> <span class="meta">· <a href="data/2026-11-20.json">JSON</a></span></li>
-<li><a href="archive/2026-11-19.html">19 Kasım 2026 Perşembe</a> <span class="meta">· <a href="data/2026-11-19.json">JSON</a></span></li>
-<li><a href="archive/2026-11-18.html">18 Kasım 2026 Çarşamba</a> <span class="meta">· <a href="data/2026-11-18.json">JSON</a></span></li>
-<li><a href="archive/2026-11-17.html">17 Kasım 2026 Salı</a> <span class="meta">· <a href="data/2026-11-17.json">JSON</a></span></li>
-<li><a href="archive/2026-11-16.html">16 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-11-16.json">JSON</a></span></li>
-<li><a href="archive/2026-11-15.html">15 Kasım 2026 Pazar</a> <span class="meta">· <a href="data/2026-11-15.json">JSON</a></span></li>
-<li><a href="archive/2026-11-14.html">14 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="data/2026-11-14.json">JSON</a></span></li>
-<li><a href="archive/2026-11-13.html">13 Kasım 2026 Cuma</a> <span class="meta">· <a href="data/2026-11-13.json">JSON</a></span></li>
-<li><a href="archive/2026-11-12.html">12 Kasım 2026 Perşembe</a> <span class="meta">· <a href="data/2026-11-12.json">JSON</a></span></li>
-<li><a href="archive/2026-11-10.html">10 Kasım 2026 Salı</a> <span class="meta">· <a href="data/2026-11-10.json">JSON</a></span></li>
-<li><a href="archive/2026-11-09.html">9 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="data/2026-11-09.json">JSON</a></span></li>
-    </ul>
+  <p class="back"><a href="index.html">← Bugünkü brifing</a></p>
+
+  <div class="card picker" id="picker">
+    <div class="picker-head">
+      <div>
+        <h1>Arşiv</h1>
+        <div class="meta">41 günlük brifing · Son güncelleme: 21 Aralık 2026 Pazartesi</div>
+      </div>
+      <button type="button" class="toggle" id="cal-toggle" aria-expanded="true" aria-controls="picker-body">Takvimi gizle ▴</button>
+    </div>
+    <div class="picker-body" id="picker-body">
+      <div class="cal-row">
+        <div class="cal" role="group" aria-label="Tarih seçici">
+          <div class="cal-nav">
+            <button type="button" class="icon-btn" id="prev-month" aria-label="Önceki ay">‹</button>
+            <div class="cal-title" id="cal-title" aria-live="polite"></div>
+            <button type="button" class="icon-btn" id="next-month" aria-label="Sonraki ay">›</button>
+          </div>
+          <div class="cal-grid" id="cal-grid"></div>
+          <div class="cal-legend"><span><i class="lg-on"></i>Brifing var</span><span><i class="lg-off"></i>Brifing yok</span></div>
+        </div>
+        <div class="picker-side">
+          <div>
+            <label for="date-select">Tarihe hızlı git</label>
+            <select id="date-select"></select>
+          </div>
+          <div class="day-nav">
+            <button type="button" class="btn" id="prev-day">← Önceki gün</button>
+            <button type="button" class="btn" id="next-day">Sonraki gün →</button>
+          </div>
+          <div class="sel-info" id="sel-info"></div>
+        </div>
+      </div>
+      <details class="all-dates">
+        <summary>Tüm tarihler (liste)</summary>
+        <ul class="archive-list" id="all-dates">
+          <li><a href="archive.html?date=2026-12-21" data-date="2026-12-21">21 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-12-21.html">sayfa</a> · <a href="data/2026-12-21.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-20" data-date="2026-12-20">20 Aralık 2026 Pazar</a> <span class="meta">· <a href="archive/2026-12-20.html">sayfa</a> · <a href="data/2026-12-20.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-19" data-date="2026-12-19">19 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-12-19.html">sayfa</a> · <a href="data/2026-12-19.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-18" data-date="2026-12-18">18 Aralık 2026 Cuma</a> <span class="meta">· <a href="archive/2026-12-18.html">sayfa</a> · <a href="data/2026-12-18.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-17" data-date="2026-12-17">17 Aralık 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-12-17.html">sayfa</a> · <a href="data/2026-12-17.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-16" data-date="2026-12-16">16 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-12-16.html">sayfa</a> · <a href="data/2026-12-16.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-15" data-date="2026-12-15">15 Aralık 2026 Salı</a> <span class="meta">· <a href="archive/2026-12-15.html">sayfa</a> · <a href="data/2026-12-15.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-14" data-date="2026-12-14">14 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-12-14.html">sayfa</a> · <a href="data/2026-12-14.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-13" data-date="2026-12-13">13 Aralık 2026 Pazar</a> <span class="meta">· <a href="archive/2026-12-13.html">sayfa</a> · <a href="data/2026-12-13.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-12" data-date="2026-12-12">12 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-12-12.html">sayfa</a> · <a href="data/2026-12-12.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-11" data-date="2026-12-11">11 Aralık 2026 Cuma</a> <span class="meta">· <a href="archive/2026-12-11.html">sayfa</a> · <a href="data/2026-12-11.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-10" data-date="2026-12-10">10 Aralık 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-12-10.html">sayfa</a> · <a href="data/2026-12-10.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-09" data-date="2026-12-09">9 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-12-09.html">sayfa</a> · <a href="data/2026-12-09.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-08" data-date="2026-12-08">8 Aralık 2026 Salı</a> <span class="meta">· <a href="archive/2026-12-08.html">sayfa</a> · <a href="data/2026-12-08.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-07" data-date="2026-12-07">7 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-12-07.html">sayfa</a> · <a href="data/2026-12-07.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-06" data-date="2026-12-06">6 Aralık 2026 Pazar</a> <span class="meta">· <a href="archive/2026-12-06.html">sayfa</a> · <a href="data/2026-12-06.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-05" data-date="2026-12-05">5 Aralık 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-12-05.html">sayfa</a> · <a href="data/2026-12-05.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-03" data-date="2026-12-03">3 Aralık 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-12-03.html">sayfa</a> · <a href="data/2026-12-03.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-02" data-date="2026-12-02">2 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-12-02.html">sayfa</a> · <a href="data/2026-12-02.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-12-01" data-date="2026-12-01">1 Aralık 2026 Salı</a> <span class="meta">· <a href="archive/2026-12-01.html">sayfa</a> · <a href="data/2026-12-01.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-30" data-date="2026-11-30">30 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-11-30.html">sayfa</a> · <a href="data/2026-11-30.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-29" data-date="2026-11-29">29 Kasım 2026 Pazar</a> <span class="meta">· <a href="archive/2026-11-29.html">sayfa</a> · <a href="data/2026-11-29.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-28" data-date="2026-11-28">28 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-11-28.html">sayfa</a> · <a href="data/2026-11-28.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-27" data-date="2026-11-27">27 Kasım 2026 Cuma</a> <span class="meta">· <a href="archive/2026-11-27.html">sayfa</a> · <a href="data/2026-11-27.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-26" data-date="2026-11-26">26 Kasım 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-11-26.html">sayfa</a> · <a href="data/2026-11-26.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-25" data-date="2026-11-25">25 Kasım 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-11-25.html">sayfa</a> · <a href="data/2026-11-25.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-24" data-date="2026-11-24">24 Kasım 2026 Salı</a> <span class="meta">· <a href="archive/2026-11-24.html">sayfa</a> · <a href="data/2026-11-24.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-23" data-date="2026-11-23">23 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-11-23.html">sayfa</a> · <a href="data/2026-11-23.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-22" data-date="2026-11-22">22 Kasım 2026 Pazar</a> <span class="meta">· <a href="archive/2026-11-22.html">sayfa</a> · <a href="data/2026-11-22.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-21" data-date="2026-11-21">21 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-11-21.html">sayfa</a> · <a href="data/2026-11-21.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-20" data-date="2026-11-20">20 Kasım 2026 Cuma</a> <span class="meta">· <a href="archive/2026-11-20.html">sayfa</a> · <a href="data/2026-11-20.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-19" data-date="2026-11-19">19 Kasım 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-11-19.html">sayfa</a> · <a href="data/2026-11-19.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-18" data-date="2026-11-18">18 Kasım 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-11-18.html">sayfa</a> · <a href="data/2026-11-18.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-17" data-date="2026-11-17">17 Kasım 2026 Salı</a> <span class="meta">· <a href="archive/2026-11-17.html">sayfa</a> · <a href="data/2026-11-17.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-16" data-date="2026-11-16">16 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-11-16.html">sayfa</a> · <a href="data/2026-11-16.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-15" data-date="2026-11-15">15 Kasım 2026 Pazar</a> <span class="meta">· <a href="archive/2026-11-15.html">sayfa</a> · <a href="data/2026-11-15.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-14" data-date="2026-11-14">14 Kasım 2026 Cumartesi</a> <span class="meta">· <a href="archive/2026-11-14.html">sayfa</a> · <a href="data/2026-11-14.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-13" data-date="2026-11-13">13 Kasım 2026 Cuma</a> <span class="meta">· <a href="archive/2026-11-13.html">sayfa</a> · <a href="data/2026-11-13.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-12" data-date="2026-11-12">12 Kasım 2026 Perşembe</a> <span class="meta">· <a href="archive/2026-11-12.html">sayfa</a> · <a href="data/2026-11-12.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-10" data-date="2026-11-10">10 Kasım 2026 Salı</a> <span class="meta">· <a href="archive/2026-11-10.html">sayfa</a> · <a href="data/2026-11-10.json">JSON</a></span></li>
+          <li><a href="archive.html?date=2026-11-09" data-date="2026-11-09">9 Kasım 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-11-09.html">sayfa</a> · <a href="data/2026-11-09.json">JSON</a></span></li>
+        </ul>
+      </details>
+    </div>
   </div>
+
+  <div id="status" class="card state" role="status" aria-live="polite"><span class="spinner"></span>Brifing yükleniyor…</div>
+  <main id="briefing" hidden></main>
+
+  <footer>
+    <p>Her sabah 08:30&#x27;da (Kıbrıs saati) otomatik güncellenir.</p>
+  </footer>
 </div>
+
+<noscript>
+  <div class="wrap"><p class="meta">Tarih seçici ve brifing görünümü için JavaScript gerekir. Günlük sayfalara yukarıdaki listeden ulaşabilirsiniz.</p></div>
+</noscript>
+
+<script>
+(function () {
+  "use strict";
+  // publish.py her yayında data/YYYY-MM-DD.json dosyalarından üretir (yeniden eskiye sıralı).
+  var AVAILABLE_DATES = ["2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-15", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-10", "2026-11-09"];
+  var SITE_TITLE = "Günlük Haber Brifingi";
+
+  var TR_MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+  var TR_DAYS = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"];
+  var WEEKDAYS = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"];
+
+  var asc = AVAILABLE_DATES.filter(function (d) { return /^\d{4}-\d{2}-\d{2}$/.test(d); }).slice().sort();
+  var avail = {};
+  asc.forEach(function (d) { avail[d] = true; });
+
+  var $ = function (id) { return document.getElementById(id); };
+  var grid = $("cal-grid"), calTitle = $("cal-title");
+  var btnPrevMonth = $("prev-month"), btnNextMonth = $("next-month");
+  var btnPrevDay = $("prev-day"), btnNextDay = $("next-day");
+  var select = $("date-select"), selInfo = $("sel-info");
+  var statusEl = $("status"), main = $("briefing");
+  var toggle = $("cal-toggle"), body = $("picker-body");
+
+  var selected = null;
+  var viewY = 0, viewM = 0; // viewM: 0-11
+  var reqSeq = 0;
+  var cache = {};
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function iso(y, m, d) { return y + "-" + pad(m + 1) + "-" + pad(d); }
+  function parts(s) { var p = s.split("-"); return { y: +p[0], m: +p[1] - 1, d: +p[2] }; }
+  function label(s) {
+    var p = parts(s);
+    var wd = (new Date(Date.UTC(p.y, p.m, p.d)).getUTCDay() + 6) % 7; // Pazartesi = 0
+    return p.d + " " + TR_MONTHS[p.m] + " " + p.y + " " + TR_DAYS[wd];
+  }
+  function monthKey(y, m) { return y * 12 + m; }
+  function todayIso() {
+    try {
+      var f = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Famagusta", year: "numeric", month: "2-digit", day: "2-digit" });
+      return f.format(new Date());
+    } catch (e) {
+      var n = new Date();
+      return n.getFullYear() + "-" + pad(n.getMonth() + 1) + "-" + pad(n.getDate());
+    }
+  }
+
+  function esc(v) {
+    if (v === null || v === undefined) return "";
+    return String(v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" }[c];
+    });
+  }
+  function rich(v) { return esc(v).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); }
+  function safeUrl(u) {
+    var s = (u === null || u === undefined) ? "" : String(u).trim();
+    if (!s) return "#";
+    var m = /^([a-z][a-z0-9+.-]*):/i.exec(s);
+    if (m && !/^(https?|mailto)$/i.test(m[1])) return "#";
+    return s;
+  }
+  var TR_MAP = { "ç": "c", "ğ": "g", "ı": "i", "ö": "o", "ş": "s", "ü": "u", "Ç": "c", "Ğ": "g", "İ": "i", "Ö": "o", "Ş": "s", "Ü": "u" };
+  function slugify(h) {
+    var s = String(h).replace(/[çğıöşüÇĞİÖŞÜ]/g, function (c) { return TR_MAP[c]; }).toLowerCase();
+    s = s.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return s || "bolum";
+  }
+  function changeClass(cell) {
+    var t = String(cell).trim();
+    if (t.indexOf("-") === 0 || t.indexOf("~-") === 0) return "neg";
+    if (t.indexOf("+") === 0 || t.indexOf("~+") === 0) return "pos";
+    return "";
+  }
+
+  // index.html / archive/YYYY-MM-DD.html ile aynı günlük brifing düzeni
+  function renderSection(sec) {
+    sec = sec || {};
+    var heading = sec.heading || "Bölüm";
+    var out = ['<section id="' + esc(slugify(heading)) + '">', "<h2>" + esc(heading) + "</h2>"];
+    if (sec.note) out.push('<p class="note">' + esc(sec.note) + "</p>");
+    var table = sec.table;
+    if (table && typeof table === "object") {
+      var cols = Array.isArray(table.columns) ? table.columns : [];
+      var rows = Array.isArray(table.rows) ? table.rows : [];
+      out.push('<div class="table-wrap"><table>');
+      if (cols.length) {
+        out.push("<thead><tr>");
+        cols.forEach(function (c, i) {
+          out.push('<th style="text-align:' + (i === 0 ? "left" : "right") + '">' + esc(c) + "</th>");
+        });
+        out.push("</tr></thead>");
+      }
+      out.push("<tbody>");
+      rows.forEach(function (row) {
+        if (!Array.isArray(row)) row = [row];
+        out.push("<tr>");
+        row.forEach(function (cell, i) {
+          var cls = (i === row.length - 1) ? changeClass(cell === null || cell === undefined ? "" : cell) : "";
+          out.push('<td style="text-align:' + (i === 0 ? "left" : "right") + '"' + (cls ? ' class="' + cls + '"' : "") + ">" + esc(cell) + "</td>");
+        });
+        out.push("</tr>");
+      });
+      out.push("</tbody></table></div>");
+    }
+    (Array.isArray(sec.items) ? sec.items : []).forEach(function (item) {
+      if (typeof item === "string") item = { text: item };
+      item = item || {};
+      out.push('<article class="item">');
+      out.push("<p>" + rich(item.text || "") + "</p>");
+      if (item.url || item.source_label) {
+        out.push('<a class="source" href="' + esc(safeUrl(item.url)) + '" rel="noopener noreferrer" target="_blank">' + esc(item.source_label || "Kaynak") + "</a>");
+      }
+      out.push("</article>");
+    });
+    out.push("</section>");
+    return out.join("\n");
+  }
+
+  function renderBriefing(data, date) {
+    data = data || {};
+    var dateLabel = data.date_label || label(date);
+    var updated = data.updated_at || "";
+    var sections = Array.isArray(data.sections) ? data.sections : [];
+    var toc = [], bodyHtml = [];
+    sections.forEach(function (sec) {
+      var h = (sec && sec.heading) || "Bölüm";
+      toc.push('<li><a href="#' + esc(slugify(h)) + '">' + esc(h) + "</a></li>");
+      bodyHtml.push(renderSection(sec));
+    });
+    var html = '<header><div class="top"><div>' +
+      "<h1>" + esc(SITE_TITLE) + "</h1>" +
+      '<div class="meta">' + esc(dateLabel) + (updated ? " · " + esc(updated) : "") + "</div>" +
+      '<a class="navlink" href="data/' + esc(date) + '.json" target="_blank" rel="noopener" title="Bu günün ham JSON dosyası">JSON</a></div>' +
+      "</div></header>";
+    if (toc.length) html += '<nav class="briefing-nav"><h2>Bölümler</h2><ul>' + toc.join("") + "</ul></nav>";
+    html += bodyHtml.join("\n");
+    if (!sections.length) html += '<div class="card state">Bu gün için bölüm bulunamadı.</div>';
+    main.innerHTML = html;
+    document.title = SITE_TITLE + " — " + dateLabel;
+  }
+
+  function showStatus(kind, html) {
+    statusEl.hidden = false;
+    statusEl.className = "card state" + (kind === "error" ? " error" : "");
+    statusEl.innerHTML = html;
+  }
+
+  function loadBriefing(date) {
+    var seq = ++reqSeq;
+    main.hidden = true;
+    if (cache[date]) {
+      showDone(cache[date], date);
+      return;
+    }
+    showStatus("loading", '<span class="spinner"></span>' + esc(label(date)) + " brifingi yükleniyor…");
+    fetch("data/" + date + ".json", { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        cache[date] = data;
+        if (seq !== reqSeq) return;
+        showDone(data, date);
+      })
+      .catch(function (err) {
+        if (seq !== reqSeq) return;
+        main.hidden = true;
+        showStatus("error", esc(label(date)) + " brifingi yüklenemedi (" + esc(err && err.message ? err.message : "bağlantı hatası") + ")." +
+          '<br><button type="button" class="btn" id="retry">Tekrar dene</button>' +
+          ' &nbsp; <a href="archive/' + esc(date) + '.html">Bu günün sayfasını aç</a>');
+        var rb = $("retry");
+        if (rb) rb.addEventListener("click", function () { loadBriefing(date); });
+      });
+  }
+  function showDone(data, date) {
+    try {
+      renderBriefing(data, date);
+      statusEl.hidden = true;
+      main.hidden = false;
+    } catch (e) {
+      showStatus("error", esc(label(date)) + ' brifingi görüntülenemedi. <a href="archive/' + esc(date) + '.html">Bu günün sayfasını aç</a>');
+    }
+  }
+
+  function renderCalendar() {
+    calTitle.textContent = TR_MONTHS[viewM] + " " + viewY;
+    var html = WEEKDAYS.map(function (w) { return '<div class="wd">' + w + "</div>"; }).join("");
+    var first = (new Date(Date.UTC(viewY, viewM, 1)).getUTCDay() + 6) % 7;
+    var dim = new Date(Date.UTC(viewY, viewM + 1, 0)).getUTCDate();
+    var today = todayIso();
+    for (var i = 0; i < first; i++) html += "<span></span>";
+    for (var d = 1; d <= dim; d++) {
+      var s = iso(viewY, viewM, d);
+      var on = !!avail[s];
+      var cls = "day" + (s === selected ? " selected" : "") + (s === today ? " today" : "");
+      html += '<button type="button" class="' + cls + '" data-date="' + s + '"' +
+        (on ? "" : " disabled") +
+        (s === selected ? ' aria-pressed="true" aria-current="date"' : (on ? ' aria-pressed="false"' : "")) +
+        ' aria-label="' + esc(label(s)) + (on ? "" : " — brifing yok") + '">' + d + "</button>";
+    }
+    grid.innerHTML = html;
+    if (asc.length) {
+      var f = parts(asc[0]), l = parts(asc[asc.length - 1]);
+      btnPrevMonth.disabled = monthKey(viewY, viewM) <= monthKey(f.y, f.m);
+      btnNextMonth.disabled = monthKey(viewY, viewM) >= monthKey(l.y, l.m);
+    } else {
+      btnPrevMonth.disabled = btnNextMonth.disabled = true;
+    }
+  }
+
+  function updateControls() {
+    var idx = asc.indexOf(selected);
+    btnPrevDay.disabled = idx <= 0;
+    btnNextDay.disabled = idx < 0 || idx >= asc.length - 1;
+    if (selected) select.value = selected;
+    selInfo.innerHTML = selected
+      ? "Seçilen: <strong>" + esc(label(selected)) + '</strong> · <a class="jsonlink" href="data/' + esc(selected) + '.json" target="_blank" rel="noopener">JSON</a>'
+      : "";
+    var links = document.querySelectorAll("#all-dates a[data-date]");
+    for (var i = 0; i < links.length; i++) links[i].classList.toggle("cur", links[i].getAttribute("data-date") === selected);
+  }
+
+  function setUrl(date) {
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.set("date", date);
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    } catch (e) { /* file:// vb. */ }
+  }
+
+  function selectDate(date, opts) {
+    opts = opts || {};
+    if (!avail[date]) return;
+    selected = date;
+    var p = parts(date);
+    viewY = p.y; viewM = p.m;
+    renderCalendar();
+    updateControls();
+    if (opts.updateUrl !== false) setUrl(date);
+    loadBriefing(date);
+    if (opts.scroll) {
+      var top = main.getBoundingClientRect().top + window.pageYOffset - 12;
+      if (window.pageYOffset > top) window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    }
+  }
+
+  function buildLists() {
+    var desc = asc.slice().reverse();
+    select.innerHTML = desc.map(function (d) { return '<option value="' + d + '">' + esc(label(d)) + "</option>"; }).join("");
+    var ul = $("all-dates");
+    if (ul && desc.length) {
+      ul.innerHTML = desc.map(function (d) {
+        return '<li><a href="archive.html?date=' + d + '" data-date="' + d + '">' + esc(label(d)) + '</a> <span class="meta">· <a href="data/' + d + '.json">JSON</a></span></li>';
+      }).join("");
+      ul.addEventListener("click", function (e) {
+        var a = e.target.closest ? e.target.closest("a[data-date]") : null;
+        if (!a) return;
+        e.preventDefault();
+        selectDate(a.getAttribute("data-date"), { scroll: true });
+      });
+    }
+  }
+
+  grid.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button.day") : null;
+    if (!b || b.disabled) return;
+    selectDate(b.getAttribute("data-date"), { scroll: true });
+  });
+  btnPrevMonth.addEventListener("click", function () {
+    if (btnPrevMonth.disabled) return;
+    viewM--; if (viewM < 0) { viewM = 11; viewY--; }
+    renderCalendar();
+  });
+  btnNextMonth.addEventListener("click", function () {
+    if (btnNextMonth.disabled) return;
+    viewM++; if (viewM > 11) { viewM = 0; viewY++; }
+    renderCalendar();
+  });
+  btnPrevDay.addEventListener("click", function () {
+    var i = asc.indexOf(selected);
+    if (i > 0) selectDate(asc[i - 1]);
+  });
+  btnNextDay.addEventListener("click", function () {
+    var i = asc.indexOf(selected);
+    if (i >= 0 && i < asc.length - 1) selectDate(asc[i + 1]);
+  });
+  select.addEventListener("change", function () { selectDate(select.value); });
+  toggle.addEventListener("click", function () {
+    var hide = !body.hidden;
+    body.hidden = hide;
+    toggle.setAttribute("aria-expanded", hide ? "false" : "true");
+    toggle.textContent = hide ? "Takvimi göster ▾" : "Takvimi gizle ▴";
+  });
+  window.addEventListener("popstate", function () {
+    var q = new URLSearchParams(window.location.search).get("date");
+    if (q && avail[q] && q !== selected) selectDate(q, { updateUrl: false });
+  });
+
+  buildLists();
+  if (!asc.length) {
+    renderCalendar();
+    showStatus("loading", "Henüz arşivlenmiş brifing yok.");
+    return;
+  }
+  var wanted = null;
+  try { wanted = new URLSearchParams(window.location.search).get("date"); } catch (e) {}
+  if (wanted && avail[wanted]) {
+    selectDate(wanted);
+  } else {
+    var latest = asc[asc.length - 1];
+    selectDate(latest, { updateUrl: !!wanted });
+    if (wanted) {
+      // istenen tarih yoksa en güncel brifing gösterilir; kullanıcıya kısa bilgi
+      selInfo.innerHTML += '<br><span>' + esc(wanted) + " için brifing bulunamadı; en güncel brifing gösteriliyor.</span>";
+    }
+  }
+})();
+</script>
 </body>
 </html>
