@@ -223,7 +223,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: .9rem; text-align: ce
     <div class="picker-head">
       <div>
         <h1>Arşiv</h1>
-        <div class="meta">42 günlük brifing · Son güncelleme: 22 Aralık 2026 Salı</div>
+        <div class="meta">43 günlük brifing · Son güncelleme: 23 Aralık 2026 Çarşamba</div>
       </div>
       <button type="button" class="toggle" id="cal-toggle" aria-expanded="true" aria-controls="picker-body">Takvimi gizle ▴</button>
     </div>
@@ -253,6 +253,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: .9rem; text-align: ce
       <details class="all-dates">
         <summary>Tüm tarihler (liste)</summary>
         <ul class="archive-list" id="all-dates">
+          <li><a href="archive.html?date=2026-12-23" data-date="2026-12-23">23 Aralık 2026 Çarşamba</a> <span class="meta">· <a href="archive/2026-12-23.html">sayfa</a> · <a href="data/2026-12-23.json">JSON</a></span></li>
           <li><a href="archive.html?date=2026-12-22" data-date="2026-12-22">22 Aralık 2026 Salı</a> <span class="meta">· <a href="archive/2026-12-22.html">sayfa</a> · <a href="data/2026-12-22.json">JSON</a></span></li>
           <li><a href="archive.html?date=2026-12-21" data-date="2026-12-21">21 Aralık 2026 Pazartesi</a> <span class="meta">· <a href="archive/2026-12-21.html">sayfa</a> · <a href="data/2026-12-21.json">JSON</a></span></li>
           <li><a href="archive.html?date=2026-12-20" data-date="2026-12-20">20 Aralık 2026 Pazar</a> <span class="meta">· <a href="archive/2026-12-20.html">sayfa</a> · <a href="data/2026-12-20.json">JSON</a></span></li>
@@ -316,7 +317,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: .9rem; text-align: ce
 (function () {
   "use strict";
   // publish.py her yayında data/YYYY-MM-DD.json dosyalarından üretir (yeniden eskiye sıralı).
-  var AVAILABLE_DATES = ["2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-15", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-10", "2026-11-09"];
+  var AVAILABLE_DATES = ["2026-12-23", "2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-15", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-10", "2026-11-09"];
   var SITE_TITLE = "Günlük Haber Brifingi";
 
   var TR_MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
