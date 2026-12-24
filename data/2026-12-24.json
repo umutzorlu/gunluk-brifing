@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-24",
+  "date_label": "24 Aralık 2026 Perşembe",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "CTP Genel Başkanı Sıla Usar İncirli, TDP ile yürütülen koalisyon görüşmelerinde hükümetin temel ilkeleri ve programının ana hatlarında mutabakata varıldığını, görev dağılımında ise önemli ölçüde ilerleme sağlandığını açıkladı.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/ctp-ile-tdp-hukumet-programinin-ana-hatlarinda-uzlasti/"
+        },
+        {
+          "text": "Cumhurbaşkanı Tufan Erhürman, Maraş'taki bir taşınmaz malla ilgili Taşınmaz Mal Komisyonu (TMK) önünde dostane çözüme ulaşılmasının, 2005'te kurulan komisyonun etkin bir iç hukuk yolu olduğunu bir kez daha gösterdiğini belirtti.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/marastaki-bir-tasinmaz-malla-ilgili-dostane-cozume-ulasilmasi-tmknin-etkinliginin-go-203060h.htm"
+        },
+        {
+          "text": "KKTC Cumhurbaşkanlığı Müsteşarı Mehmet Dana, Rum müzakereci Menelaos Menelau ile New York'ta bir araya gelerek üçlü zirvede alınan kararların uygulanmasını ve önümüzdeki üç aylık hazırlık sürecini görüştü.",
+          "source_label": "İHA",
+          "url": "https://www.iha.com.tr/haber-kktc-cumhurbaskanligi-mustesari-dana-rum-muzakereci-menelau-ile-gorustu-1000018482"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "İstanbul 25. Ağır Ceza Mahkemesi, Ekrem İmamoğlu dahil dört kişinin yargılandığı \"siyasal casusluk\" davasının dördüncü duruşmasında gazeteci Merdan Yanardağ'ın ev hapsiyle tahliyesine; İmamoğlu, Necati Özkan ve Hüseyin Gün'ün ise tutukluluğunun devamına karar verdi.",
+          "source_label": "Medyascope",
+          "url": "https://medyascope.tv/2026/12/23/23-aralik-2026-gunun-en-onemli-haberleri/"
+        },
+        {
+          "text": "2 Ekim'de 27 kişiyle birlikte gözaltına alındıktan sonra tutuklanan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen hakkında tahliye kararı çıktı.",
+          "source_label": "Medyascope",
+          "url": "https://medyascope.tv/2026/12/23/23-aralik-2026-gunun-en-onemli-haberleri/"
+        },
+        {
+          "text": "Borsa İstanbul'da BIST 100 endeksi 23 Aralık'ta günü %0,18 yükselişle 10.949,43 puandan tamamlarken, yeni yıl öncesi veri akışı ve açıklanan 2027 asgari ücretinin piyasalara etkileri gündemde kalmaya devam ediyor.",
+          "source_label": "Dünya Gazetesi",
+          "url": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852003"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "ABD arabuluculuğundaki Noel ateşkesinin arifesinde Rusya'nın saatler süren füze ve İHA saldırılarında Ukrayna'da en az 17 kişinin hayatını kaybettiği, onlarca kişinin yaralandığı bildirildi.",
+          "source_label": "AP News",
+          "url": "https://www.wvnews.com/newsfeed/us/ap-news-summary-at-12-02-a-m-est/article_3e93f8ef-486a-557e-beee-0592fb696302.html"
+        },
+        {
+          "text": "ABD Başkanı Donald Trump'ın İran'a yönelik yakın vadede bir askeri operasyon planlanmadığını açıklamasının ardından küresel arz endişeleri hafifledi ve petrol fiyatları sert geriledi.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+        },
+        {
+          "text": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile Florida'da gerçekleştirdiği ilk yüz yüze görüşmenin ardından İsrail'in Suriye konusunda diyaloğa onay verdiğini açıkladı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/"
+        },
+        {
+          "text": "Ek: Afganistan'daki Taliban yönetimi, gece saatlerinde Pakistan'a ait bir istihbarat tesisine yönelik misilleme saldırıları düzenlediğini duyurdu.",
+          "source_label": "Associated Press",
+          "url": "https://www.thegazette.com/news/world/"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 24 Aralık ~08:25 (Asia/Famagusta). BIST 100 ve Dow Jones 23 Aralık kapanış verisidir; Ons Altın, Brent, S&P 500 ve Nasdaq 100 vadeli işlemler; Gram Altın: AuTR (24 Aralık ~08:26 UTC+2).",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "10.949,43",
+            "+%0,18"
+          ],
+          [
+            "USD/TRY",
+            "51,5950",
+            "+%0,21"
+          ],
+          [
+            "EUR/TRY",
+            "55,1903",
+            "-%0,12"
+          ],
+          [
+            "GBP/TRY",
+            "65,8350",
+            "-%0,42"
+          ],
+          [
+            "EUR/USD",
+            "1,0691",
+            "-%0,11"
+          ],
+          [
+            "GBP/USD",
+            "1,2771",
+            "-%0,21"
+          ],
+          [
+            "EUR/GBP",
+            "0,8368",
+            "+%0,06"
+          ],
+          [
+            "Ons Altın (Vadeli)",
+            "$3.668,90",
+            "+%1,71"
+          ],
+          [
+            "Gram Altın (Satış)",
+            "6.157,28 TL",
+            "+%0,15"
+          ],
+          [
+            "Brent Petrol",
+            "$87,44",
+            "-%6,88"
+          ],
+          [
+            "S&P 500 (Vadeli)",
+            "7.455,75",
+            "+%0,98"
+          ],
+          [
+            "Nasdaq 100 (Vadeli)",
+            "28.161,25",
+            "+%1,25"
+          ],
+          [
+            "Dow Jones",
+            "50.106,46",
+            "+%0,62"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "ABD ile Çin arasındaki ticaret ateşkesinin uzatılması Noel arifesinde küresel borsalara ve yuan'a destek verirken, yapışkan ABD enflasyonu dolar endeksini son dört yılın en sert yıllık yükselişine taşıyor.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
+        },
+        {
+          "text": "Wall Street'te S&P 500 ve Nasdaq günü artıda kapatırken Nvidia %3 toparlanarak yükselişe öncülük etti; yatırımcılar Trump'ın Çin'e yapay zeka çipi ihracat kısıtlamalarını imzalayıp imzalamayacağını izliyor.",
+          "source_label": "Moneycontrol / Bloomberg",
+          "url": "https://www.moneycontrol.com/news/business/markets/s-p-500-nasdaq-rise-as-nvidia-rebounds-3-on-easing-inflation-concerns-consumer-spending-picks-up-14110464.html"
+        },
+        {
+          "text": "Trump'ın İran'a yönelik yakın vadeli askeri operasyon planı bulunmadığını açıklamasının ardından savaş riski primi eridi ve Brent petrol %6'nın üzerinde düşüşle 87 dolar bandına çekildi.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX Spot, 24 Aralık ~08:26 (Asia/Famagusta), son 24 saatlik değişime göre.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$47.911,50",
+            "+%1,34"
+          ],
+          [
+            "ETH",
+            "$1.549,73",
+            "+%1,53"
+          ],
+          [
+            "SOL",
+            "$59,73",
+            "+%1,84"
+          ],
+          [
+            "XRP",
+            "$0,7891",
+            "+%2,76"
+          ],
+          [
+            "USDT/TRY",
+            "51,412 TL",
+            "+%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "ABD'den gelen enflasyon verilerinin 2027 başında Fed'in sıkı para politikasını sürdürebileceğine işaret etmesiyle Bitcoin 47 bin dolar sınırına geriledikten sonra sabah saatlerinde yeniden 47.900 dolar civarına toparlandı.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+        },
+        {
+          "text": "Kore Merkez Bankası anketine göre Güney Koreli banka ve aracı kurumların %71'i ortaklık veya sermaye yatırımı yoluyla stablecoin pazarına girmeyi planlıyor; halihazırda faaliyette olanların oranı ise %16,1.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        },
+        {
+          "text": "Çin, mevcut kripto madenciliği yasağını madencilik donanımlarının (rig) üretimi, satışı ve onarımını da kapsayacak şekilde genişletmeye yönelik yeni bir taslak hazırladı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "OpenAI CEO'su Sam Altman, yapay zeka güvenliğinin federal hükümetin doğrudan ilgisini gerektirdiğini savunarak ABD'de bu alana odaklanan yeni bir federal kurum kurulmasını önerdi.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "text": "Cloudflare, 1 Aralık'tan bu yana siber saldırı acil müdahale ekibine gelen çağrıların %3.000 arttığını açıkladı; şirket, artışta yapay zeka destekli saldırıların hızla yayılmasının etkili olduğunu bildirdi.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "text": "Siber güvenlik devi Palo Alto Networks, yapay zeka kaynaklı güvenlik tehditlerine karşı savunma kapasitesini güçlendirmek amacıyla İsrailli girişim Terra Security'yi açıklanmayan bir bedelle satın alacağını duyurdu.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "ServiceNow, kurumsal AI Platform'daki kritik kimlik doğrulamasız sandbox kaçış sıfır gün açığının (CVE-2026-138442, CVSS 9.3) aktif olarak istismar edildiğini duyurdu; CISA açığı KEV kataloğuna ekledi. Kurumsal ServiceNow yöneticileri acil yamayı hemen uygulamalı.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+        },
+        {
+          "text": "CISA, 23 Aralık'ta aktif istismar kanıtı bulunan 4 yeni açığı KEV kataloğuna ekledi: Six Apart Movable Type (CVE-2026-125615, CVE-2026-144980) ve Quantum CatDV Server (CVE-2026-156441, CVE-2026-156442). Bu yazılımları kullanan kurumlar yamaları gecikmeden kurmalı.",
+          "source_label": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "text": "Apple, hedefli saldırılarda aktif olarak sömürüldüğü doğrulanan ve CISA KEV listesine de giren iOS sıfır gün açığını (CVE-2026-145459) yeni güvenlik güncellemesiyle kapattı. iPhone ve iPad kullanıcıları iOS güncellemelerini derhal yüklemeli.",
+          "source_label": "SecurityWeek",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        },
+        {
+          "text": "Ek: InfraTrust, bu ay CISA KEV'e eklenen açıkların önemli bölümünün ağ cihazlarını hedef aldığını ve saldırganların açık keşfi ile istismarında yapay zeka ajanlarını giderek daha fazla kullandığını bildirdi. Router, VPN ve güvenlik duvarı yazılımları güncel tutulmalı.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+        }
+      ]
+    }
+  ]
+}
