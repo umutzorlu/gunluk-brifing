@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-26",
+  "date_label": "26 Aralık 2026 Cumartesi",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) Parti Meclisleri, CTP-TDP koalisyon hükümetini ve bakanlık görev dağılımını onayladı; TDP'nin iki bakanlık üstleneceği yeni kabine 29 Aralık'ta Cumhurbaşkanı'na sunulacak.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/yeni-kabine-29-aralikta-sunuluyor-203162h.htm"
+        },
+        {
+          "text": "Meteoroloji tahminlerine göre hafta sonu ve pazartesi günü ada genelinde yağış bekleniyor; hava sıcaklıklarının 4 dereceye kadar düşeceği öngörülüyor.",
+          "source_label": "Havadis",
+          "url": "https://www.havadiskibris.com/hafta-sonu-ve-pazartesi-yagis-bekleniyor-sicaklik-4-derece-kadar-dusecek/"
+        },
+        {
+          "text": "Başbakan Ünal Üstel, Bayrak Radyo Televizyon Kurumu'nun (BRT) kuruluş yıl dönümü mesajında kurumun Kıbrıs Türk halkının özgürlük ve bağımsızlık iradesinin sesi olduğunu vurguladı.",
+          "source_label": "Havadis",
+          "url": "https://www.havadiskibris.com/ustel-bayrak-halkimizin-ozgurluk-ve-bagimsizlik-iradesinin-sesi-olmustur/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Reuters'ın biri ABD'li yetkili iki kaynağa dayandırdığı haberine göre Türkiye, Rus yapımı S-400 hava savunma sistemlerinin Endonezya'ya transfer sürecini başlattı.",
+          "source_label": "Habertürk",
+          "url": "https://www.haberturk.com/dunya/reuters-turkiye-nin-s-400-leri-endonezya-ya-gondermeye-basladigini-duyurdu-3937704"
+        },
+        {
+          "text": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emekli maaş artışlarını enflasyonun üzerinde tutmayı hedeflediklerini belirtirken KDV ve gelir vergisine zam yapılmayacağını açıkladı.",
+          "source_label": "BirGün",
+          "url": "https://www.birgun.net/haber/emeklileri-ilgilendiriyor-mehmet-simsek-ten-aciklama-753963"
+        },
+        {
+          "text": "Dünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Moskova'da Rusya Devlet Başkanı Vladimir Putin ile görüştü; temaslarda Etnospor Kültür Festivali'nin 2027'de Rusya'da düzenlenmesi için anlaşma imzalandı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/gundem/bilal-erdogan-putin-ile-gorustu-1757160"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Ukrayna ile Rusya arasındaki 48 saatlik Noel ateşkesinin sona ermesinden yaklaşık bir saat sonra Rusya, başkent Kiev'e balistik füze saldırısı düzenledi; Belediye Başkanı Vitali Kliçko halka sığınaklarda kalma çağrısı yaptı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+        },
+        {
+          "text": "ABD Başkanı Donald Trump'ın Çin'in yapay zekâ çiplerine erişimini kısıtlayan yasayı imzalamaya hazırlanması üzerine Pekin, Washington'ı ticareti \"silahlaştırmakla\" suçlayarak misilleme tehdidinde bulundu.",
+          "source_label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+          "text": "Papa Leo, Vatikan'daki Noel mesajında dünyayı yapay zekânın yarattığı riskler, küresel savaşlar ve insan hayatını baskılayan ekonomik çıkarlar konusunda \"uyanmaya\" çağırdı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 26 Aralık ~08:30 (Asia/Famagusta). BIST 100 ve kurlar 25 Aralık kapanış (USD/TRY 26 Aralık ~06:31 UTC+2); Ons Altın, Brent ve ABD endeksleri 24 Aralık kapanış verisidir; Gram Altın 25 Aralık serbest piyasa satış (Genç Gazete / BS Finans).",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "11.073,51",
+            "-%0,19"
+          ],
+          [
+            "USD/TRY",
+            "51,61",
+            "-%0,01"
+          ],
+          [
+            "EUR/TRY",
+            "55,22",
+            "-%0,07"
+          ],
+          [
+            "GBP/TRY",
+            "66,06",
+            "-%0,08"
+          ],
+          [
+            "EUR/USD",
+            "1,0704",
+            "+%0,01"
+          ],
+          [
+            "GBP/USD",
+            "1,2796",
+            "-%0,01"
+          ],
+          [
+            "EUR/GBP",
+            "0,8361",
+            "-%0,03"
+          ],
+          [
+            "Ons Altın",
+            "$3.646,70",
+            "+%0,78"
+          ],
+          [
+            "Gram Altın",
+            "6.036 TL",
+            "Yatay"
+          ],
+          [
+            "Brent Petrol",
+            "$88,22",
+            "-%2,68"
+          ],
+          [
+            "S&P 500",
+            "7.430,93",
+            "+%0,71"
+          ],
+          [
+            "Nasdaq",
+            "25.187,15",
+            "+%0,63"
+          ],
+          [
+            "Dow Jones",
+            "50.539,15",
+            "+%0,86"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Borsa İstanbul'da BIST 100 endeksi 25 Aralık Cuma gününü %0,19 düşüşle 11.073,51 puandan kapatsa da haftayı %0,58 artışla tamamladı; Bankacılık endeksi cuma günü %1 yükseldi.",
+          "source_label": "Endeks24",
+          "url": "https://www.endeks24.com/borsa-haftayi-artida-kapatti-bist-100-de-cuma-gunu-57-hisse-dustu"
+        },
+        {
+          "text": "Petrol fiyatlarındaki geri çekilmenin enflasyon kaygılarını hafifletmesiyle ons altın 3.635 doların üzerine çıktı; ancak piyasalar Fed'in faiz artışı ihtimalini yakından izliyor.",
+          "source_label": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path"
+        },
+        {
+          "text": "Noel tatili nedeniyle işlem hacimlerinin zayıf kaldığı dönemde ABD faiz beklentileri küresel ve Körfez piyasalarını baskıladı; BAE borsaları haftayı temkinli kapattı.",
+          "source_label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "CoinGecko, 26 Aralık ~08:29 (Asia/Famagusta), son 24 saatlik değişime göre.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.918",
+            "-%1,66"
+          ],
+          [
+            "ETH",
+            "$1.557,87",
+            "-%1,03"
+          ],
+          [
+            "SOL",
+            "$59,82",
+            "-%3,16"
+          ],
+          [
+            "XRP",
+            "$0,8027",
+            "-%1,97"
+          ],
+          [
+            "USDT/TRY",
+            "51,58 TL",
+            "-%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Petrol fiyatlarındaki düşüş ve teknoloji hisselerindeki toparlanmanın desteğiyle Noel günü 50.000 doları aşan Bitcoin, son 24 saatte kâr satışlarıyla 48.900 dolar bandına geriledi.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+        },
+        {
+          "text": "ABD spot Bitcoin ETF'leri hafta başındaki çıkışların ardından Noel arifesinde 282 milyon dolarlık net giriş çekerek tatil nedeniyle kısalan haftayı 7,6 milyon dolar artıyla kapattı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+        },
+        {
+          "text": "Lido protokolünün doğrulayıcı operatörlerinden Launchnodes, yaşanan güvenlik ihlali sonrası Ethereum doğrulayıcılarından çıkış sürecini başlattı; doğrulayıcı anahtarlarının ele geçirildiğine dair bulgu olmadığı ve taşımanın yaklaşık 20 gün süreceği açıklandı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Tesla, direksiyon ve pedalı bulunmayan otonom Cybercab modelinin ilk bireysel müşteri teslimatını Austin'de gerçekleştirdi; araç yeni sahibine kendi kendine sürerek ulaştı.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "text": "Slush verilerine göre Avrupa girişim ekosistemi 2026 yılı boyunca her hafta ortalama bir yeni unicorn çıkararak yapay zekâ ve derin teknoloji yatırımlarındaki ivmesini korudu.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+        },
+        {
+          "text": "Yapay zekâ araçlarının iş yükünü ve hız beklentisini artırmasıyla 2026'da teknoloji çalışanları arasında tükenmişlik ve bu tempodan ayrılma (\"AI pace-quitting\") eğilimi yaygınlaştı.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "ABD Siber Güvenlik Ajansı CISA, Six Apart Movable Type (CVE-2026-125615, CVSS 9.8 ve CVE-2026-144980) ile Quantum CatDV ürünlerindeki aktif istismar edilen 4 açığı KEV kataloğuna ekleyerek 26 Aralık'a kadar yama zorunluluğu getirdi. Öneri: Bu sistemleri kullanan kurumlar güncellemeleri derhal uygulamalı.",
+          "source_label": "CryptoBriefing",
+          "url": "https://cryptobriefing.com/cisa-kev-movable-type-quantum-catdv/"
+        },
+        {
+          "text": "INTERPOL liderliğindeki Operation HAECHI-VII kapsamında kripto bağlantılı finansal dolandırıcılık, oltalama ve sahtekârlıklara yönelik 5 aylık operasyonda 5.760 şüpheli tespit edildi ve 142 milyon dolarlık varlığa el konuldu.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+        },
+        {
+          "text": "Singapur'daki NHG Health sağlık grubu yaklaşık 1,1 milyon kişiyi etkileyen bir veri ihlali açıkladı; Sağlık Bakanı saldırıda yapay zekâ araçlarının kullanılmış olabileceğini belirtti.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        },
+        {
+          "text": "Polonya enerji devleri Orlen ve Tauron siber saldırıya uğradıklarını duyururken, güvenlik uzmanları yamalanmamış bir Windows SMB zafiyeti ve Android cihazları hedef alan ADB botnet'ine karşı uyarıyor. Öneri: SMB portlarını dış ağa kapatın ve sistem yamalarını takip edin.",
+          "source_label": "SecurityWeek",
+          "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+        }
+      ]
+    }
+  ]
+}
