@@ -1,0 +1,277 @@
+{
+  "date_label": "27 Aralık 2026 Pazar",
+  "date": "2026-12-27",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Kıbrıs Vakıflar İdaresi (EVKAF), Güney Kıbrıs'taki İngiliz egemen Ağrotur Hava Üssü içinde Türk vakıflarına ait 3 bin 300 dönümü aşkın tapulu arazinin yerini belirleyip haritalarını çıkardı.",
+          "source_label": "Hürriyet (AA)",
+          "url": "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503"
+        },
+        {
+          "text": "Sosyal Sigorta ve emekli maaşları 29 Aralık'ta, kamu çalışanlarının maaşları ise 31 Aralık'ta ödenecek.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/emekli-maaslari-29-kamu-calisanlarinin-maaslari-da-31-aralikta-verilecek-203149h.htm"
+        },
+        {
+          "text": "CTP-TDP koalisyonu kabineyi 29 Aralık'ta sunmaya hazırlanırken Kamacıoğlu, yeni hükümetin enerji sorununu ilk altı ayda çözmesi gerektiğini söyledi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/yeni-hukumet-ilk-alti-ayda-enerji-sorununu-cozmeli-203173h.htm"
+        },
+        {
+          "text": "Narenciye üreticileri, birikmiş ödemelerinin yılbaşından önce yapılması çağrısında bulundu.",
+          "source_label": "Havadis",
+          "url": "https://www.havadiskibris.com/narenciye-ureticilerinden-yilbasindan-once-odeme-cagrisi/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "MİT ve Emniyet, suç gelirlerinin transferinde kullanılan 'AlfaSystems' adlı yasadışı ödeme sistemi ile 10'dan fazla ödeme altyapısını çökertti; 18 site kapatıldı, Ocak 2021'den beri tüm işlem kayıtları ele geçirildi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/yasadisi-odeme-sistemine-darbe-mit-ve-emniyetten-ortak-operasyon-43428301"
+        },
+        {
+          "text": "Endonezya Dışişleri, Türkiye'den S-400 alacağı yönündeki Reuters haberini yalanladı; Ankara ise S-400'leri elden çıkarma sürecini başlattığını açıklamıştı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/turkiyeden-s-400-almiyoruz-203172h.htm"
+        },
+        {
+          "text": "BBC'ye konuşan Filistinli bir yetkiliye göre Türkiye, olası İsrail suikastı endişesiyle Hamas lideri Halil el-Hayya'yı İstanbul'da sıkı korumaya aldı ve iletişimini kısıtladı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+        },
+        {
+          "text": "Meteoroloji, sağanak, kuvvetli rüzgâr ve kar nedeniyle 5 il için sarı kodlu uyarı verdi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "İsrail, Beyrut'un güneyindeki hava saldırısında Hizbullah'ın genelkurmay başkanı Bilal Ebu İsa'yı öldürdü; Hizbullah ölümü doğruladı. Bu, Eisenkot'un başbakanlığındaki en büyük saldırı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+        },
+        {
+          "text": "Beyrut havalimanı, Hizbullah destekçilerinin yolları yeniden kapatan protestoları nedeniyle tüm uçuşları askıya aldı.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+        },
+        {
+          "text": "Zelenski, bir sonraki ateşkes öncesinde Rusya'nın 'büyük çaplı' saldırılar düzenleyebileceği uyarısında bulundu.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "text": "Nijerya'da yiyecek ve Noel hediyesi dağıtımını bekleyen kalabalıkta yaşanan izdihamda 21 kişi öldü.",
+          "source_label": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 27 Aralık ~08:30 (Asia/Famagusta). Hafta sonu/tatil nedeniyle son kapanışlar: BIST 100 ve TRY kurları 25 Aralık; GBP/USD 27 Aralık erken saat fiyatı (24 Aralık kapanışına göre); Ons Altın, Brent ve ABD endeksleri 24 Aralık kapanışı. Gram altın, ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100",
+            "11.073,51",
+            "-%0,19"
+          ],
+          [
+            "USD/TRY",
+            "51,61",
+            "-%0,01"
+          ],
+          [
+            "EUR/TRY",
+            "55,22",
+            "-%0,07"
+          ],
+          [
+            "GBP/TRY",
+            "66,06",
+            "-%0,08"
+          ],
+          [
+            "EUR/USD",
+            "1,0704",
+            "+%0,01"
+          ],
+          [
+            "GBP/USD",
+            "1,2796",
+            "+%0,36"
+          ],
+          [
+            "EUR/GBP",
+            "0,8361",
+            "-%0,03"
+          ],
+          [
+            "Ons Altın",
+            "$3.646,70",
+            "+%0,78"
+          ],
+          [
+            "Gram Altın (hesaplanan)",
+            "~6.051 TL",
+            "—"
+          ],
+          [
+            "Brent Petrol",
+            "$87,94",
+            "-%2,99"
+          ],
+          [
+            "S&P 500",
+            "7.430,93",
+            "+%0,71"
+          ],
+          [
+            "Nasdaq",
+            "25.187,15",
+            "+%0,63"
+          ],
+          [
+            "Dow Jones",
+            "50.539,15",
+            "+%0,86"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Coinbase, Noel sabahı mevduat işleme hatası istismar edilerek kurumsal fonlarından yaklaşık 86 milyon dolar çalındığını doğruladı; zarar şirketin son çeyrek faaliyet kârını aşıyor. Müşteri fonları etkilenmedi.",
+          "source_label": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        },
+        {
+          "text": "Warren Buffett'ın çocukları Berkshire Hathaway üzerindeki kontrolü şimdilik koruyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+        },
+        {
+          "text": "İsviçreli Syz Group'un 2027 için 10 'sürpriz' tahmini arasında bir merkez bankasına yapay zekâ destekli saldırı da yer alıyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "CoinGecko, 27 Aralık ~08:30 (Asia/Famagusta), son 24 saatlik değişime göre.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$49.227",
+            "+%0,65"
+          ],
+          [
+            "ETH",
+            "$1.577,13",
+            "+%1,30"
+          ],
+          [
+            "SOL",
+            "$59,86",
+            "+%0,03"
+          ],
+          [
+            "XRP",
+            "$0,8018",
+            "-%0,12"
+          ],
+          [
+            "USDT/TRY",
+            "51,56 TL",
+            "-%0,05"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Coinbase'den Noel günü çalınan yaklaşık 84,6 milyon dolarlık varlık hızla 41.791 ETH ve 18,68 milyon DAI'ye çevrildi; borsa kullanıcı fonlarının etkilenmediğini söyledi.",
+          "source_label": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
+        },
+        {
+          "text": "Lido operatörü Launchnodes, yaşadığı güvenlik ihlali sonrasında Ethereum validatörlerinden çıkıyor.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+        },
+        {
+          "text": "AB'nin MiCA kripto kaydı, uygulamaya girişinin üzerinden iki yıl geçmişken eksiklikler gösteriyor.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Yeni bir araştırmaya göre yapay zekâ sohbet botları ilk başta güvenli tıbbi tavsiye verse de kullanıcı itiraz edince bu tavsiyeden sıklıkla vazgeçiyor.",
+          "source_label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "text": "Davada açığa çıkan belgelere göre Meta çalışanları, yapay zekâ yanıtlarının yayıncılardan trafiği çekebileceğini biliyordu.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        },
+        {
+          "text": "Çin'in benzer tasarımlı ucuz elektrikli araçları, Batılı otomobil üreticilerini iki cephede rekabete zorluyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Coinbase, saldırganların Noel günü platformundaki bir açığı (mevduat işleme hatası) istismar ederek kurumsal fonları çaldığını doğruladı. Pratik not: borsa hesaplarında 2FA ve çekim adres beyaz listesini açık tutun.",
+          "source_label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        },
+        {
+          "text": "Avrupalı ödeme şirketi Nexi'deki ihlalde yaklaşık 42.000 işleme ait kart verisi, bazıları CVV dahil, açığa çıktı. Pratik not: kart ekstrelerinizi kontrol edin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+        },
+        {
+          "text": "PaperCut, internete açık NG/MF baskı sunucularına yönelik aktif istismar uyarısı yaptı; yamalar (26.0.8 ve 25.0.15) 28 Aralık'ta geliyor. Pratik not: sunucuları yama gelene kadar internetten ayırın.",
+          "source_label": "CyberExperts",
+          "url": "https://cyberexperts.com/2026-12-25-papercut-warns-attackers-are-exploiting-internet-facing-print-servers/"
+        },
+        {
+          "text": "INTERPOL öncülüğündeki siber dolandırıcılık operasyonunda 142 milyon dolara el konuldu, 5.760 şüpheli tespit edildi.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+        }
+      ]
+    }
+  ]
+}
