@@ -1,0 +1,277 @@
+{
+  "date_label": "28 Aralık 2026 Pazartesi",
+  "date": "2026-12-28",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Yeni Meclis'te milletvekillerinin yemin etmesinin ardından siyasiler 2027'ye dair umutlarını paylaştı; Cumhurbaşkanı Erhürman 2027'nin kolay olmayacağını ancak Meclis'in tam randımanlı çalışacağını söyledi.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/siyasette-yeni-yil-umudu/"
+        },
+        {
+          "text": "CTP'li İncirli, kurulacak yeni hükümetle “yeni bir yönetim anlayışını” hayata geçireceklerini açıkladı; kabinenin bu hafta sunulması bekleniyor.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/incirli-yeni-hukumetle-yeni-bir-yonetim-anlayisini-hayata-gecirecegiz/"
+        },
+        {
+          "text": "Narenciye üreticileri yeni sezona dönüm başına 70 bin TL'ye varan maliyet, ödenmeyen alacaklar ve açıklanmayan alım fiyatlarıyla giriyor; birlikler fiyatların bir an önce belirlenmesini istiyor.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/narenciye-beklemez-fiyatlar-belirlenmeli-yeni-pazarlar-bulunmali-203200h.htm"
+        },
+        {
+          "text": "Yenidüzen'in araştırmasına göre dört kişilik bir ailenin evde yılbaşı sofrası yaklaşık 16 bin 775 TL tutuyor; en büyük kalem 7 bin 974 TL ile et ürünleri.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/evde-yilbasi-sofrasi-17-bin-tl-203199h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Van'daki depremlerin merkez üssü Muradiye ilçesinin tamamı afet bölgesi ilan edildi; Bakan Yumaklı 5 yaralıdan 4'ünün taburcu edildiğini, sahada 2 bin 233 personelin çalıştığını söyledi.",
+          "source_label": "Hürriyet (DHA)",
+          "url": "https://www.hurriyet.com.tr/gundem/muradiye-afet-bolgesi-43429096"
+        },
+        {
+          "text": "MHP Genel Başkanı Bahçeli “Barış 2027: Tam Not” mesajıyla 2027'nin barış yılı olması çağrısı yaptı ve “Türk Barışı”nın ilkelerini 11 maddede sıraladı.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/bahceliden-baris-2027-tam-not-43429067"
+        },
+        {
+          "text": "Meteoroloji Mersin, Şırnak, Hakkari, Van'ın güneyi ve Antalya için kuvvetli yağış ve kar uyarısı yaptı; Konya ve Isparta'nın bazı ilçelerinde eğitime bir gün ara verildi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/meteoroloji-bolge-bolge-uyardi-kuvvetli-yagis-ve-kuvvetli-kar-yagisi-uyarisi-iste-egitime-ara-verilen-yerler-43429139"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Sırbistan'daki cumhurbaşkanlığı seçiminde öğrenci öncülüğündeki hareket zafer ilan etti.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+        },
+        {
+          "text": "Trump'ın Küba'ya yönelik tehditlerini artırmasıyla ABD'li kongre üyeleri olası bir savaştan geri duruyor; Küba açıklarında ABD savaş gemisi görülmüştü.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+        },
+        {
+          "text": "Zelenskiy, Rusya'ya yalnızca Ukrayna yapımı balistik ve seyir füzeleriyle düzenlenen saldırıyı övdü.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+        },
+        {
+          "text": "Kamerun'da Tiakola konserindeki izdihamda 21 kişi öldü; organizatörler gözaltına alındı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 28 Aralık ~08:25 (Asia/Famagusta). Değişimler 24 Aralık kapanışına göre (25 Aralık Noel tatili). BIST 100 son kapanış 25 Aralık. Gram altın, ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (25 Ara kapanış)",
+            "11.073,51",
+            "-%0,19"
+          ],
+          [
+            "USD/TRY",
+            "51,65",
+            "+%0,06"
+          ],
+          [
+            "EUR/TRY",
+            "55,21",
+            "+%0,21"
+          ],
+          [
+            "GBP/TRY",
+            "65,95",
+            "+%0,20"
+          ],
+          [
+            "EUR/USD",
+            "1,0691",
+            "+%0,15"
+          ],
+          [
+            "GBP/USD",
+            "1,2773",
+            "+%0,18"
+          ],
+          [
+            "EUR/GBP",
+            "0,8368",
+            "-%0,04"
+          ],
+          [
+            "Ons Altın (vadeli)",
+            "$3.618,90",
+            "-%0,76"
+          ],
+          [
+            "Gram Altın (hesaplanan)",
+            "~6.009 TL",
+            "—"
+          ],
+          [
+            "Brent Petrol",
+            "$88,42",
+            "-%2,62"
+          ],
+          [
+            "S&P 500 (24 Ara kapanış)",
+            "7.430,93",
+            "+%0,71"
+          ],
+          [
+            "Nasdaq (24 Ara kapanış)",
+            "25.187,15",
+            "+%0,63"
+          ],
+          [
+            "Dow Jones (24 Ara kapanış)",
+            "50.539,15",
+            "+%0,86"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.467,50",
+            "-%0,36"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "28.074,75",
+            "-%0,70"
+          ],
+          [
+            "Dow vadeli",
+            "50.800",
+            "-%0,16"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Trump, Fed'i ABD'nin “en tehlikeli düşmanı” olarak nitelendirip faiz indirimi istedi; Fed 9 Aralık'ta faizi 25 baz puan artırarak %4,00–4,25'e çekmişti.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        },
+        {
+          "text": "Trump, Çin'e gelişmiş yapay zekâ çiplerinin satışını sıkılaştıran yasayı imzalamadan yürürlüğe gireceğini söyledi; Asya teknoloji hisseleri geriledi.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX (BTC, ETH, SOL, XRP) ve BtcTurk (USDT/TRY), 28 Aralık ~08:25 (Asia/Famagusta), son 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.438,80",
+            "-%1,71"
+          ],
+          [
+            "ETH",
+            "$1.556,86",
+            "-%1,38"
+          ],
+          [
+            "SOL",
+            "$59,17",
+            "-%1,28"
+          ],
+          [
+            "XRP",
+            "$0,7807",
+            "-%2,72"
+          ],
+          [
+            "USDT/TRY",
+            "51,62 TL",
+            "+%0,08"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin, Trump'ın Çin'e çip kısıtlamalarına yol açmasının ardından yaklaşık %2 düşüşle 48.500 doların altına indi; büyük coinler arasında en sert düşüş %3'e yakın kayıpla XRP'de.",
+          "source_label": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+        },
+        {
+          "text": "Mt. Gox'a bağlı cüzdanlar altı aylık sessizliğin ardından yaklaşık 1,66 milyar dolar değerinde 34.358 BTC transfer etti; olası satış baskısı izleniyor.",
+          "source_label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/mt-gox-moves-34358-bitcoin/"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Trump, Çin'in en gelişmiş ABD yarı iletkenlerine erişimini kısıtlayan yasayı imzalamayacağını ama veto da etmeyeceğini söyledi; yasa yine de yürürlüğe girecek.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+        },
+        {
+          "text": "Singapur, Nvidia çip skandalında eski Nvidia müşterisi Megaspeed'i 162 milyon dolarlık iddia edilen suç geliri nedeniyle suçlayan ilk ülke oldu.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "text": "SK hynix, yapay zekâ hızlandırıcıları için HBM4E belleğin seri üretimine başladı; ilk ürün 8 katmanlı 32 GB yığın.",
+          "source_label": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Maybank Singapur'da siber saldırı: yaklaşık 1.160 müşteri hesabında yetkisiz işlem görüldü, 138 müşteriden toplam 227 bin SGD yetkisiz transfer yapıldı; banka kayıpları karşılayacak. Bankacılık uygulamalarında işlem bildirimlerini açık tutun.",
+          "source_label": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+        },
+        {
+          "text": "Mistral AI'ın Vibe asistanının 3–4 Kasım'da oluşturulan bulut sandbox'larına izinsiz erişildi; müşterilerin kaynak kodu ve sırları açığa çıkmış olabilir. O tarihlerde Vibe kullandıysanız bağlı anahtar ve token'ları yenileyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        },
+        {
+          "text": "Apache ActiveMQ'da WebSocket açık broker'larda kimlik doğrulamasız uzaktan kod çalıştırmaya izin veren kritik açık (CVE-2026-149118) yamalandı. Hemen 5.19.13 veya 6.4.1 sürümüne güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        },
+        {
+          "text": "Halo, HaloPSA için oturum açmadan çalışan bir istismar yayımlanınca barındırılan PSA platformunun tamamını çevrimdışı aldı.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ]
+    }
+  ]
+}
