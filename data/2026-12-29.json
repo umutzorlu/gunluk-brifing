@@ -1,0 +1,272 @@
+{
+  "date_label": "29 Aralık 2026 Salı",
+  "date": "2026-12-29",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Başbakanlık görevi bugün 10.45'teki törenle Sıla Usar İncirli'ye devrediliyor; yurt dışında olduğu açıklanan Ünal Üstel törene katılmayacak, Bakan Hasipoğlu vekaleten hazır bulunacak.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/unal-ustel-devir-teslim-torenine-katilmiyor-203239h.htm"
+        },
+        {
+          "text": "KKTC Merkez Bankası verilerine göre bankalardaki toplam kredi Eylül sonunda bir yılda %48 artışla 261,7 milyar TL'ye ulaştı; kredilerin yaklaşık 198,7 milyar TL'si döviz cinsinden.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/kredi-borcu-261-milyar-661-milyon-tlye-ulasti-203241h.htm"
+        },
+        {
+          "text": "Cumhurbaşkanı Erhürman Cumhurbaşkanlığı'ndaki Yeni Yıl Basın Resepsiyonu'nda basın özgürlüğünü vurguladı; gazetecilerin kendilerini eleştirmesinin kıymetli olduğunu söyledi.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/cumhurbaskanliginda-yeni-yil-basin-resepsiyonu-duzenlendi-2/"
+        },
+        {
+          "text": "Yılbaşı öncesi piyasa araştırmasına göre 7 kg'lık pişmiş hindinin fiyatı 15 bin TL'ye kadar çıkıyor.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/hindi-cep-yakacak/"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "AK Parti Sözcüsü Ömer Çelik, ABD'nin Küba'ya saldırısı için “Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez” dedi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/omer-celik-kubaya-saldiri-kabul-edilemez-43430100"
+        },
+        {
+          "text": "İstanbul Valiliği yılbaşı önlemlerini açıkladı: 1.667 noktada 52 bin 239 personelle denetim yapılacak, 8 ilçede bazı yasaklar uygulanacak.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/istanbul-valiligi-yilbasi-onlemlerini-duyurdu-8-ilceye-yasaklandi-43430180"
+        },
+        {
+          "text": "Meteoroloji 15 il için kuvvetli yağış, sel, rüzgar ve doğuda don uyarısı yaptı; AKOM İstanbul'da lodosla sıcaklığın 15 dereceye çıkacağını bildirdi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/akom-ve-meteorolojiden-pes-pese-uyari-istanbulda-hava-8-derece-birden-degisecek-15-ilde-kuvvetli-yagis-sel-ruzgar-ve-don-bekleniyor-43430153"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Trump, Küba'ya yönelik hava saldırılarının ardından “sonuna kadar gidebiliriz” diyerek yeni operasyonları dışlamadı; dünya liderleri saldırıları kınadı.",
+          "source_label": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "text": "Küba, ABD saldırısının ardından Washington ile diplomatik ilişkilerini kestiğini açıkladı; ABD'de Demokratlar savaş yetkilerini sınırlayan bir önergeyi gündeme getirdi.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/kuba-abd-ile-diplomatik-iliskilerini-kestigini-acikladi-3799094"
+        },
+        {
+          "text": "Putin, bir Rus seyir füzesinin Finlandiya hava sahasına girdiğini kabul etti ve olayı teknik bir hataya bağladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+        },
+        {
+          "text": "Trump, ABD'nin Hürmüz Boğazı'nda “tam kontrol” sahibi olduğunu söyledi; İran Washington'ın müzakerelere bağlılığını sorguluyor.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 29 Aralık ~08:30 (Asia/Famagusta). Değişimler önceki kapanışa göre; BIST 100 son kapanış 28 Aralık. Gram altın, ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (28 Ara kapanış)",
+            "11.043,34",
+            "-%0,27"
+          ],
+          [
+            "USD/TRY",
+            "51,659",
+            "+%0,02"
+          ],
+          [
+            "EUR/TRY",
+            "55,135",
+            "-%0,27"
+          ],
+          [
+            "GBP/TRY",
+            "66,005",
+            "-%0,10"
+          ],
+          [
+            "EUR/USD",
+            "1,0669",
+            "-%0,27"
+          ],
+          [
+            "GBP/USD",
+            "1,2775",
+            "-%0,09"
+          ],
+          [
+            "EUR/GBP",
+            "0,8349",
+            "-%0,21"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.630,7",
+            "+%0,77"
+          ],
+          [
+            "Gram altın (yaklaşık)",
+            "₺6.030",
+            "+%0,79"
+          ],
+          [
+            "Brent petrol",
+            "$88,84",
+            "-%1,45"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.485,25",
+            "+%0,07"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "28.236,00",
+            "+%0,18"
+          ],
+          [
+            "Dow vadeli",
+            "50.818",
+            "-%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "ABD'nin Küba saldırısı ve Trump'ın yeni operasyon uyarısı küresel risk iştahını zayıflattı; Brent ise %1'in üzerinde geriledi.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/kuresel-piyasalarda-abd-nin-kuba-saldirisi-istahi-dusurdu-3799106"
+        },
+        {
+          "text": "Trump, Fed'i ABD'nin “en tehlikeli düşmanı” olarak nitelendirip faizlerin düşürülmesini istedi.",
+          "source_label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        },
+        {
+          "text": "Tüpraş, İzmit Rafinerisi'ndeki dönüşüm tesisinde yaklaşık 45 gün sürecek bakım nedeniyle aylık üretimin %10 kadar azalabileceğini açıkladı.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/tupras-in-izmit-teki-donusum-tesisinde-uretime-45-gunluk-ara-3799095"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX (BTC, ETH, SOL, XRP) ve BtcTurk (USDT/TRY), 29 Aralık ~08:30 (Asia/Famagusta), son 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.981",
+            "+%1,17"
+          ],
+          [
+            "ETH",
+            "$1.574,61",
+            "+%1,18"
+          ],
+          [
+            "SOL",
+            "$60,17",
+            "+%1,69"
+          ],
+          [
+            "XRP",
+            "$0,7672",
+            "-%1,69"
+          ],
+          [
+            "USDT/TRY",
+            "₺51,589",
+            "-%0,05"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Coinbase, Noel günü 84 milyon dolarlık kripto varlığın çalındığı bir güvenlik olayını doğruladı; saldırganın borsaları 19 ay boyunca yokladığı ortaya çıktı.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+        },
+        {
+          "text": "Bitcoin 50 bin doların altında seyrederken Strategy, yaklaşık 23 milyar dolarlık gerçekleşmemiş zararla BTC alımlarına ara verdi.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/strategy-bitcoin-alimlarina-ara-verdi-3799105"
+        },
+        {
+          "text": "Bitcoin üst üste ikinci yıllık kayba hazırlanırken altın 2013'ten bu yana en kötü yılına gidiyor.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Trump, daha sıkı yapay zekâ çip ihracat kontrolleri getiren yasayı imzalamayı reddetti ama yasalaşmasına izin verecek; düzenleme ABD-Çin ticari ateşkesini sınayabilir.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "text": "Pentagon, Çinli bellek çipi üreticisi CXMT'yi Çin ordusuyla bağlantılı şirketler listesinden çıkarma kararı aldı.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/pentagon-cinli-cip-ureticisi-cxmt-yi-kara-listeden-cikariyor-3799096"
+        },
+        {
+          "text": "Claude'un masaüstü uygulamasında kullanıcı bilgisayarından sistem bilgisi toplayan bir modül bulunduğu iddia edildi.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Citrix Endpoint Management bulut servisine sızan saldırgan müşteri verisi kopyaladı. Citrix tüm müşterilere, servis üzerinden tanımlı tüm kimlik bilgilerini değiştirmelerini öneriyor.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+        },
+        {
+          "text": "PaperCut NG/MF'te 4'e kadar açığı zincirleyen hedefli saldırılar görüldü; 7 açığı kapatan 26.0.8 ve 25.0.15 sürümleri yayımlandı. İnternete açık sunucuları hemen güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+        },
+        {
+          "text": "mailcow'un varsayılan açık gelen SOGo bileşenindeki açık aktif olarak istismar ediliyor; oturum açmadan sunucudaki tüm posta kutularına erişim sağlayabiliyor. mailcow kullanıyorsanız güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+        },
+        {
+          "text": "HaloPSA'daki kritik “Halo2Shell” sıfırıncı gün açığı yamasız, kendi sunucusunda barındırılan kurulumlarda istismar ediliyor; barındırılan bulut örnekleri yamalı.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+        }
+      ]
+    }
+  ]
+}
