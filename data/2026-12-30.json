@@ -1,0 +1,272 @@
+{
+  "date_label": "30 Aralık 2026 Çarşamba",
+  "date": "2026-12-30",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "CTP-TDP koalisyon hükümetinin yeni kabinesi ilk Bakanlar Kurulu toplantısını yaptı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/yeni-kabine-ilk-bakanlar-kurulu-toplantisini-yapiyor-203271h.htm"
+        },
+        {
+          "text": "Sağlık Bakanlığı ülkede salgın durumu olmadığını açıkladı; yoğun bakımda bir COVID-19 ve bir Influenza A hastası tedavi görüyor.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/salgin-durumu-yok-gerekli-tedbirler-aliniyor-203276h.htm"
+        },
+        {
+          "text": "Lefkoşa Dr. Fazıl Küçük Bulvarı'nda akşam saatlerindeki trafik kazasında 56 yaşındaki Bülent Polat hayatını kaybetti.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/trafige-bir-can-daha-203280h.htm"
+        },
+        {
+          "text": "Güneyden askeri yasak bölge üzerinden kuzeye geçtiği tespit edilen bir van araçta 1.640 kilo kaçak et ele geçirildi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/bin-640-kilo-kacak-et-ele-gecirildi-203275h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Türkiye 2026'da terör, cinayet, yağma ve uyuşturucu gibi suçlardan aranan 904 firariyi 48 ülkeden geri getirdi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/48-ulkeden-904-firari-getirildi-43431250"
+        },
+        {
+          "text": "Meteoroloji iç ve doğu kesimlerde kuvvetli yağış, yoğun kar ve fırtına nedeniyle 14 il için sarı kodlu uyarı verdi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/14-il-icin-alarm-verildi-saganak-firtina-ve-kar-geliyor-meteoroloji-il-il-uyardi-yeni-yilda-hava-nasil-olacak-43431335"
+        },
+        {
+          "text": "Türkiye ile AB arasında Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınması 1 Ocak'ta yürürlüğe giriyor; ihracatçılar için gümrük kolaylığı anlamına geliyor.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/turkiye-ab-ticaretinde-yeni-uygulama-3799205"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "BM Güvenlik Konseyi'nin acil toplantısında müttefikler dahil pek çok ülke ABD'nin Küba saldırısını uluslararası hukuk ihlali olarak kınadı; ABD yalnız kaldı.",
+          "source_label": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "text": "Trump, saldırıyı savunurken Küba'da hedef alınan silahların bir kısmını İran'ın sağlamış olabileceğini öne sürdü; BM Genel Sekreteri saldırının uluslararası hukuku ihlal ettiğini söyledi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+        },
+        {
+          "text": "ABD'nin kuzeydoğusunda fırtınalarda dört kişi öldü; elektrik kesintileri ve sel sürerken Batı Kıyısı da sert havaya hazırlanıyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+        },
+        {
+          "text": "Astronotlar üçüncü uzay yürüyüşünde Uluslararası Uzay İstasyonu'nun soğutma sistemini onararak işlevselliği geri getirdi.",
+          "source_label": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 30 Aralık ~08:31 (Asia/Famagusta). Değişimler önceki kapanışa göre; BIST 100 son kapanış 29 Aralık. Gram altın, ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (29 Ara kapanış)",
+            "11.475,92",
+            "+%3,92"
+          ],
+          [
+            "USD/TRY",
+            "51,698",
+            "+%0,09"
+          ],
+          [
+            "EUR/TRY",
+            "55,043",
+            "-%0,21"
+          ],
+          [
+            "GBP/TRY",
+            "65,799",
+            "-%0,36"
+          ],
+          [
+            "EUR/USD",
+            "1,0630",
+            "-%0,43"
+          ],
+          [
+            "GBP/USD",
+            "1,2731",
+            "-%0,37"
+          ],
+          [
+            "EUR/GBP",
+            "0,8347",
+            "-%0,07"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.580,5",
+            "+%0,46"
+          ],
+          [
+            "Gram altın (yaklaşık)",
+            "₺5.951",
+            "+%0,54"
+          ],
+          [
+            "Brent petrol",
+            "$85,95",
+            "-%3,83"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.471,00",
+            "+%0,21"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "28.160,75",
+            "+%0,50"
+          ],
+          [
+            "Dow vadeli",
+            "50.866",
+            "+%0,11"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "BIST 100 dün %3,92 yükselişle 11.475,92 puandan kapandı.",
+          "source_label": "Borsatek",
+          "url": "https://www.borsatek.com/bist-100-yuzde-3-92-yukselisle-kapandi/"
+        },
+        {
+          "text": "Bloomberg Dolar Spot Endeksi'nin yıllık kazancı %5'i aşma yolunda; dolar 2024'ten bu yana en iyi yılına hazırlanıyor.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/dolar-2024ten-bu-yana-en-iyi-yilina-hazirlaniyor-3799201"
+        },
+        {
+          "text": "Petrol, Hürmüz'deki gerilime rağmen ABD ham petrol stoklarında ciddi artış sinyalleriyle düşüşte.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX (BTC, ETH, SOL, XRP) ve BtcTurk (USDT/TRY), 30 Aralık ~08:31 (Asia/Famagusta), son 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$48.769",
+            "-%0,56"
+          ],
+          [
+            "ETH",
+            "$1.579,93",
+            "+%0,26"
+          ],
+          [
+            "SOL",
+            "$60,26",
+            "+%0,05"
+          ],
+          [
+            "XRP",
+            "$0,7574",
+            "-%1,37"
+          ],
+          [
+            "USDT/TRY",
+            "₺51,575",
+            "-%0,05"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Coinbase, Noel günü yaşanan istismardan yaklaşık 87,5 milyon dolar zarar ettiğini doğruladı; milyonlarca dolarlık sahte yatırma girişimini de engellediğini açıkladı.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+        },
+        {
+          "text": "Strategy 2.500 BTC daha aldı, ancak 1,61 milyar dolarlık hisse ihracının yalnızca %7,2'sini Bitcoin'e ayırdığı için hisse başına BTC %5 düştü.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+        },
+        {
+          "text": "Ethereum, EIP-8560 ile sahte imzalarla 131.072'ye kadar doğrulayıcıya ceza tetiklenebilecek saldırıları önlemek için attester slashing'i geçici olarak durduracak.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Microsoft AI CEO'su Mustafa Süleyman, kendini finansal olarak sürdürebilen yapay zekâ ajanlarının kapatılmasının zorlaşabileceği uyarısıyla bunlara tamamen yasak getirilmesini istedi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents"
+        },
+        {
+          "text": "Sony'nin 26 Eylül'den beri PlayStation hesaplarından otomatik topladığı kişisel verileri yapay zekâ eğitiminde kullanıyor olabileceği ortaya çıktı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
+          "text": "Sızan bir ses kaydında Meta'nın yapay zekâ şefi Alexandr Wang, yapay zekânın insan işlerini devralacağını ve toplumu yeniden şekillendireceğini söylüyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Google, Noel'de bir test platformuna sızan hackerların Gemini 4 Hydrogen ve Gemini 4 Carbon modellerinin kodlarını çaldığını doğruladı; FBI ile soruşturma sürüyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+        },
+        {
+          "text": "Citrix, Noel arifesinde bir bulut servisine sızıldığını ve müşterilerin cihaz yönetimi parola ve anahtarlarının açığa çıkmış olabileceğini açıkladı. Citrix bulut kullanıyorsanız ilgili kimlik bilgilerini yenileyin.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+        },
+        {
+          "text": "CISA, GLPI, CAREL boss ve Nu.Validator'daki dört açığı aktif istismar nedeniyle KEV kataloğuna ekledi; GLPI açığı yetkisiz uzaktan kod çalıştırmaya zincirleniyor. GLPI kullananlar hemen güncellemeli.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+        },
+        {
+          "text": "Laravel Livewire'da kimlik doğrulamasız PHP kod çalıştırmaya yol açabilen kritik açık (GHSA-cj62-77f8-5j8p) yamalandı; Livewire kullanan siteleri güncelleyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+        }
+      ]
+    }
+  ]
+}
