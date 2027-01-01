@@ -1,0 +1,267 @@
+{
+  "date_label": "1 Ocak 2027 Cuma",
+  "date": "2027-01-01",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "Gazeteci Sabahattin İsmail tahliye edildi; Başbakanlık tahliyeden memnuniyet duyduğunu açıkladı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/gazeteci-sabahattin-ismail-tahliye-edildi-203338h.htm"
+        },
+        {
+          "text": "Erzurum'daki feci otobüs kazasında KKTC vatandaşı Kader Caner Şenkan da hayatını kaybetti; Başbakan İncirli ve Sağlık Bakanı taziye mesajı yayımladı.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/erzurumdaki-feci-kazada-kktc-vatandasi-kader-caner-senkan-hayatini-kaybetti/"
+        },
+        {
+          "text": "Yılbaşı çekilişinde 10 milyon TL'lik büyük ikramiye 121062 numaralı bilete çıktı.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/10-milyon-tllik-ikramiye-121062-numarali-bilete-isabet-etti-203340h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Erzurum Tortum'da 23 kişinin öldüğü tur otobüsü kazasında şoför hakkında gözaltı kararı verildi.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209"
+        },
+        {
+          "text": "Cumhurbaşkanı Erdoğan yeni yıl mesajında \"Barışın merkezi Türkiye\" vurgusu yaptı.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/erdogan-barisin-merkezi-turkiye-43433965"
+        },
+        {
+          "text": "CHP lideri Özel, 2027'nin seçim yılı olması gerektiğini söyledi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "Keşmir'de bir köyü çığ vurdu; en az 60 kişi hayatını kaybetti.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+        },
+        {
+          "text": "Trump, Kanada'dan gelen otomobillere gümrük vergisini artırdı; ticaret savaşı tırmanıyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+        },
+        {
+          "text": "İran \"tetikte ve hazır\" olduğunu açıkladı; Trump'ın büyük çaplı ABD saldırılarını değerlendirdiği bildiriliyor.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+        },
+        {
+          "text": "Ekstra: Kaliforniya'yı vuran güçlü fırtına Los Angeles'ta hortuma yol açtı, yılbaşı kutlamaları aksadı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 1 Ocak ~08:30 (Asia/Famagusta). Yılbaşı tatili nedeniyle piyasalar kapalı/ince; BIST 100 31 Aralık kapanışı ve önceki güne göre değişim. Altın, Brent ve ABD vadelileri 31 Aralık son fiyatı, 30 Aralık kapanışına göre. Gram altın ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (31 Ara kapanış)",
+            "11.762,39",
+            "+%2,13"
+          ],
+          [
+            "USD/TRY",
+            "51,836",
+            "+%0,09"
+          ],
+          [
+            "EUR/TRY",
+            "54,641",
+            "-%0,40"
+          ],
+          [
+            "GBP/TRY",
+            "65,711",
+            "-%0,05"
+          ],
+          [
+            "EUR/USD",
+            "1,0552",
+            "-%0,42"
+          ],
+          [
+            "GBP/USD",
+            "1,2667",
+            "-%0,27"
+          ],
+          [
+            "EUR/GBP",
+            "0,8315",
+            "-%0,34"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.588,9",
+            "+%1,56"
+          ],
+          [
+            "Gram altın (yaklaşık)",
+            "₺5.981",
+            "—"
+          ],
+          [
+            "Brent petrol",
+            "$90,26",
+            "+%3,71"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.306,00",
+            "-%1,16"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.471,00",
+            "-%1,25"
+          ],
+          [
+            "Dow vadeli",
+            "49.730",
+            "-%1,16"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Türkiye'de 2027 gelir vergisi dilimleri belli oldu; MTV, harç ve trafik cezalarına da yeni yıl zammı geldi.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399"
+        },
+        {
+          "text": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409"
+        },
+        {
+          "text": "Fed yetkilileri, enflasyondaki ilerleme durunca daha büyük faiz artırımlarını gündeme getirdi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX (BTC, ETH, SOL, ZEC) ve BtcTurk (USDT/TRY), 1 Ocak ~08:30 (Asia/Famagusta), son 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$49.282",
+            "-%3,76"
+          ],
+          [
+            "ETH",
+            "$1.601,25",
+            "-%2,97"
+          ],
+          [
+            "SOL",
+            "$60,10",
+            "-%2,05"
+          ],
+          [
+            "ZEC",
+            "$1.020,33",
+            "-%1,72"
+          ],
+          [
+            "USDT/TRY",
+            "₺51,784",
+            "+%0,95"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin, ABD borsalarının 2026'nın son seansında düşmesiyle 50 bin dolar seviyesinin altına geriledi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        },
+        {
+          "text": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407"
+        },
+        {
+          "text": "Bittensor saldırganının cüzdanları 19 ayrı hack olayıyla ilişkilendirildi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Google Gemini kodunun çalınması olayını FBI soruşturuyor.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "text": "Google, Android 12 ve üzeri cihazlarda kuantum sonrası (post-quantum) TLS korumasını devreye alıyor.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+        },
+        {
+          "text": "Snapchat, çocuk güvenliği uzlaşması kapsamında gençlere günlük 90 dakikalık kullanım sınırı getirecek.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "CISA, aktif olarak istismar edilen HaloPSA açığının federal kurumlarca 3 Ocak'a kadar yamanmasını emretti. Pratik: HaloPSA kullananlar hemen güncellemeli.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        },
+        {
+          "text": "ZeroTier, şüpheli bir sıfırıncı gün açığıyla bağlantılı ihlali açıkladı ve kullanıcılardan ağlarını yeniden oluşturmalarını istedi. Pratik: ZeroTier ağlarınızı yeniden kurun.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        },
+        {
+          "text": "Siber saldırıların artmasıyla Avrupa'da bazı bankalar çevrim içi hizmetlerini kapattı. Pratik: Banka adına gelen mesaj ve bağlantılara karşı dikkatli olun.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        },
+        {
+          "text": "Ekstra: CISA, Trellix HX, VMware vCenter ve PaperCut'taki 8 aktif istismar edilen açığı KEV listesine ekledi. Pratik: Bu ürünleri kullananlar yamaları hemen uygulamalı.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        }
+      ]
+    }
+  ]
+}
