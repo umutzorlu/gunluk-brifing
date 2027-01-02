@@ -1,0 +1,267 @@
+{
+  "date_label": "2 Ocak 2027 Cumartesi",
+  "date": "2027-01-02",
+  "updated_at": "Asia/Famagusta ~08:30",
+  "sections": [
+    {
+      "heading": "KKTC",
+      "items": [
+        {
+          "text": "BM Genel Sekreteri Guterres son Kıbrıs raporunda, Türkiye–Yunanistan anlaşmazlıkları dahil Doğu Akdeniz'deki gerilimlerin çözüm sürecini olumsuz etkileyebileceği uyarısında bulundu.",
+          "source_label": "Kıbrıs Gazetesi",
+          "url": "https://kibrisgazetesi.com/guterresten-kibris-uyarisi-bolgesel-gerilimler-cozum-surecini-tehdit-ediyor/"
+        },
+        {
+          "text": "Ulaştırma Bakanlığı, Takata hava yastığı riski doğrulanmış ve henüz giderilmemiş araçların kullanılmamasını, kaynağı belirsiz hava yastıklarının taktırılmamasını istedi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/ulastirma-bakanligindan-takata-hava-yastigi-uyarisi-203357h.htm"
+        },
+        {
+          "text": "Yeni yıl tedbirlerinde 855 polis görev yaptı; 11 kişi tutuklandı, 9 araç trafikten men edildi.",
+          "source_label": "Yenidüzen",
+          "url": "https://www.yeniduzen.com/yeni-yil-tedbirlerinde-855-polis-gorev-yapti-11-kisi-tutuklandi-9-arac-trafikten-men-203358h.htm"
+        }
+      ]
+    },
+    {
+      "heading": "Türkiye",
+      "items": [
+        {
+          "text": "Yunanistan Başbakanı Miçotakis yılın ilk yurt dışı ziyaretini İstanbul'a yaptı; Fener Rum Patrikhanesi'ndeki ayine katılarak \"Yunan-Türk dostluğu konusunda iyimser olmalıyız\" dedi.",
+          "source_label": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/micotakisten-yilin-ilk-ziyareti-istanbula-43434839"
+        },
+        {
+          "text": "Tarım Bakanlığı, beyaz et üreticileri birliğinin üretimi durdurma girişiminin mevcut katılımla arzda kesinti veya fiyatlara olumsuz etki yaratmasının beklenmediğini açıkladı.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427"
+        },
+        {
+          "text": "Meteoroloji, Kıyı Ege'de bugün beklenen kuvvetli sağanak için dört ilde sarı kodlu sel ve su baskını uyarısı yaptı.",
+          "source_label": "NTV",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-kuvvetli-saganak-yagmura-dikkat-meteoroloji-dort-sehir-icin-sel-ve-su-baskini-uyarisi-yapti-1758342"
+        }
+      ]
+    },
+    {
+      "heading": "Dünya",
+      "items": [
+        {
+          "text": "ABD ve İsrail İran'a yeni bir saldırı dalgası başlattı; Tahran, Meşhed ve İsfahan hedef alındı. İran \"ezici\" karşılık sözü verdi; İsrail, Ürdün ve Dubai'de füze tehditleri bildirildi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+        },
+        {
+          "text": "İran Atom Enerjisi Kurumu Fordo nükleer tesisinin vurulduğunu bildirdi; Trump, İran bölgedeki enerji hedeflerine saldırırsa ekonomisinin yok edileceği tehdidinde bulundu.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430"
+        },
+        {
+          "text": "Küba, ABD saldırılarında hedef alınan dronların \"savunma amaçlı\" olduğunu açıkladı.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+        },
+        {
+          "text": "Ekstra: Gazze'de İsrail saldırılarında 20 Filistinlinin öldüğü bildirildi.",
+          "source_label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        }
+      ]
+    },
+    {
+      "heading": "Finans",
+      "note": "Yahoo Finance, 2 Ocak ~08:30 (Asia/Famagusta). Hafta sonu ve 1 Ocak tatili nedeniyle piyasalar kapalı; fiyatlar İran saldırılarından önceki son işlemleri yansıtır. BIST 100 31 Aralık kapanışı; dövizler 1 Ocak son fiyat, 31 Aralık kapanışına göre; altın, Brent ve ABD vadelileri 31 Aralık son fiyat, 30 Aralık kapanışına göre. Gram altın ons × USD/TRY ile hesaplanmış yaklaşık değerdir.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "Değişim"
+        ],
+        "rows": [
+          [
+            "BIST 100 (31 Ara kapanış)",
+            "11.762,39",
+            "+%2,13"
+          ],
+          [
+            "USD/TRY",
+            "51,836",
+            "+%0,09"
+          ],
+          [
+            "EUR/TRY",
+            "54,641",
+            "-%0,40"
+          ],
+          [
+            "GBP/TRY",
+            "65,711",
+            "-%0,05"
+          ],
+          [
+            "EUR/USD",
+            "1,0544",
+            "-%0,50"
+          ],
+          [
+            "GBP/USD",
+            "1,2677",
+            "-%0,19"
+          ],
+          [
+            "EUR/GBP",
+            "0,8315",
+            "-%0,34"
+          ],
+          [
+            "Altın (ons, vadeli)",
+            "$3.588,9",
+            "+%1,56"
+          ],
+          [
+            "Gram altın (yaklaşık)",
+            "₺5.981",
+            "—"
+          ],
+          [
+            "Brent petrol",
+            "$90,26",
+            "+%3,71"
+          ],
+          [
+            "S&P 500 vadeli",
+            "7.306,00",
+            "-%1,16"
+          ],
+          [
+            "Nasdaq 100 vadeli",
+            "27.471,00",
+            "-%1,25"
+          ],
+          [
+            "Dow vadeli",
+            "49.730",
+            "-%1,16"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "İran'a yönelik saldırılar piyasalar kapalıyken geldi; petrol, altın ve risk iştahı üzerindeki etkisi haftanın ilk işlem gününde izlenecek.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430"
+        },
+        {
+          "text": "Bakan Şimşek 2027 önceliklerini emeklilerin alım gücü, sosyal konut, genç istihdamı ile yatırım, üretim ve ihracatın desteklenmesi olarak sıraladı.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423"
+        },
+        {
+          "text": "İstanbul'da aylık enflasyon Aralık'ta %1,73 oldu.",
+          "source_label": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419"
+        }
+      ]
+    },
+    {
+      "heading": "Kripto",
+      "note": "OKX (BTC, ETH, SOL, XRP) ve BtcTurk (USDT/TRY), 2 Ocak ~08:30 (Asia/Famagusta), son 24 saatlik değişim.",
+      "table": {
+        "columns": [
+          "Varlık",
+          "Değer",
+          "24s"
+        ],
+        "rows": [
+          [
+            "BTC",
+            "$46.961",
+            "-%4,86"
+          ],
+          [
+            "ETH",
+            "$1.527,77",
+            "-%4,62"
+          ],
+          [
+            "SOL",
+            "$57,58",
+            "-%4,13"
+          ],
+          [
+            "XRP",
+            "$0,7193",
+            "-%3,15"
+          ],
+          [
+            "USDT/TRY",
+            "₺51,80",
+            "+%0,04"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "text": "Bitcoin 2027'ye 50 bin doların altında başladı; İran gerilimiyle sabah saatlerinde 47 bin dolara yakın seviyelere geriledi.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"
+        },
+        {
+          "text": "ABD spot Bitcoin ETF'leri 2026'da ilk kez yıllık bazda net çıkış yaşadı: yatırımcılar 7,3 milyar dolar çekti.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+        },
+        {
+          "text": "Zincirler arası protokol Relay, şüpheli 10,9 milyon dolarlık istismar sonrası tüm zincirlerde hizmetlerini durdurdu.",
+          "source_label": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
+        }
+      ]
+    },
+    {
+      "heading": "Teknoloji",
+      "items": [
+        {
+          "text": "Google, Pixel 11 fiyatlarını 350 dolara kadar artırdı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+        },
+        {
+          "text": "Anthropic, sohbet ve konum verilerini \"istemeden\" üçüncü bir tarafa gönderdiğini açıkladı.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "text": "CES 2027 yaklaşırken fuarda öne çıkması beklenen ürün ve trendler derlendi.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+        }
+      ]
+    },
+    {
+      "heading": "Siber Güvenlik",
+      "items": [
+        {
+          "text": "Zapier, bir çalışan hesabıyla Looker'a sızılıp 30 Mart–27 Temmuz 2026 arasında müşteri kayıtları ve Zap yapılandırmalarının sorgulandığını açıkladı; API anahtarları ve token'lar etkilenmiş olabilir. Pratik: Zapier'e bağlı anahtar ve token'ları yenileyin.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        },
+        {
+          "text": "Fransa \"benzeri görülmemiş\" siber saldırı dalgası nedeniyle vergi sitesini 5 Ocak'a kadar kapattı ve ehliyet başvurularını askıya aldı.",
+          "source_label": "The Record",
+          "url": "https://therecord.media/france-cyberattacks-website-offline"
+        },
+        {
+          "text": "AI ses kaydedici Plaud, bir hacker'ın kayıtlara, transkriptlere ve AI özetlerine erişmiş olabileceği bir veri ihlali duyurdu. Pratik: Plaud kullanıyorsanız şifrenizi değiştirin, hassas kayıtları gözden geçirin.",
+          "source_label": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        },
+        {
+          "text": "Ekstra: CISA, aktif istismar edilen HaloPSA açığı için federal kurumlara 3 Ocak son tarihi verdi. Pratik: HaloPSA kullananlar hemen yamalamalı.",
+          "source_label": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        }
+      ]
+    }
+  ]
+}
